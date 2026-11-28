@@ -351,32 +351,6 @@ jobs:
         continue-on-error: true # free data: a failed rebuild never stops the job
         with:
           name: understat-F1
-      # The ESPN appearance cache (goalscorer paper track, B-espn): four shards, one path,
-      # restored together; espn-seed saves its league's shard back when it added files.
-      - uses: actions/cache/restore@v4
-        if: ${{ inputs.task == 'espn-seed' }}
-        with:
-          path: data/raw/espn_players
-          key: espn-players-E0-none
-          restore-keys: espn-players-E0-
-      - uses: actions/cache/restore@v4
-        if: ${{ inputs.task == 'espn-seed' }}
-        with:
-          path: data/raw/espn_players
-          key: espn-players-SP1-none
-          restore-keys: espn-players-SP1-
-      - uses: actions/cache/restore@v4
-        if: ${{ inputs.task == 'espn-seed' }}
-        with:
-          path: data/raw/espn_players
-          key: espn-players-D1-none
-          restore-keys: espn-players-D1-
-      - uses: actions/cache/restore@v4
-        if: ${{ inputs.task == 'espn-seed' }}
-        with:
-          path: data/raw/espn_players
-          key: espn-players-F1-none
-          restore-keys: espn-players-F1-
       # The league's seed shard (27 Nov): its own folder only, merged into the cache file
       # by file (the better copy wins), so no shard restored after it can overwrite it.
       - uses: actions/cache/restore@v4

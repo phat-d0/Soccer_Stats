@@ -741,7 +741,8 @@ def check_verdict(rows: pd.DataFrame, counts: dict) -> dict:
 # One file per football-data match: data/raw/espn_players/<league>/<season>/<key>.json with
 # the match's appearance rows (`appearances`), or a not-found marker retried a few times.
 # Seeded per league by odds-check.yml `task=espn-seed` (cache espn-seed-<league>-, the
-# league's folder only, merged file by file: `merge_dirs`; espn-players-<league>- before);
+# league's folder only, merged file by file: `merge_dirs`; the old espn-players-<league>-
+# shards were retired 28 Nov);
 # publish's paper run tops it up with the matches played since, within its time budget, and
 # its raw-data cache carries the files on. Match ids are football-data's ("fd:home|away|date"),
 # so the cache never depends on Understat.

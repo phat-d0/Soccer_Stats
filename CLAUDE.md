@@ -176,7 +176,7 @@ on the close snapshot (CLV best-to-best and same-book), settles on ESPN's goal d
 goals out; not in the XI = void). Backcast from 1 Nov (the live log's start), `defined_at` = the
 first paper run after the merge. Since the §16 amendment (27 Nov) the track runs B-espn in E0, SP1, D1 and F1 on an ESPN
 appearance cache (`espn_players.fill_cache`, seeded per league by `odds-check.yml`
-`task=espn-seed`, cache `espn-players-<league>-`, topped up by each paper run within its budget);
+`task=espn-seed`, cache `espn-seed-<league>-`, topped up by each paper run within its budget);
 I1 stays on B and waits for Understat. A league is decided only on a seeded cache (every earlier season ≥ `SEEDED_MIN` 200 matches); the 161 SP1 trades decided at 19:49 on 27 Nov on a partial cache are voided by update events (`bug_sweep`, `voided_bug`) and decided again under "|r2" ids; the 1 Feb read needs `espn_players.judged_ready`. New trades record `model_source`/`feature_source`, older
 ones are B and never rewritten, sections count `models` (§16 note of 27 Nov). For B in I1:
 B needs the match files, and
@@ -1322,8 +1322,9 @@ since 2021/22 have any capture, 25 the JSON the fetcher reads; run 42477795332).
   (`_rank`: found beats not found, then the later fetch, then more tries; CLI `espn-merge`)
   folds it in and out file by file. Publish restores the four seed shards and merges them into
   raw-data's copy (the old `espn-players-<league>-` shards each held every league's folder, so the
-  last one restored overwrote newer copies: the 27 Nov D1/F1 refetch was lost that way; they are
-  still kept alive, no longer restored by publish). Keep-alive rows in caches.yml,
+  last one restored overwrote newer copies: the 27 Nov D1/F1 refetch was lost that way; their
+  restores and keep-alive rows were removed on 28 Nov after 24 h of merges copying nothing new,
+  so GitHub evicts them). Keep-alive rows in caches.yml,
   `cache_archive.FREE`.
 - `player_assist_lab.py` (lead, 26 Nov; free development look, CLI `assist-lab --league`,
   `odds-check.yml` `task=assist-lab`): B's NB2 mixture (`CountCandidate`) on assists

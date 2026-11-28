@@ -1528,7 +1528,8 @@ until PR #278), so their matches were missing from every ESPN pull:
 - **ESPN's data:** one file per football-data match under `data/raw/espn_players/<league>/`
   (`espn_players.fill_cache` / `load_cache`).
   - Each league is seeded once by `odds-check.yml` `task=espn-seed` (cache
-    `espn-players-<league>-`, restored by publish).
+    `espn-seed-<league>-`, one league's folder each, merged into publish's copy file by
+    file; the old `espn-players-<league>-` shards were retired on 28 Nov).
   - Each paper run tops it up within the 120 s budget (at most `ESPN_TOPUP_SECONDS` 45 a
     league). Publish's raw-data cache carries the files on.
   - Until a league is seeded, its matches wait (`no_data`), as B's did.
