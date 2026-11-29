@@ -1011,3 +1011,6 @@
 {"at": "2026-11-29T13:35+00:00", "team": "Hull", "name": "Ansah", "status": "a", "chance": 100, "news": ""}
 {"at": "2026-11-29T13:35+00:00", "team": "Newcastle", "name": "Hall", "status": "a", "chance": 100, "news": ""}
 {"at": "2026-11-29T13:35+00:00", "team": "Sunderland", "name": "Methalie", "status": "a", "chance": 100, "news": ""}
+{"at": "2026-11-29T14:30+00:00", "team": "Brighton", "name": "Dunk", "status": "d", "chance": 75, "news": "Unspecified injury - 75% chance of playing"}
+{"at": "2026-11-29T14:30+00:00", "team": "Newcastle", "name": "Steur", "status": "d", "chance": 75, "news": "Illness - 75% chance of playing"}
+{"at": "2026-11-29T14:30+00:00", "team": "Newcastle", "name": "Fernandez-Pardo", "status": "d", "chance": 75, "news": "Unspecified injury - 75% chance of playing"}
