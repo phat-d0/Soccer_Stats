@@ -40,3 +40,5 @@
 {"league":"CDF","sport":"soccer_france_coupe_de_france","event_id":"9300e1b2fdd6f1cb23967f825f91a546","home":"Saint-Pryv\u00e9 Saint-Hilaire","away":"Selongey","kickoff":"2026-11-28T17:01:00+00:00","fetched_at":"2026-11-28T18:30:56+00:00"}
 {"league":"CDF","sport":"soccer_france_coupe_de_france","event_id":"c2dd6dda67f30c96d8e1b10d1d9ae3df","home":"N\u00eemes Olympique","away":"Grenoble","kickoff":"2026-11-28T17:02:00+00:00","fetched_at":"2026-11-28T18:30:56+00:00"}
 {"league":"CDF","sport":"soccer_france_coupe_de_france","event_id":"da0e182fe5ff1a000d07ffc1a123c024","home":"Nantes","away":"FC Nueillaubiers","kickoff":"2026-11-29T15:00:00+00:00","fetched_at":"2026-11-28T22:01:19+00:00"}
+{"league":"CDF","sport":"soccer_france_coupe_de_france","event_id":"48ca582f7c1b50e2b2bf878392d2e354","home":"FC Limonest","away":"Hauts Lyonnais","kickoff":"2026-11-29T14:02:00+00:00","fetched_at":"2026-11-29T14:51:11+00:00"}
+{"league":"CDF","sport":"soccer_france_coupe_de_france","event_id":"4c3137b341aae9e0dc8907c11937fc5c","home":"FC Limonest","away":"Lyon","kickoff":"2026-11-29T14:02:00+00:00","fetched_at":"2026-11-29T14:51:11+00:00"}
