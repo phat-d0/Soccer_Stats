@@ -1257,3 +1257,11 @@
 {"league":"SWZ","kinds":["inplay55"],"kickoffs":["2026-11-29T13:00:00+00:00"],"fetched_at":"2026-11-29T13:48:24+00:00","status":200,"cost":1,"credits_left":4940399,"events":6,"rows":6}
 {"league":"T1","kinds":["inplay55"],"kickoffs":["2026-11-29T13:00:00+00:00"],"fetched_at":"2026-11-29T13:48:24+00:00","status":200,"cost":1,"credits_left":4940398,"events":11,"rows":3}
 {"league":"SP1","kinds":["inplay55"],"kickoffs":["2026-11-29T13:00:00+00:00"],"fetched_at":"2026-11-29T13:48:24+00:00","status":200,"cost":1,"credits_left":4940397,"events":17,"rows":7}
+{"league":"AUT","kinds":["inplay55"],"kickoffs":["2026-11-29T13:30:00+00:00"],"fetched_at":"2026-11-29T14:18:27+00:00","status":200,"cost":1,"credits_left":4940388,"events":6,"rows":16}
+{"league":"DNK","kinds":["inplay75"],"kickoffs":["2026-11-29T13:00:00+00:00"],"fetched_at":"2026-11-29T14:18:27+00:00","status":200,"cost":1,"credits_left":4940387,"events":8,"rows":10}
+{"league":"N1","kinds":["inplay55"],"kickoffs":["2026-11-29T13:30:00+00:00"],"fetched_at":"2026-11-29T14:18:27+00:00","status":200,"cost":1,"credits_left":4940386,"events":13,"rows":12}
+{"league":"NOR","kinds":["inplay55"],"kickoffs":["2026-11-29T13:30:00+00:00"],"fetched_at":"2026-11-29T14:18:27+00:00","status":200,"cost":1,"credits_left":4940385,"events":10,"rows":6}
+{"league":"SP2","kinds":["inplay75"],"kickoffs":["2026-11-29T13:00:00+00:00"],"fetched_at":"2026-11-29T14:18:27+00:00","status":200,"cost":1,"credits_left":4940384,"events":10,"rows":6}
+{"league":"SWZ","kinds":["inplay75"],"kickoffs":["2026-11-29T13:00:00+00:00"],"fetched_at":"2026-11-29T14:18:27+00:00","status":200,"cost":1,"credits_left":4940383,"events":7,"rows":6}
+{"league":"T1","kinds":["inplay75"],"kickoffs":["2026-11-29T13:00:00+00:00"],"fetched_at":"2026-11-29T14:18:27+00:00","status":200,"cost":1,"credits_left":4940382,"events":11,"rows":3}
+{"league":"SP1","kinds":["inplay75"],"kickoffs":["2026-11-29T13:00:00+00:00"],"fetched_at":"2026-11-29T14:18:27+00:00","status":200,"cost":1,"credits_left":4940381,"events":17,"rows":7}
