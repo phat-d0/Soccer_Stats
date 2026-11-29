@@ -13,3 +13,7 @@
 {"league":"CDR","sport":"soccer_spain_copa_del_rey","event_id":"3a0a94ec95c523203c3eb0cbccf0cbd5","home":"Cultural Leonesa","away":"Castellonense","kickoff":"2026-12-02T19:00:00+00:00","fetched_at":"2026-11-29T14:51:11+00:00"}
 {"league":"CDR","sport":"soccer_spain_copa_del_rey","event_id":"805ea04b6c538478c1a650c599b25bbb","home":"Sabadell FC","away":"Sporting Gij\u00f3n","kickoff":"2026-12-02T19:00:00+00:00","fetched_at":"2026-11-29T14:51:11+00:00"}
 {"league":"CDR","sport":"soccer_spain_copa_del_rey","event_id":"d4038c995040281107d66dda366b6d5b","home":"Zamora CF","away":"Valladolid","kickoff":"2026-12-02T19:00:00+00:00","fetched_at":"2026-11-29T14:51:11+00:00"}
+{"league":"CDR","sport":"soccer_spain_copa_del_rey","event_id":"1487cedcdf27a1dcdd15c1cde3e1303c","home":"Numancia","away":"Athletic Bilbao","kickoff":"2026-12-01T20:00:00+00:00","fetched_at":"2026-11-29T18:06:23+00:00"}
+{"league":"CDR","sport":"soccer_spain_copa_del_rey","event_id":"57698315be7db1369a059fd49321335d","home":"AD Ceuta FC","away":"C\u00e1diz CF","kickoff":"2026-12-02T17:30:00+00:00","fetched_at":"2026-11-29T18:06:23+00:00"}
+{"league":"CDR","sport":"soccer_spain_copa_del_rey","event_id":"7503079a01961d23c1118fe08df595f2","home":"Club Portugalete","away":"Deportivo La Coru\u00f1a","kickoff":"2026-12-02T18:00:00+00:00","fetched_at":"2026-11-29T18:06:23+00:00"}
+{"league":"CDR","sport":"soccer_spain_copa_del_rey","event_id":"84361a5e9ddcf2cf009bcbbb3b2dfe37","home":"Real Jaen","away":"Valencia","kickoff":"2026-12-03T20:00:00+00:00","fetched_at":"2026-11-29T18:06:23+00:00"}
