@@ -1232,3 +1232,4 @@
 {"league":"MEX","kinds":["inplay75"],"kickoffs":["2026-11-29T03:10:00+00:00"],"fetched_at":"2026-11-29T04:28:22+00:00","status":200,"cost":1,"credits_left":4940587,"events":3,"rows":5}
 {"league":"USA","kinds":["inplay55"],"kickoffs":["2026-11-29T03:30:00+00:00"],"fetched_at":"2026-11-29T04:28:22+00:00","status":200,"cost":1,"credits_left":4940586,"events":2,"rows":8}
 {"league":"USA","kinds":["inplay75"],"kickoffs":["2026-11-29T03:30:00+00:00"],"fetched_at":"2026-11-29T04:48:28+00:00","status":200,"cost":1,"credits_left":4940585,"events":2,"rows":8}
+{"league":"JPN","kinds":["inplay55"],"kickoffs":["2026-11-29T05:00:00+00:00"],"fetched_at":"2026-11-29T05:58:26+00:00","status":200,"cost":1,"credits_left":4940570,"events":9,"rows":12}
