@@ -1372,3 +1372,4 @@
 {"league":"BRA","kinds":["inplay55"],"kickoffs":["2026-11-29T21:30:00+00:00","2026-11-29T21:31:00+00:00","2026-11-29T21:32:00+00:00"],"fetched_at":"2026-11-29T22:28:27+00:00","status":200,"cost":1,"credits_left":4940173,"events":12,"rows":15}
 {"league":"BRA","kinds":["inplay75"],"kickoffs":["2026-11-29T21:30:00+00:00","2026-11-29T21:31:00+00:00","2026-11-29T21:32:00+00:00"],"fetched_at":"2026-11-29T22:48:26+00:00","status":200,"cost":1,"credits_left":4940172,"events":12,"rows":20}
 {"league":"BRA","kinds":["inplay55"],"kickoffs":["2026-11-29T22:30:00+00:00"],"fetched_at":"2026-11-29T23:28:35+00:00","status":200,"cost":1,"credits_left":4940171,"events":14,"rows":11}
+{"league":"BRA","kinds":["inplay75"],"kickoffs":["2026-11-29T22:30:00+00:00"],"fetched_at":"2026-11-29T23:48:28+00:00","status":200,"cost":1,"credits_left":4940166,"events":12,"rows":6}
