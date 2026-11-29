@@ -1227,3 +1227,4 @@
 {"league":"ARG","kinds":["inplay75"],"kickoffs":["2026-11-29T01:00:00+00:00"],"fetched_at":"2026-11-29T02:18:20+00:00","status":200,"cost":1,"credits_left":4940597,"events":3,"rows":7}
 {"league":"MEX","kinds":["inplay75"],"kickoffs":["2026-11-29T01:00:00+00:00"],"fetched_at":"2026-11-29T02:18:20+00:00","status":200,"cost":1,"credits_left":4940596,"events":4,"rows":5}
 {"league":"USA","kinds":["inplay55"],"kickoffs":["2026-11-29T01:30:00+00:00"],"fetched_at":"2026-11-29T02:18:20+00:00","status":200,"cost":1,"credits_left":4940595,"events":3,"rows":3}
+{"league":"USA","kinds":["inplay75"],"kickoffs":["2026-11-29T01:30:00+00:00"],"fetched_at":"2026-11-29T02:48:26+00:00","status":200,"cost":1,"credits_left":4940594,"events":3,"rows":2}
