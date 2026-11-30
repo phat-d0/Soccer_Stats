@@ -81,3 +81,4 @@
 {"type":"update","id":"SP1|2627|Sociedad|Sevilla|cornershop1|away","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"2-3 corners"}
 {"type":"update","id":"SP1|2627|Sociedad|Sevilla|cornershop1|home","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"2-3 corners"}
 {"type":"update","id":"SP1|2627|Espanol|Getafe|cornershop1|home","at":"2026-11-30T19:46:31+00:00","book_close_odds":1.66,"book_close_prices":{"over":1.66,"under":2.14},"book_close_fetched_at":"2026-11-30T19:46:13+00:00","book_close_minutes_before":13.8,"clv_book":-0.0010944713433173048}
+{"type":"update","id":"SP1|2627|Espanol|Getafe|cornershop1|home","at":"2026-11-30T22:01:03+00:00","status":"lost","actual":4,"push":false,"profit":-10.0,"score":"4-3 corners","settled_at":"2026-11-30T22:01:03+00:00","result_source":"espn"}
