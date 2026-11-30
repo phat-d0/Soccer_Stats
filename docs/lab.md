@@ -5222,7 +5222,7 @@ once.
 **Verdict:** fail in both designs, on the CLV condition. The study closes. 2024/25 is not spent and
 nothing live changes.
 
-## Late team news (Research lab, 16 Nov 2026; lead's brief; no verdict)
+## Late team news (Research lab, 16 Nov 2026; lead's brief; 30 Nov: untestable at a 15-min cadence and DraftKings' prices)
 
 **Question** (the owner's of 8 Oct; the tuning ceiling's one open lead): do team-news events
 arrive before DraftKings' price moves, how fast does DraftKings react compared with Pinnacle,
@@ -5259,6 +5259,88 @@ then pre-registers the rule here before any CLV is read, and Model evaluation re
 - entry at the first logged moment after the XI;
 - the close at the −15 run;
 - a minimum number of bets set from those counts.
+
+**Step 1 again: counts on the denser log (30 Nov; counts only, no close, CLV or result read; 0
+credits).** Code `lab/late_news.py` (CLI `python -m soccer_stats.lab.late_news --log-dir
+<data-log> --since --until`, log line `LATE_NEWS_COUNTS_JSON`), run on data-log as of 30 Nov
+11:53 UTC. Window: kickoffs after the lineup runs went live (16 Nov 13:10 UTC, PRs #253 and
+#254) up to 30 Nov 11:00. The international break leaves 20–29 Nov: 10 match days.
+
+Model evaluation's flags of 26 Nov are applied:
+- An entry moment must be after the XI and more than 18 min before kickoff, so the −15 close run
+  is never an entry. A match whose only post-XI moment is the close run is not usable.
+- Timing is counted in run steps.
+- The entry prices are set beside the prices at the last moment before the XI, which is the
+  control for disagreement between the books that was already there.
+
+Two definitions:
+- The XI time is the earlier of the two teams' `first_confirmed_at`; both were always seen in the
+  same run.
+- A moment is one download with a Pinnacle and a DraftKings row. The every-book log writes every
+  book on every refresh, so unchanged prices are moments too.
+
+| | 28 Oct–16 Nov (old cadence) | 20–29 Nov (lineup runs) |
+| --- | --- | --- |
+| Matches with an XI / with every-book rows | 199 / 190 | 201 / 194 |
+| Usable (a moment before the XI and an entry moment) | 16 | **139** |
+| XI first seen, min before kickoff (10th / 50th / 90th) | 14 / 29 / 45 | 24 / **44** / 59 |
+| Entry moments per match (0 / 1 / 2) | 174 / 15 / 1 | 55 / 135 / 4 |
+
+- **Usable by league:** E0 18, SP1 15, D1 15, I1 8, F1 13, E1 16, E2 20, E3 22, UCL 12.
+- **The entry.** The lag from the XI to the entry moment is 15 / 20 / 30 min (10th / 50th / 90th
+  percentile). The entry is 24 / 24 / 29 min before kickoff, usually the −25 goalscorer run or
+  the −30 lineup run. There is still only one moment between the XI and the close.
+- **Run-to-run changes,** in the last 120 min, with a median step of about 20 min. Each book's
+  quote changed:
+
+| | Pinnacle | DraftKings |
+| --- | --- | --- |
+| Steps before the XI (471) | 65% | 30% |
+| The step across the XI (172) | 91% | 56% |
+| Steps after it (37) | 87% | 60% |
+
+  DraftKings reacts to the news within one run step about half the time.
+- **At the entry prices, on 139 usable matches (417 sides).**
+  - Pinnacle's fair price moved at least 1 point on 49 matches.
+  - DraftKings' quote had changed on 78.
+  - Pinnacle moved at least 1 point while DraftKings was unchanged on 11 matches (9 sides moved
+    toward).
+  - **DraftKings' price was never at or above Pinnacle's fair price after the XI.** Over all 417
+    sides, DraftKings' price × Pinnacle's fair − 1 is at most −0.5%, median −5.8%. On the 9 sides
+    where Pinnacle moved toward and DraftKings stood still, it is at most −0.5%, median −3.3%. So
+    the rule "bet DraftKings after the news while it lags Pinnacle, at a gap ≥ T" opens **0 bets at
+    T = 0, 1% or 2%**.
+  - **The best of DraftKings, FanDuel, BetMGM and BetRivers** clears Pinnacle's fair price by
+    ≥ 2% on 4 matches at the entry, against 6 at the last moment before the XI (≥ 1%: 6 and 6).
+    The news doesn't open these gaps. They are the line shop's, which the live "Line shop vs
+    Pinnacle" track already tests at every moment.
+
+**Recommendation (Model evaluation agreed, 30 Nov): no rule is pre-registered, and the late-news
+lead closes as untestable at a 15-min cadence and DraftKings' prices** (kickoffs 20–29 Nov, 139
+of 194 matches usable, 16 at the old cadence). This is not a finding of "no news effect". The
+entry comes a median 20 min after the XI, and by then DraftKings has changed on 56% of steps. Any
+window in which DraftKings is stale would sit in the first few minutes after the XI, which this
+log can't see. Only a finer cadence around lineup time, which costs credits, could test that. It
+would need costing first and is the lead's or the owner's call; it isn't recommended, since
+DraftKings' margin is larger than every gap seen here.
+
+The denser log answers the timing questions:
+- the XI is seen about 44 min out;
+- Pinnacle moves across the news step 91% of the time, DraftKings 56%;
+- DraftKings' lag is real but smaller than its margin. Where it hasn't moved yet, its price is
+  still about 3% under Pinnacle's fair price.
+
+A rule needs DraftKings above the fair price, and that happened 0 times in 139 matches.
+
+Model evaluation's power calculation (sd of CLV about 9% from the DraftKings replay, 881 Lean
+bets, CLV range −6.4% to −5.2%; a 2-point edge at 80% power needs about 160 bets) can't be met
+at 0 bets in 10 days. Nothing live changes.
+
+If the owner wants it kept open, the only design with a sample is descriptive, with no bet:
+does DraftKings' next step follow Pinnacle's post-XI move? It would report the share of
+Pinnacle's move DraftKings matches by the next step and the share of sides moving the same way,
+bootstrapped by kickoff cluster, with no CLV or result read. It isn't a betting test, so it needs
+no pre-registration.
 
 ## An xG fallback without Understat (owner via the lead, 26 Nov; FROZEN before any code or fit)
 

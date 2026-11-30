@@ -399,6 +399,11 @@ on 4 Nov; trigger ids):
   and the close-snapshot fix (PR #254) went in on 16 Nov. Research takes the counts again on
   30 Nov (its own scheduled task), then pre-registers (entry at the first moment after the XI,
   close at the −15 run; Model evaluation reviews it first); `docs/lab.md` "Late team news".
+  30 Nov recount (`lab/late_news.py`, counts only, 20–29 Nov): 139 usable matches, XI seen a
+  median 44 min out, one entry moment (about −24 min) before the close. DraftKings' price was
+  never at or above Pinnacle's fair after the XI (max −0.5%, 417 sides), so the rule opens 0
+  bets: no pre-registration (Research, Model evaluation agreed): untestable at a 15-min
+  cadence and DraftKings' prices.
 - 24 Nov 2026 (Research's own scheduled task, done): the corner Blend Lean's §4 development
   gate. 16 Nov's count was short (270 lines on 135 matches, run 43864931801); 24 Nov's met the
   minimum (396 lines on 198 matches, run 45390998977), so the gate ran once (run 45391131059):
@@ -1732,6 +1737,13 @@ since 2021/22 have any capture, 25 the JSON the fetcher reads; run 42477795332).
   and CLV per form, the recovery share R = (LL_b − LL_c)/(LL_b − LL_a), and `proposal` (the
   blend's c − b range below 0 and R ≥ 0.5). `tuning.yml` `phase=xg-fallback`, log line
   `XG_FALLBACK_JSON`.
+- `lab/late_news.py` (Research, 30 Nov; `docs/lab.md` "Late team news"; counts only, no key, never
+  a close or result): from data-log's `team_news/` and every-book log, per match the XI time
+  (`xi_times`), moments with Pinnacle and DraftKings (`moments`), entry moments after the XI and
+  more than `CLOSE_MINUTES` 18 before kickoff, run-to-run changes per book (`step_changes`) and the
+  lag-rule triggers at the entry prices (`THRESHOLDS` 0/1/2%). CLI `python -m
+  soccer_stats.lab.late_news --log-dir --since --until` on a local copy of data-log, log line
+  `LATE_NEWS_COUNTS_JSON`.
 - `lab/dk_gap_counts.py` (lead, 5 Nov; prices only, no key): how many matches a DraftKings vs
   Pinnacle price-gap rule would bet at the bought history's 48 h looks (`look_rows`, `counts`,
   `report`; per league, season, T and freshness; no result, close or CLV read).
