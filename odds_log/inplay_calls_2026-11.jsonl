@@ -1379,3 +1379,4 @@
 {"league":"MEX","kinds":["inplay75"],"kickoffs":["2026-11-30T01:07:00+00:00"],"fetched_at":"2026-11-30T02:25:30+00:00","status":200,"cost":1,"credits_left":4940159,"events":2,"rows":4}
 {"league":"MEX","kinds":["inplay55"],"kickoffs":["2026-11-30T03:00:00+00:00"],"fetched_at":"2026-11-30T03:58:30+00:00","status":200,"cost":1,"credits_left":4940154,"events":1,"rows":5}
 {"league":"MEX","kinds":["inplay75"],"kickoffs":["2026-11-30T03:00:00+00:00"],"fetched_at":"2026-11-30T04:18:29+00:00","status":200,"cost":1,"credits_left":4940153,"events":1,"rows":5}
+{"league":"T1","kinds":["inplay55"],"kickoffs":["2026-11-30T16:00:00+00:00"],"fetched_at":"2026-11-30T16:58:33+00:00","status":200,"cost":1,"credits_left":4940099,"events":11,"rows":5}
