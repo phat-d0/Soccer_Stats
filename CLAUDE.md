@@ -402,7 +402,8 @@ on 4 Nov; trigger ids):
   30 Nov recount (`lab/late_news.py`, counts only, 20–29 Nov): 139 usable matches, XI seen a
   median 44 min out, one entry moment (about −24 min) before the close. DraftKings' price was
   never at or above Pinnacle's fair after the XI (max −0.5%, 417 sides), so the rule opens 0
-  bets: Research recommends no pre-registration (untestable at DraftKings' prices).
+  bets: no pre-registration (Research, Model evaluation agreed): untestable at a 15-min
+  cadence and DraftKings' prices.
 - 24 Nov 2026 (Research's own scheduled task, done): the corner Blend Lean's §4 development
   gate. 16 Nov's count was short (270 lines on 135 matches, run 43864931801); 24 Nov's met the
   minimum (396 lines on 198 matches, run 45390998977), so the gate ran once (run 45391131059):

@@ -5222,7 +5222,7 @@ once.
 **Verdict:** fail in both designs, on the CLV condition. The study closes. 2024/25 is not spent and
 nothing live changes.
 
-## Late team news (Research lab, 16 Nov 2026; lead's brief; 30 Nov: untestable at DraftKings' prices)
+## Late team news (Research lab, 16 Nov 2026; lead's brief; 30 Nov: untestable at a 15-min cadence and DraftKings' prices)
 
 **Question** (the owner's of 8 Oct; the tuning ceiling's one open lead): do team-news events
 arrive before DraftKings' price moves, how fast does DraftKings react compared with Pinnacle,
@@ -5315,8 +5315,16 @@ Two definitions:
     The news doesn't open these gaps. They are the line shop's, which the live "Line shop vs
     Pinnacle" track already tests at every moment.
 
-**Recommendation: no rule is pre-registered, and the late-news lead closes as untestable at
-DraftKings' prices.** The denser log answers the timing questions:
+**Recommendation (Model evaluation agreed, 30 Nov): no rule is pre-registered, and the late-news
+lead closes as untestable at a 15-min cadence and DraftKings' prices** (kickoffs 20–29 Nov, 139
+of 194 matches usable, 16 at the old cadence). This is not a finding of "no news effect". The
+entry comes a median 20 min after the XI, and by then DraftKings has changed on 56% of steps. Any
+window in which DraftKings is stale would sit in the first few minutes after the XI, which this
+log can't see. Only a finer cadence around lineup time, which costs credits, could test that. It
+would need costing first and is the lead's or the owner's call; it isn't recommended, since
+DraftKings' margin is larger than every gap seen here.
+
+The denser log answers the timing questions:
 - the XI is seen about 44 min out;
 - Pinnacle moves across the news step 91% of the time, DraftKings 56%;
 - DraftKings' lag is real but smaller than its margin. Where it hasn't moved yet, its price is
@@ -5329,7 +5337,10 @@ bets, CLV range −6.4% to −5.2%; a 2-point edge at 80% power needs about 160 
 at 0 bets in 10 days. Nothing live changes.
 
 If the owner wants it kept open, the only design with a sample is descriptive, with no bet:
-does DraftKings' next step follow Pinnacle's post-XI move? It isn't a betting test.
+does DraftKings' next step follow Pinnacle's post-XI move? It would report the share of
+Pinnacle's move DraftKings matches by the next step and the share of sides moving the same way,
+bootstrapped by kickoff cluster, with no CLV or result read. It isn't a betting test, so it needs
+no pre-registration.
 
 ## An xG fallback without Understat (owner via the lead, 26 Nov; FROZEN before any code or fit)
 
