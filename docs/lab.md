@@ -200,6 +200,11 @@ through `nested` and `metrics.evaluate` with the same locked-holdout discipline.
 Recommendation: run 1 next (free, and the best chance of a market the models can beat),
 then 2 once the logs hold enough matches.
 
+*Update, 30 Nov:* idea 2 (and the lag in idea 3) closed as untestable at DraftKings' prices: after
+the XI, DraftKings was never at or above Pinnacle's fair price ("Late team news"). So a
+player-based, lineup-aware 1X2 model has no route to an edge at DraftKings' prices for now: the
+lineup news is priced in by the time we can see it.
+
 ## Bake-off 2: 1X2 on the English lower leagues (pre-registered 2026-10-07, before any run)
 
 **Question:** in the Championship (E1), League One (E2) and League Two (E3), where

@@ -1,6 +1,6 @@
 {
  "kind": "research_overview",
- "generated": "2026-11-26",
+ "generated": "2026-11-30",
  "note": "Every research study to date, one row each, from the verdicts recorded in docs/lab.md, docs/edge.md, docs/totals.md, docs/leagues.md and docs/player_props.md. CLV and ROI are per $1 against Pinnacle's margin-free close; ranges are 95% and resample matches. Nothing here has beaten Pinnacle's close.",
  "areas": [
   {
@@ -157,6 +157,17 @@
    "sample": "8,671 matches, five Understat leagues, 2019/20–2023/24 (2024/25 locked); E1–E3 beside them; run 45783076386",
    "result": "No proposal. Goals-only costs the raw model +0.0060 log loss (+0.0036 to +0.0084), but the blend only +0.00005 (−0.0004 to +0.0005); Lean's CLV is −2.44% with xG vs −2.54% without. A shots-on-target proxy recovers 12% of xG's gain (−54% to +48%). Nothing live changes; xG comes back when Understat does.",
    "doc": "docs/lab.md: An xG fallback without Understat"
+  },
+  {
+   "id": "late_news",
+   "area": "model",
+   "name": "Late team news at DraftKings",
+   "when": "2026-11-30",
+   "verdict": "withdrawn",
+   "question": "After the confirmed lineups are out, does DraftKings lag Pinnacle long enough to bet its price before it moves?",
+   "sample": "Kickoffs 20–29 Nov 2026, nine live competitions: 139 of 194 matches usable (16 at the old cadence); counts only, no close, CLV or result read",
+   "result": "Untestable at a 15-min cadence and DraftKings' prices. The XI is seen a median 44 min before kickoff; across that step Pinnacle's price changed 91% of the time and DraftKings' 56%. After the XI, DraftKings' price was never at or above Pinnacle's fair price (at most −0.5% over 417 sides), so the rule would open 0 bets. Closed without a pre-registration.",
+   "doc": "docs/lab.md: Late team news"
   },
   {
    "id": "lean_bt",
