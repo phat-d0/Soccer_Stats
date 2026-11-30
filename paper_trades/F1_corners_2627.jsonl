@@ -179,3 +179,11 @@
 {"type":"update","id":"F1|2627|Nice|Troyes|corners|home|4.5|dk","at":"2026-11-28T22:01:24+00:00","status":"lost","actual":7,"push":false,"profit":-10.0,"score":"7-7 corners","settled_at":"2026-11-28T22:01:24+00:00","result_source":"espn"}
 {"type":"update","id":"F1|2627|Auxerre|Marseille|corners|home|3.5","at":"2026-11-29T13:46:19+00:00","close_odds":2.18,"close_prices":{"over":1.65,"under":2.18},"close_fetched_at":"2026-11-29T13:45:57+00:00","close_minutes_before":14.1,"close_snapshot":"close","clv_pinnacle":-0.040763135946622286,"beat_close_pinnacle":false,"close_missing":null}
 {"type":"update","id":"F1|2627|Auxerre|Marseille|corners|home|3.5","at":"2026-11-29T16:00:58+00:00","status":"lost","actual":7,"push":false,"profit":-10.0,"score":"7-7 corners","settled_at":"2026-11-29T16:00:58+00:00","result_source":"espn"}
+{"type":"update","id":"F1|2627|Le Havre|Strasbourg|corners|away|4.5","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"5-3 corners"}
+{"type":"update","id":"F1|2627|Nice|Troyes|corners|away|3.5","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"7-7 corners"}
+{"type":"update","id":"F1|2627|Nice|Troyes|corners|home|4.5","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"7-7 corners"}
+{"type":"update","id":"F1|2627|Le Havre|Strasbourg|corners|away|4.5|dk","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"5-3 corners"}
+{"type":"update","id":"F1|2627|Nice|Troyes|corners|away|4.5|dk","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"7-7 corners"}
+{"type":"update","id":"F1|2627|Nice|Troyes|corners|home|4.5|dk","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"7-7 corners"}
+{"type":"update","id":"F1|2627|Brest|Paris FC|corners|home|3.5","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"3-5 corners"}
+{"type":"update","id":"F1|2627|Auxerre|Marseille|corners|home|3.5","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"7-7 corners"}

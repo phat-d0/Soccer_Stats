@@ -4,3 +4,5 @@
 {"type":"update","id":"I1|2627|Torino|Lazio|cornerlean|home","at":"2026-11-28T19:01:07+00:00","status":"lost","actual":3,"push":false,"profit":-10.0,"score":"3-8 corners","settled_at":"2026-11-28T19:01:07+00:00","result_source":"espn"}
 {"type":"update","id":"I1|2627|Sassuolo|Napoli|cornerlean|home","at":"2026-11-29T13:46:19+00:00","close_odds":2.25,"close_prices":{"over":2.25,"under":1.61},"close_fetched_at":"2026-11-29T13:45:57+00:00","close_minutes_before":14.1,"close_snapshot":"close","clv_pinnacle":-0.07787439613526548,"beat_close_pinnacle":false,"close_missing":null}
 {"type":"update","id":"I1|2627|Sassuolo|Napoli|cornerlean|home","at":"2026-11-29T16:00:58+00:00","status":"lost","actual":1,"push":false,"profit":-10.0,"score":"1-10 corners","settled_at":"2026-11-29T16:00:58+00:00","result_source":"espn"}
+{"type":"update","id":"I1|2627|Torino|Lazio|cornerlean|home","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"3-8 corners"}
+{"type":"update","id":"I1|2627|Sassuolo|Napoli|cornerlean|home","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"1-10 corners"}

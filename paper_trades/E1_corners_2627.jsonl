@@ -222,3 +222,9 @@
 {"type":"update","id":"E1|2627|Millwall|Burnley|corners|home|5.5","at":"2026-11-28T17:06:03+00:00","status":"lost","actual":10,"push":false,"profit":-10.0,"score":"10-6 corners","settled_at":"2026-11-28T17:06:03+00:00","result_source":"espn"}
 {"type":"update","id":"E1|2627|West Brom|Bristol City|corners|home|6.5","at":"2026-11-28T17:06:03+00:00","status":"lost","actual":10,"push":false,"profit":-10.0,"score":"10-4 corners","settled_at":"2026-11-28T17:06:03+00:00","result_source":"espn"}
 {"type":"update","id":"E1|2627|West Ham|Stoke|corners|home|6.5","at":"2026-11-28T17:06:03+00:00","status":"won","actual":10,"push":false,"profit":10.2,"score":"10-2 corners","settled_at":"2026-11-28T17:06:03+00:00","result_source":"espn"}
+{"type":"update","id":"E1|2627|Millwall|Burnley|corners|home|5.5","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"10-6 corners"}
+{"type":"update","id":"E1|2627|West Brom|Bristol City|corners|home|6.5","at":"2026-11-30T10:35:44+00:00","result_check":"mismatch","check_score":"9-4 corners"}
+{"type":"update","id":"E1|2627|Southampton|Middlesbrough|corners|away|5.5","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"6-6 corners"}
+{"type":"update","id":"E1|2627|Blackburn|Charlton|corners|away|4.5","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"8-7 corners"}
+{"type":"update","id":"E1|2627|Preston|Norwich|corners|away|5.5","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"2-13 corners"}
+{"type":"update","id":"E1|2627|West Ham|Stoke|corners|home|6.5","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"10-2 corners"}

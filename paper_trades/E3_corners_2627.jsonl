@@ -93,3 +93,7 @@
 {"type":"update","id":"E3|2627|Salford|Gillingham|corners|home|6.5","at":"2026-11-28T17:06:03+00:00","status":"lost","actual":8,"push":false,"profit":-10.0,"score":"8-7 corners","settled_at":"2026-11-28T17:06:03+00:00","result_source":"espn"}
 {"type":"update","id":"E3|2627|Shrewsbury|Cheltenham|corners|home|5.5","at":"2026-11-28T17:06:03+00:00","status":"lost","actual":8,"push":false,"profit":-10.0,"score":"8-3 corners","settled_at":"2026-11-28T17:06:03+00:00","result_source":"espn"}
 {"type":"update","id":"E3|2627|Swindon|Chesterfield|corners|home|3.5","at":"2026-11-28T17:06:03+00:00","status":"won","actual":4,"push":false,"profit":6.3,"score":"4-5 corners","settled_at":"2026-11-28T17:06:03+00:00","result_source":"espn"}
+{"type":"update","id":"E3|2627|Colchester|York|corners|away|4.5","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"2-11 corners"}
+{"type":"update","id":"E3|2627|Salford|Gillingham|corners|home|6.5","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"8-7 corners"}
+{"type":"update","id":"E3|2627|Shrewsbury|Cheltenham|corners|home|5.5","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"8-3 corners"}
+{"type":"update","id":"E3|2627|Swindon|Chesterfield|corners|home|3.5","at":"2026-11-30T10:35:44+00:00","result_check":"mismatch","check_score":"4-4 corners"}

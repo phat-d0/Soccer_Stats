@@ -3199,3 +3199,10 @@
 {"type":"update","id":"F1|2627|Paris FC|Le Mans","at":"2026-11-29T19:21:20+00:00","pinnacle_live_close_prices":{"home":1.45,"draw":4.81,"away":6.84},"pinnacle_live_fetched_at":"2026-11-29T19:20:41+00:00","pinnacle_live_minutes_before":8319.3,"clv_pinnacle_live":-0.13015829439320603}
 {"type":"update","id":"F1|2627|Troyes|Lyon","at":"2026-11-29T19:21:20+00:00","pinnacle_live_close_prices":{"home":4.13,"draw":3.76,"away":1.88},"pinnacle_live_fetched_at":"2026-11-29T19:20:41+00:00","pinnacle_live_minutes_before":8319.3,"clv_pinnacle_live":-0.1381420255690905}
 {"type":"update","id":"F1|2627|Rennes|Brest","at":"2026-11-29T19:21:20+00:00","pinnacle_live_close_prices":{"home":1.96,"draw":3.78,"away":3.81},"pinnacle_live_fetched_at":"2026-11-29T19:20:41+00:00","pinnacle_live_minutes_before":8319.3,"clv_pinnacle_live":0.0032920984478044257}
+{"type":"update","id":"F1|2627|Brest|Paris FC","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"1-0","clv_pinnacle":-0.07755385335136178}
+{"type":"update","id":"F1|2627|Paris SG|Lorient","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"2-0","clv_pinnacle":-0.2690765196208441}
+{"type":"update","id":"F1|2627|Nice|Troyes","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"4-1","clv_pinnacle":-0.054612088780306545}
+{"type":"update","id":"F1|2627|Toulouse|Rennes|lean","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"3-2","clv_pinnacle":-0.19326617303825344}
+{"type":"update","id":"F1|2627|Toulouse|Rennes","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"3-2","clv_pinnacle":0.11919351849269333}
+{"type":"update","id":"F1|2627|Le Mans|Lille","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"2-1","clv_pinnacle":0.05682882397050237}
+{"type":"update","id":"F1|2627|Auxerre|Marseille","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"0-2","clv_pinnacle":-0.07431318665376296}

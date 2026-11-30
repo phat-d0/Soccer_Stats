@@ -373,3 +373,10 @@
 {"type":"update","id":"E1|2627|Bolton|Blackburn|lineshop1","at":"2026-11-29T11:36:22+00:00","close_odds":2.32,"close_prices":{"home":2.32,"draw":3.59,"away":2.96},"close_fetched_at":"2026-11-29T11:35:20+00:00","close_minutes_before":8694.7,"clv_pinnacle":0.035675966587940255,"beat_close_pinnacle":true,"book_close_odds":2.5,"book_close_prices":{"home":2.5,"draw":3.5,"away":2.7},"book_close_fetched_at":"2026-11-29T11:34:43+00:00","book_close_minutes_before":8695.3,"clv_book":-0.04839788447422455}
 {"type":"update","id":"E1|2627|Swansea|Cardiff|lineshop","at":"2026-11-29T14:06:22+00:00","status":"lost","score":"3-0","profit":-10.0,"settled_at":"2026-11-29T14:06:22+00:00","result_source":"espn"}
 {"type":"update","id":"E1|2627|Swansea|Cardiff|lineshop1","at":"2026-11-29T14:06:22+00:00","status":"lost","score":"3-0","profit":-10.0,"settled_at":"2026-11-29T14:06:22+00:00","result_source":"espn"}
+{"type":"update","id":"E1|2627|Swansea|Cardiff|lineshop","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"3-0"}
+{"type":"update","id":"E1|2627|Swansea|Cardiff|lineshop1","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"3-0"}
+{"type":"update","id":"E1|2627|Lincoln|Wolves|lineshop1","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"0-0"}
+{"type":"update","id":"E1|2627|QPR|Sheffield United|lineshop1","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"1-1"}
+{"type":"update","id":"E1|2627|Birmingham|Bolton|lineshop1","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"2-4"}
+{"type":"update","id":"E1|2627|West Ham|Stoke|lineshop","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"1-0"}
+{"type":"update","id":"E1|2627|West Ham|Stoke|lineshop1","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"1-0"}
