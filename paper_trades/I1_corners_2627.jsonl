@@ -236,3 +236,4 @@
 {"type":"update","id":"I1|2627|Sassuolo|Napoli|corners|home|4.5","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"1-10 corners"}
 {"type":"update","id":"I1|2627|Roma|Monza|corners|home|7.5","at":"2026-11-30T10:35:44+00:00","result_check":"ok","check_score":"3-4 corners"}
 {"type":"update","id":"I1|2627|Cagliari|Milan|corners|away|5.5|dk","at":"2026-11-30T21:47:34+00:00","status":"lost","actual":7,"push":false,"profit":-10.0,"score":"2-7 corners","settled_at":"2026-11-30T21:47:34+00:00","result_source":"espn"}
+{"type":"update","id":"I1|2627|Cagliari|Milan|corners|away|5.5|dk","at":"2026-12-01T11:59:22+00:00","result_check":"ok","check_score":"2-7 corners"}
