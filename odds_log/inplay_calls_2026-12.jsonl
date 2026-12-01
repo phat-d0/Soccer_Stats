@@ -1,2 +1,3 @@
 {"league":"DFBP","kinds":["inplay55"],"kickoffs":["2026-12-01T17:00:00+00:00","2026-12-01T17:00:01+00:00"],"fetched_at":"2026-12-01T17:58:35+00:00","status":200,"cost":1,"credits_left":4999902,"events":8,"rows":4}
 {"league":"DFBP","kinds":["inplay75"],"kickoffs":["2026-12-01T17:00:00+00:00","2026-12-01T17:00:01+00:00"],"fetched_at":"2026-12-01T18:18:33+00:00","status":200,"cost":1,"credits_left":4999896,"events":8,"rows":4}
+{"league":"CDR","kinds":["inplay55"],"kickoffs":["2026-12-01T18:00:00+00:00"],"fetched_at":"2026-12-01T18:58:33+00:00","status":200,"cost":1,"credits_left":4999891,"events":30,"rows":5}
