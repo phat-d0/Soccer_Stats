@@ -14,3 +14,5 @@
 {"league":"DFBP","sport":"soccer_germany_dfb_pokal","event_id":"0ae48d3e3c8b8418a16ce740bea526a8","home":"Bayer Leverkusen","away":"RB Leipzig","kickoff":"2026-12-02T17:00:00+00:00","fetched_at":"2026-11-04T17:06:33+00:00"}
 {"league":"DFBP","sport":"soccer_germany_dfb_pokal","event_id":"c4512e2fdfb536f21ecd25d2fb23b8df","home":"VfL Bochum","away":"Augsburg","kickoff":"2026-12-02T19:45:00+00:00","fetched_at":"2026-11-04T17:06:33+00:00"}
 {"league":"DFBP","sport":"soccer_germany_dfb_pokal","event_id":"1ddfef2420de06d39d39b6a5112d63da","home":"Eintracht Frankfurt","away":"Borussia Dortmund","kickoff":"2026-12-02T19:45:00+00:00","fetched_at":"2026-11-04T17:06:33+00:00"}
+{"league":"DFBP","sport":"soccer_germany_dfb_pokal","event_id":"b5f465ecd8f5f2a7cdb74b729ab10b34","home":"Holstein Kiel","away":"1. FC K\u00f6ln","kickoff":"2026-12-01T17:00:01+00:00","fetched_at":"2026-12-01T17:04:44+00:00"}
+{"league":"DFBP","sport":"soccer_germany_dfb_pokal","event_id":"5501e3d975076b40a8346ad357f811bd","home":"VfB Stuttgart","away":"Dynamo Dresden","kickoff":"2026-12-01T17:00:01+00:00","fetched_at":"2026-12-01T17:04:44+00:00"}
