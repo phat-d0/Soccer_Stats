@@ -6408,3 +6408,5 @@
 {"type":"update","id":"E0|2627|Liverpool|Sunderland|lineshop1","at":"2026-12-02T21:46:33+00:00","status":"won","score":"2-1","profit":4.8,"settled_at":"2026-12-02T21:46:33+00:00","result_source":"espn"}
 {"type":"update","id":"E0|2627|Man City|Leeds|lineshop","at":"2026-12-02T21:46:33+00:00","status":"lost","score":"2-0","profit":-10.0,"settled_at":"2026-12-02T21:46:33+00:00","result_source":"espn"}
 {"type":"update","id":"E0|2627|Man City|Leeds|lineshop1","at":"2026-12-02T21:46:33+00:00","status":"lost","score":"2-0","profit":-10.0,"settled_at":"2026-12-02T21:46:33+00:00","result_source":"espn"}
+{"type":"update","id":"E0|2627|Newcastle|Man United|lineshop1","at":"2026-12-02T22:16:23+00:00","status":"won","score":"2-1","profit":15.5,"settled_at":"2026-12-02T22:16:23+00:00","result_source":"espn"}
+{"type":"update","id":"E0|2627|Newcastle|Man United|lineshop","at":"2026-12-02T22:16:23+00:00","status":"won","score":"2-1","profit":13.3,"settled_at":"2026-12-02T22:16:23+00:00","result_source":"espn"}
