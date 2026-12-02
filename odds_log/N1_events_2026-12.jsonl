@@ -7,3 +7,5 @@
 {"league":"N1","sport":"soccer_netherlands_eredivisie","event_id":"ab69b4103cc49d598c7608d48c77ce26","home":"Ajax","away":"FC Utrecht","kickoff":"2026-12-06T13:30:00+00:00","fetched_at":"2026-11-26T16:18:21+00:00"}
 {"league":"N1","sport":"soccer_netherlands_eredivisie","event_id":"e16ca74d26d0cc7836959df77eb59649","home":"Go Ahead Eagles","away":"FC Twente Enschede","kickoff":"2026-12-06T13:30:00+00:00","fetched_at":"2026-11-26T16:18:21+00:00"}
 {"league":"N1","sport":"soccer_netherlands_eredivisie","event_id":"545246609841359c1d1f16568aa9b32a","home":"ADO Den Haag","away":"Excelsior","kickoff":"2026-12-06T15:45:00+00:00","fetched_at":"2026-11-26T16:18:21+00:00"}
+{"league":"N1","sport":"soccer_netherlands_eredivisie","event_id":"934a2ba8a412b331d1802edeeda65293","home":"FC Utrecht","away":"Fortuna Sittard","kickoff":"2026-12-12T15:30:00+00:00","fetched_at":"2026-12-02T18:16:18+00:00"}
+{"league":"N1","sport":"soccer_netherlands_eredivisie","event_id":"8c0641fec0c62f210b271f1014121057","home":"Heerenveen","away":"Go Ahead Eagles","kickoff":"2026-12-12T17:45:00+00:00","fetched_at":"2026-12-02T18:16:18+00:00"}
