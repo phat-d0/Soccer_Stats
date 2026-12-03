@@ -244,3 +244,8 @@
 {"type":"update","id":"SP1|2627|Sociedad|Real Madrid|corners|away|6.5|dk","at":"2026-12-02T20:01:37+00:00","status":"lost","actual":12,"push":false,"profit":-10.0,"score":"4-12 corners","settled_at":"2026-12-02T20:01:37+00:00","result_source":"espn"}
 {"type":"update","id":"SP1|2627|Sociedad|Real Madrid|corners|home|4.5|dk","at":"2026-12-02T20:01:37+00:00","status":"lost","actual":4,"push":false,"profit":-10.0,"score":"4-12 corners","settled_at":"2026-12-02T20:01:37+00:00","result_source":"espn"}
 {"type":"update","id":"SP1|2627|Sociedad|Real Madrid|corners|away|5.5|dk","at":"2026-12-02T20:01:37+00:00","status":"lost","actual":12,"push":false,"profit":-10.0,"score":"4-12 corners","settled_at":"2026-12-02T20:01:37+00:00","result_source":"espn"}
+{"type":"update","id":"SP1|2627|Sociedad|Real Madrid|corners|away|5.5","at":"2026-12-03T15:14:49+00:00","result_check":"ok","check_score":"4-12 corners"}
+{"type":"update","id":"SP1|2627|Sociedad|Real Madrid|corners|home|4.5","at":"2026-12-03T15:14:49+00:00","result_check":"ok","check_score":"4-12 corners"}
+{"type":"update","id":"SP1|2627|Sociedad|Real Madrid|corners|away|6.5|dk","at":"2026-12-03T15:14:49+00:00","result_check":"ok","check_score":"4-12 corners"}
+{"type":"update","id":"SP1|2627|Sociedad|Real Madrid|corners|home|4.5|dk","at":"2026-12-03T15:14:49+00:00","result_check":"ok","check_score":"4-12 corners"}
+{"type":"update","id":"SP1|2627|Sociedad|Real Madrid|corners|away|5.5|dk","at":"2026-12-03T15:14:49+00:00","result_check":"ok","check_score":"4-12 corners"}

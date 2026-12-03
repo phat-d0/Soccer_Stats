@@ -91,3 +91,7 @@
 {"type":"update","id":"E2|2627|Mansfield|Stockport|corners|away|5.5","at":"2026-12-01T22:01:15+00:00","status":"won","actual":2,"push":false,"profit":8.8,"score":"4-2 corners","settled_at":"2026-12-01T22:01:15+00:00","result_source":"espn"}
 {"type":"update","id":"E2|2627|Notts County|AFC Wimbledon|corners|home|5.5","at":"2026-12-01T22:01:15+00:00","status":"won","actual":4,"push":false,"profit":9.6,"score":"4-3 corners","settled_at":"2026-12-01T22:01:15+00:00","result_source":"espn"}
 {"type":"update","id":"E2|2627|Reading|Doncaster|corners|home|6.5","at":"2026-12-01T22:01:15+00:00","status":"lost","actual":8,"push":false,"profit":-10.0,"score":"8-5 corners","settled_at":"2026-12-01T22:01:15+00:00","result_source":"espn"}
+{"type":"update","id":"E2|2627|Leyton Orient|Peterboro|corners|away|5.5","at":"2026-12-03T15:14:49+00:00","result_check":"ok","check_score":"3-2 corners"}
+{"type":"update","id":"E2|2627|Mansfield|Stockport|corners|away|5.5","at":"2026-12-03T15:14:49+00:00","result_check":"ok","check_score":"4-2 corners"}
+{"type":"update","id":"E2|2627|Notts County|AFC Wimbledon|corners|home|5.5","at":"2026-12-03T15:14:49+00:00","result_check":"ok","check_score":"4-3 corners"}
+{"type":"update","id":"E2|2627|Reading|Doncaster|corners|home|6.5","at":"2026-12-03T15:14:49+00:00","result_check":"ok","check_score":"8-5 corners"}

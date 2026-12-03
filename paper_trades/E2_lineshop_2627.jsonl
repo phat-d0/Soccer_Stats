@@ -478,3 +478,10 @@
 {"type":"update","id":"E2|2627|Burton|Wigan|lineshop1","at":"2026-12-01T22:01:15+00:00","status":"lost","score":"1-1","profit":-10.0,"settled_at":"2026-12-01T22:01:15+00:00","result_source":"espn"}
 {"type":"update","id":"E2|2627|Reading|Doncaster|lineshop1","at":"2026-12-01T22:01:15+00:00","status":"won","score":"1-2","profit":48.0,"settled_at":"2026-12-01T22:01:15+00:00","result_source":"espn"}
 {"type":"update","id":"E2|2627|Reading|Doncaster|lineshop","at":"2026-12-01T22:01:15+00:00","status":"lost","score":"1-2","profit":-10.0,"settled_at":"2026-12-01T22:01:15+00:00","result_source":"espn"}
+{"type":"update","id":"E2|2627|Leyton Orient|Peterboro|lineshop1","at":"2026-12-03T15:14:49+00:00","result_check":"ok","check_score":"2-1"}
+{"type":"update","id":"E2|2627|Cambridge|Leicester|lineshop1","at":"2026-12-03T15:14:49+00:00","result_check":"ok","check_score":"3-0"}
+{"type":"update","id":"E2|2627|Leyton Orient|Peterboro|lineshop","at":"2026-12-03T15:14:49+00:00","result_check":"ok","check_score":"2-1"}
+{"type":"update","id":"E2|2627|Burton|Wigan|lineshop","at":"2026-12-03T15:14:49+00:00","result_check":"ok","check_score":"1-1"}
+{"type":"update","id":"E2|2627|Burton|Wigan|lineshop1","at":"2026-12-03T15:14:49+00:00","result_check":"ok","check_score":"1-1"}
+{"type":"update","id":"E2|2627|Reading|Doncaster|lineshop1","at":"2026-12-03T15:14:49+00:00","result_check":"ok","check_score":"1-2"}
+{"type":"update","id":"E2|2627|Reading|Doncaster|lineshop","at":"2026-12-03T15:14:49+00:00","result_check":"ok","check_score":"1-2"}
