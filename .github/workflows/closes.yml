@@ -74,12 +74,21 @@ jobs:
           REF: ${{ github.ref_name }}
         run: |
           plan="$RUNNER_TEMP/plan.json"
+          # The planner's own record of its last publish.yml dispatch (any kind; lead, 3 Dec):
+          # GitHub's runs list lagged about 80 min on 2 Dec, so the heartbeat skips while this
+          # planner dispatched publish itself under 75 min ago (close_runs.heartbeat_check).
+          own_publish=""
+          mark_publish() { own_publish=$(date -u +%Y-%m-%dT%H:%M:%SZ); }
           heartbeat() {
             last=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/publish.yml/runs?branch=$REF&per_page=1" \
               --jq '.workflow_runs[0].created_at // ""' 2>/dev/null || echo "?")
             if [ "$last" = "?" ]; then echo "Heartbeat: could not read publish runs"; return 0; fi
-            if [ "$(uv run --frozen soccer-stats publish-heartbeat --last "$last")" = "due" ]; then
+            hb=$(uv run --frozen soccer-stats publish-heartbeat --last "$last" --own "$own_publish" < /dev/null)
+            if [ "$hb" = "own" ]; then
+              echo "Heartbeat: skipped at $(date -u +%Y-%m-%dT%H:%M:%SZ): the runs list says last run ${last:-none}, but this planner dispatched publish.yml at $own_publish"
+            elif [ "$hb" = "due" ]; then
               if gh workflow run publish.yml --ref "$REF" < /dev/null; then
+                mark_publish
                 echo "Heartbeat: dispatched publish.yml at $(date -u +%Y-%m-%dT%H:%M:%SZ) (last run ${last:-none})"
               else
                 echo "Heartbeat: dispatch of publish.yml failed at $(date -u +%Y-%m-%dT%H:%M:%SZ)"
@@ -110,20 +119,35 @@ jobs:
           # more (kind close); a close only while its first kickoff is 4 min or more away.
           watches="$RUNNER_TEMP/watches.txt"
           : > "$watches"
+          list_runs() {
+            gh api "repos/$GITHUB_REPOSITORY/actions/workflows/publish.yml/runs?branch=$REF&per_page=20" \
+              --jq '[.workflow_runs[] | {created_at, status, conclusion}]' < /dev/null > "$1" 2>/dev/null \
+              || : > "$1"
+          }
           watchdog() {
             [ -s "$watches" ] || return 0
             now=$(date +%s)
             : > "$watches.next"
             while read -r due wkind wat wkick wlabel; do
               if [ "$due" -gt "$now" ]; then echo "$due $wkind $wat $wkick $wlabel" >> "$watches.next"; continue; fi
-              gh api "repos/$GITHUB_REPOSITORY/actions/workflows/publish.yml/runs?branch=$REF&per_page=20" \
-                --jq '[.workflow_runs[] | {created_at, status, conclusion}]' < /dev/null > "$RUNNER_TEMP/runs.json" 2>/dev/null \
-                || : > "$RUNNER_TEMP/runs.json"
+              list_runs "$RUNNER_TEMP/runs.json"
               kick=""
               if [ "$wkick" != "-" ]; then kick="$wkick"; fi
-              if [ "$(uv run --frozen soccer-stats close-watchdog --kind "$wkind" --dispatched "$wat" \
-                    --kickoff "$kick" --runs "$RUNNER_TEMP/runs.json" < /dev/null)" = "redispatch" ]; then
+              verdict=$(uv run --frozen soccer-stats close-watchdog --kind "$wkind" --dispatched "$wat" \
+                    --kickoff "$kick" --runs "$RUNNER_TEMP/runs.json" < /dev/null)
+              if [ "$verdict" = "redispatch" ]; then
+                # The runs list can lag (2 Dec): read it once more about a minute later first.
+                sleep 60
+                list_runs "$RUNNER_TEMP/runs_again.json"
+                verdict=$(uv run --frozen soccer-stats close-watchdog --kind "$wkind" --dispatched "$wat" \
+                      --kickoff "$kick" --runs "$RUNNER_TEMP/runs.json" \
+                      --runs-again "$RUNNER_TEMP/runs_again.json" < /dev/null)
+              fi
+              if [ "$verdict" = "found" ]; then
+                echo "Close watchdog: the run for the $wlabel $wkind showed only on a second read of the runs list; nothing re-sent"
+              elif [ "$verdict" = "redispatch" ]; then
                 if gh workflow run publish.yml --ref "$REF" -f run_kind=close < /dev/null; then
+                  mark_publish
                   echo "Close watchdog: re-dispatched publish.yml (no run started for the $wlabel $wkind)"
                 else
                   echo "Close watchdog: re-dispatch of publish.yml failed for the $wlabel $wkind at $(date -u +%Y-%m-%dT%H:%M:%SZ)"
@@ -184,6 +208,7 @@ jobs:
             if [ "$kind" = "close" ] && [ "$lastkick" != "-" ]; then args+=(-f "close_until=$lastkick"); fi
             sent=$(date -u +%Y-%m-%dT%H:%M:%SZ)
             if gh workflow run "$wf" --ref "$REF" "${args[@]}" < /dev/null; then
+              if [ "$wf" = "publish.yml" ]; then mark_publish; fi
               echo "Dispatched $wf ($kind) at $sent"
             else
               echo "Dispatch of $wf failed at $sent"

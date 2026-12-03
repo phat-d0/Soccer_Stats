@@ -113,6 +113,34 @@ def heartbeat_due(last_created, now, every: pd.Timedelta = HEARTBEAT) -> bool:
     return pd.Timestamp(now) - last >= every
 
 
+# A lagging runs list (lead, 3 Dec): on 2 Dec 17:45-18:18 GitHub's list of publish runs was
+# about 80 minutes behind ("last run 16:25" while runs went every few minutes), so the
+# heartbeat dispatched publish.yml eight times and the close watchdog re-sent two closes whose
+# runs had started. An extra dispatch can push a pending goalscorer or lineup run out of
+# publish's concurrency group. So the planner keeps its own record of when it last dispatched
+# publish.yml (any kind) and the heartbeat skips while that is under HEARTBEAT ago
+# (`heartbeat_check`), and the watchdog reads the runs list once more after WATCH_RETRY before
+# re-sending (`watchdog_verdict`). Each logs a line when it skips on its own record.
+WATCH_RETRY = pd.Timedelta(seconds=60)
+
+
+def heartbeat_check(last_created, own_dispatched, now, every: pd.Timedelta = HEARTBEAT) -> str:
+    """ "due", "ok" or "own": "own" when the runs list says due but this planner itself
+    dispatched publish.yml less than `every` ago (the list is lagging), so no heartbeat."""
+    if not heartbeat_due(last_created, now, every):
+        return "ok"
+    if own_dispatched is not None and str(own_dispatched).strip():
+        try:
+            own = pd.Timestamp(own_dispatched)
+        except (TypeError, ValueError):
+            return "due"
+        if own.tzinfo is None:
+            own = own.tz_localize("UTC")
+        if pd.Timestamp(now) - own < every:
+            return "own"
+    return "due"
+
+
 # Caches heartbeat (lead, 12 Nov): GitHub never started the 04:23 scheduled caches.yml run on
 # Thu 12 Nov (Player props dispatched it by hand, run 43160278267). caches.yml is the twice-
 # weekly keep-alive against GitHub's 7-day cache eviction, so two dropped crons in a row could
@@ -205,6 +233,22 @@ def lineup_decision(busy, at, planned) -> tuple[bool, str]:
     if busy > 0:
         return False, f"busy ({busy} running or waiting)"
     return True, ""
+
+
+def watchdog_verdict(kind, dispatched_at, first_kickoff, first, again, now) -> str:
+    """ "redispatch", "ok" or "found": the watchdog's answer on the first runs list, and when
+    that says re-send, on a second list read WATCH_RETRY later (`again`; None = not read yet).
+    "found" = the second read shows the run (the first list lagged), so nothing is re-sent; "ok"
+    also when the run is still missing but the re-send would now land under WATCH_MIN_LEFT."""
+    if not watchdog_due(kind, dispatched_at, first_kickoff, first, now):
+        return "ok"
+    if again is None:
+        return "redispatch"
+    if not watchdog_due(kind, dispatched_at, first_kickoff, again, now):
+        return "found"  # the second read shows the run
+    # Still missing: re-send only while the kickoff is far enough off at the re-send time.
+    later = _ts(now) + WATCH_RETRY
+    return "redispatch" if watchdog_due(kind, dispatched_at, first_kickoff, again, later) else "ok"
 
 
 WORKFLOWS = dict.fromkeys(PUBLISH_KINDS, "publish.yml") | dict.fromkeys(INPLAY, "inplay.yml")
