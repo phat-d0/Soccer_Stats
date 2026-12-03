@@ -573,25 +573,39 @@ def cmd_publish_heartbeat(args: argparse.Namespace) -> None:
     from soccer_stats import close_runs
 
     now = pd.Timestamp(args.now) if args.now else pd.Timestamp.now(tz="UTC")
-    due = close_runs.caches_due if args.workflow == "caches" else close_runs.heartbeat_due
-    print("due" if due(args.last, now) else "ok")
+    if args.workflow == "caches":
+        print("due" if close_runs.caches_due(args.last, now) else "ok")
+        return
+    # "own": the list says due but this planner dispatched publish.yml itself under 75 min ago.
+    print(close_runs.heartbeat_check(args.last, args.own or None, now))
 
 
 def cmd_close_watchdog(args: argparse.Namespace) -> None:
     """Print "redispatch" when a close or settle dispatch has no publish run to show for it
-    (close_runs.watchdog_due; lead, 16 Nov), else "ok". --runs: a JSON list of publish.yml
-    runs {created_at, status, conclusion}; a missing or unreadable file counts as none."""
+    (close_runs.watchdog_due; lead, 16 Nov), else "ok"; with --runs-again (the list read
+    again about a minute later; lead, 3 Dec) "found" when only the second read shows the run
+    (close_runs.watchdog_verdict). --runs: a JSON list of publish.yml runs {created_at, status,
+    conclusion}; a missing or unreadable file counts as none."""
     import json
 
     from soccer_stats import close_runs
 
     now = pd.Timestamp(args.now) if args.now else pd.Timestamp.now(tz="UTC")
-    try:
-        runs = json.loads(Path(args.runs).read_text()) if args.runs else None
-    except (OSError, ValueError):
-        runs = None
-    due = close_runs.watchdog_due(args.kind, args.dispatched, args.kickoff or None, runs, now)
-    print("redispatch" if due else "ok")
+
+    def read(path):
+        try:
+            return json.loads(Path(path).read_text()) if path else None
+        except (OSError, ValueError):
+            return None
+
+    runs = read(args.runs)
+    # --runs-again: the list read again WATCH_RETRY later; without it a first "redispatch"
+    # stands (the workflow then reads again and asks once more).
+    again = read(args.runs_again) if args.runs_again else None
+    if args.runs_again and again is None:
+        again = []
+    kick = args.kickoff or None
+    print(close_runs.watchdog_verdict(args.kind, args.dispatched, kick, runs, again, now))
 
 
 def cmd_lineup_check(args: argparse.Namespace) -> None:
@@ -3974,6 +3988,7 @@ def main(argv: list[str] | None = None) -> None:
         default="publish",
         help="publish (75 min) or caches (84 h, runs not cancelled)",
     )
+    hb.add_argument("--own", default="", help="when this planner last dispatched publish.yml (UTC)")
     hb.add_argument("--now", help="check at this time (default: now)")
     hb.set_defaults(func=cmd_publish_heartbeat)
 
@@ -3984,6 +3999,7 @@ def main(argv: list[str] | None = None) -> None:
     wd.add_argument("--dispatched", required=True, help="when the run was dispatched (UTC)")
     wd.add_argument("--kickoff", default="", help="the cluster's first kickoff (UTC)")
     wd.add_argument("--runs", default="", help="JSON file of publish.yml runs")
+    wd.add_argument("--runs-again", default="", help="the same list read about 60 s later")
     wd.add_argument("--now", help="check at this time (default: now)")
     wd.set_defaults(func=cmd_close_watchdog)
 

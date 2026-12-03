@@ -579,3 +579,88 @@ def test_lineup_check_cli_reads_the_plan(tmp_path, capsys):
     a = argparse.Namespace(busy="?", at="2026-11-24T17:25Z", plan=str(tmp_path / "none.json"))
     cli.cmd_lineup_check(a)
     assert capsys.readouterr().out.startswith("send\t")
+
+
+# ---------- a lagging runs list (lead, 3 Dec) ----------
+
+
+def test_heartbeat_skips_on_its_own_recent_dispatch_when_the_runs_list_lags():
+    """2 Dec 17:45-18:18: the runs list still said "last run 16:25" while publish ran every
+    few minutes, and the heartbeat dispatched eight times. With the planner's own record
+    (it dispatched the 17:45 close run) the heartbeat skips until 75 min after that."""
+    lagging = "2026-12-02T16:25:41Z"
+    own = "2026-12-02T17:45:00Z"
+    for at in ("17:45:04", "17:49:04", "17:54:11", "18:08:10", "18:18:05", "18:59:00"):
+        now = T(f"2026-12-02 {at}")
+        assert cr.heartbeat_check(lagging, own, now) == "own"
+    assert cr.heartbeat_check(lagging, own, T("2026-12-02 19:00")) == "due"  # 75 min on
+    # No own record, or a bad one: the list alone decides, as before.
+    assert cr.heartbeat_check(lagging, None, T("2026-12-02 17:49")) == "due"
+    assert cr.heartbeat_check(lagging, "", T("2026-12-02 17:49")) == "due"
+    assert cr.heartbeat_check(lagging, "not a time", T("2026-12-02 17:49")) == "due"
+    # A fresh list says ok whatever the record holds.
+    assert cr.heartbeat_check("2026-12-02T17:40:00Z", None, T("2026-12-02 17:49")) == "ok"
+
+
+def test_watchdog_reads_the_list_again_before_resending():
+    """2 Dec: the 17:45 close run (created 17:45:01) was missing from the lagging list at the
+    17:49 watch, and the watchdog re-sent it. A second read a minute later that shows the
+    run means nothing is re-sent ("found"); a second read still without it re-sends."""
+    sent, kick, now = "2026-12-02T17:45:00Z", T("2026-12-02 18:00"), T("2026-12-02 17:49")
+    stale = [{"created_at": "2026-12-02T16:25:41Z", "status": "completed", "conclusion": "success"}]
+    caught_up = stale + [
+        {"created_at": "2026-12-02T17:45:01Z", "status": "completed", "conclusion": "success"}
+    ]
+    assert cr.watchdog_verdict("close", sent, kick, stale, None, now) == "redispatch"
+    assert cr.watchdog_verdict("close", sent, kick, stale, caught_up, now) == "found"
+    assert cr.watchdog_verdict("close", sent, kick, stale, stale, now) == "redispatch"
+    assert cr.watchdog_verdict("close", sent, kick, caught_up, None, now) == "ok"
+    # A run created in the dispatch minute (WATCH_SKEW before it) counts as found.
+    skew = [{"created_at": "2026-12-02T17:44:30Z", "status": "in_progress", "conclusion": None}]
+    assert cr.watchdog_verdict("close", sent, kick, skew, None, now) == "ok"
+    # Still missing on the second read, but the re-send would land under 4 min before
+    # kickoff: nothing is re-sent ("ok"), and a late second read that shows it is "found".
+    late = T("2026-12-02 17:55:30")
+    assert cr.watchdog_verdict("close", sent, kick, stale, None, late) == "redispatch"
+    assert cr.watchdog_verdict("close", sent, kick, stale, stale, late) == "ok"
+    assert cr.watchdog_verdict("close", sent, kick, stale, caught_up, late) == "found"
+    assert cr.watchdog_verdict("settle", sent, None, stale, stale, now) == "redispatch"
+
+
+def test_heartbeat_and_watchdog_cli(tmp_path, capsys):
+    import argparse
+    import json
+
+    from soccer_stats import cli
+
+    hb = argparse.Namespace(
+        workflow="publish",
+        last="2026-12-02T16:25:41Z",
+        own="2026-12-02T17:45:00Z",
+        now="2026-12-02T17:54:00Z",
+    )
+    cli.cmd_publish_heartbeat(hb)
+    assert capsys.readouterr().out.strip() == "own"
+    hb.own = ""
+    cli.cmd_publish_heartbeat(hb)
+    assert capsys.readouterr().out.strip() == "due"
+
+    stale, again = tmp_path / "runs.json", tmp_path / "again.json"
+    stale.write_text(json.dumps([{"created_at": "2026-12-02T16:25:41Z", "status": "completed"}]))
+    again.write_text(json.dumps([{"created_at": "2026-12-02T17:45:01Z", "status": "queued"}]))
+    wd = argparse.Namespace(
+        kind="close",
+        dispatched="2026-12-02T17:45:00Z",
+        kickoff="2026-12-02T18:00:00Z",
+        runs=str(stale),
+        runs_again="",
+        now="2026-12-02T17:49:00Z",
+    )
+    cli.cmd_close_watchdog(wd)
+    assert capsys.readouterr().out.strip() == "redispatch"
+    wd.runs_again = str(again)
+    cli.cmd_close_watchdog(wd)
+    assert capsys.readouterr().out.strip() == "found"
+    wd.runs_again = str(tmp_path / "missing.json")  # unreadable second read: still re-send
+    cli.cmd_close_watchdog(wd)
+    assert capsys.readouterr().out.strip() == "redispatch"
