@@ -439,3 +439,6 @@
 {"at": "2026-12-03T18:45+00:00", "team": "Crystal Palace", "name": "Disasi", "status": "a", "chance": 100, "news": ""}
 {"at": "2026-12-03T19:15+00:00", "team": "Tottenham", "name": "Tosin", "status": "a", "chance": 100, "news": ""}
 {"at": "2026-12-03T19:15+00:00", "team": "Tottenham", "name": "Bergvall", "status": "a", "chance": 100, "news": ""}
+{"at": "2026-12-03T21:04+00:00", "team": "Hull", "name": "Giles", "status": "d", "chance": 75, "news": "Thigh injury - 75% chance of playing"}
+{"at": "2026-12-03T21:04+00:00", "team": "Hull", "name": "Stroud", "status": "d", "chance": 25, "news": "Calf injury - 25% chance of playing"}
+{"at": "2026-12-03T21:04+00:00", "team": "Hull", "name": "Norton-Cuffy", "status": "d", "chance": 75, "news": "Knee injury - 75% chance of playing"}
