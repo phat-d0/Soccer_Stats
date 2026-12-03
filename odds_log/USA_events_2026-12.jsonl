@@ -7,3 +7,4 @@
 {"league":"USA","sport":"soccer_usa_mls","event_id":"4e268555616b85f94cede3ec3c3f855c","home":"New England Revolution","away":"Philadelphia Union","kickoff":"2026-12-03T00:10:00+00:00","fetched_at":"2026-12-03T01:24:13+00:00"}
 {"league":"USA","sport":"soccer_usa_mls","event_id":"2ab570f5cffd0f72dfec0d95be772513","home":"New England Revolution","away":"Columbus Crew SC","kickoff":"2026-12-06T00:30:00+00:00","fetched_at":"2026-12-03T05:16:02+00:00"}
 {"league":"USA","sport":"soccer_usa_mls","event_id":"95622484947c0af81949b13e0eef6326","home":"FC Dallas","away":"St. Louis City SC","kickoff":"2026-12-06T20:30:00+00:00","fetched_at":"2026-12-03T05:16:02+00:00"}
+{"league":"USA","sport":"soccer_usa_mls","event_id":"347e24149335b30b21e64e3e81d3a23e","home":"Vancouver Whitecaps FC","away":"San Jose Earthquakes","kickoff":"2026-12-06T23:30:00+00:00","fetched_at":"2026-12-03T09:06:35+00:00"}
