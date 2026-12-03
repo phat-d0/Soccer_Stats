@@ -434,3 +434,6 @@
 {"at": "2026-12-03T17:48+00:00", "team": "Crystal Palace", "name": "Mitchell", "status": "d", "chance": 75, "news": "Unspecified injury - 75% chance of playing"}
 {"at": "2026-12-03T17:48+00:00", "team": "Leeds", "name": "Gudmundsson", "status": "d", "chance": 50, "news": "Back injury - 50% chance of playing"}
 {"at": "2026-12-03T17:48+00:00", "team": "Leeds", "name": "James", "status": "i", "chance": 0, "news": "Hamstring injury - Unknown return date"}
+{"at": "2026-12-03T18:45+00:00", "team": "Crystal Palace", "name": "Tomiyasu", "status": "d", "chance": 50, "news": "Calf injury - 50% chance of playing"}
+{"at": "2026-12-03T18:45+00:00", "team": "Hull", "name": "Stroud", "status": "d", "chance": 50, "news": "Calf injury - 50% chance of playing"}
+{"at": "2026-12-03T18:45+00:00", "team": "Crystal Palace", "name": "Disasi", "status": "a", "chance": 100, "news": ""}
