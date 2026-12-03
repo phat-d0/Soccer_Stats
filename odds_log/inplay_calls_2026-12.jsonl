@@ -51,3 +51,4 @@
 {"league":"USA","kinds":["inplay75"],"kickoffs":["2026-12-03T00:10:00+00:00"],"fetched_at":"2026-12-03T01:28:33+00:00","status":200,"cost":1,"credits_left":4999557,"events":4,"rows":7}
 {"league":"BRA","kinds":["inplay75"],"kickoffs":["2026-12-03T00:30:00+00:00","2026-12-03T00:33:00+00:00","2026-12-03T00:34:00+00:00"],"fetched_at":"2026-12-03T01:48:28+00:00","status":200,"cost":1,"credits_left":4999556,"events":10,"rows":43}
 {"league":"USA","kinds":["inplay55"],"kickoffs":["2026-12-03T01:00:00+00:00"],"fetched_at":"2026-12-03T01:48:28+00:00","status":200,"cost":1,"credits_left":4999555,"events":4,"rows":15}
+{"league":"USA","kinds":["inplay55","inplay75"],"kickoffs":["2026-12-03T01:00:00+00:00","2026-12-03T01:30:00+00:00"],"fetched_at":"2026-12-03T02:18:38+00:00","status":200,"cost":1,"credits_left":4999554,"events":3,"rows":7}
