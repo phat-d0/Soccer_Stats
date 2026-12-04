@@ -72,3 +72,6 @@
 {"league":"JPN","kinds":["inplay75"],"kickoffs":["2026-12-04T09:30:00+00:00"],"fetched_at":"2026-12-04T10:48:30+00:00","status":200,"cost":1,"credits_left":4999392,"events":10,"rows":6}
 {"league":"POL","kinds":["inplay55"],"kickoffs":["2026-12-04T17:00:00+00:00"],"fetched_at":"2026-12-04T17:58:27+00:00","status":200,"cost":1,"credits_left":4999335,"events":10,"rows":6}
 {"league":"T1","kinds":["inplay55"],"kickoffs":["2026-12-04T17:00:00+00:00"],"fetched_at":"2026-12-04T17:58:27+00:00","status":200,"cost":1,"credits_left":4999334,"events":10,"rows":3}
+{"league":"D2","kinds":["inplay55"],"kickoffs":["2026-12-04T17:30:00+00:00"],"fetched_at":"2026-12-04T18:18:33+00:00","status":200,"cost":1,"credits_left":4999299,"events":11,"rows":14}
+{"league":"POL","kinds":["inplay75"],"kickoffs":["2026-12-04T17:00:00+00:00"],"fetched_at":"2026-12-04T18:18:33+00:00","status":200,"cost":1,"credits_left":4999298,"events":10,"rows":6}
+{"league":"T1","kinds":["inplay75"],"kickoffs":["2026-12-04T17:00:00+00:00"],"fetched_at":"2026-12-04T18:18:33+00:00","status":200,"cost":1,"credits_left":4999297,"events":10,"rows":3}
