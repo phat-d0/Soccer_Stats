@@ -1396,3 +1396,11 @@
 {"type":"update","id":"SP1|2627|Barcelona|Ath Madrid|goal|e362150|dk","at":"2026-12-02T20:16:32+00:00","close_odds":2.35,"close_book":"draftkings","close_best":2.35,"close_same":2.35,"close_fetched_at":"2026-12-02T20:16:15+00:00","close_minutes_before":13.8,"clv_best":-0.0213,"clv_same":-0.0213,"beat_close":false}
 {"type":"update","id":"SP1|2627|Barcelona|Ath Madrid|goal|e362150","at":"2026-12-02T22:31:26+00:00","status":"won","profit":13.0,"started":true,"scored":1,"score":"2-1","result_source":"espn","settled_at":"2026-12-02T22:31:26+00:00"}
 {"type":"update","id":"SP1|2627|Barcelona|Ath Madrid|goal|e362150|dk","at":"2026-12-02T22:31:26+00:00","status":"won","profit":13.0,"started":true,"scored":1,"score":"2-1","result_source":"espn","settled_at":"2026-12-02T22:31:26+00:00"}
+{"type":"update","id":"SP1|2627|Sociedad|Real Madrid|goal|e363039","at":"2026-12-04T19:06:08+00:00","result_check":"ok","espn_goals":0}
+{"type":"update","id":"SP1|2627|Sociedad|Real Madrid|goal|e363039|dk","at":"2026-12-04T19:06:08+00:00","result_check":"ok","espn_goals":0}
+{"type":"update","id":"SP1|2627|Sociedad|Real Madrid|goal|e283891","at":"2026-12-04T19:06:08+00:00","result_check":"ok","espn_goals":0}
+{"type":"update","id":"SP1|2627|Sociedad|Real Madrid|goal|e283891|dk","at":"2026-12-04T19:06:08+00:00","result_check":"ok","espn_goals":0}
+{"type":"update","id":"SP1|2627|Sociedad|Real Madrid|goal|e306263","at":"2026-12-04T19:06:08+00:00","result_check":"ok","espn_goals":0}
+{"type":"update","id":"SP1|2627|Sociedad|Real Madrid|goal|e297371","at":"2026-12-04T19:06:08+00:00","result_check":"ok","espn_goals":0}
+{"type":"update","id":"SP1|2627|Barcelona|Ath Madrid|goal|e362150","at":"2026-12-04T19:06:08+00:00","result_check":"ok","espn_goals":1}
+{"type":"update","id":"SP1|2627|Barcelona|Ath Madrid|goal|e362150|dk","at":"2026-12-04T19:06:08+00:00","result_check":"ok","espn_goals":1}
