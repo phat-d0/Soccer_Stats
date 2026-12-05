@@ -397,3 +397,6 @@
 {"type":"update","id":"E0|2627|Tottenham|Fulham|goal|e268533","at":"2026-12-05T11:46:08+00:00","result_check":"ok","espn_goals":0}
 {"type":"update","id":"E0|2627|Tottenham|Fulham|goal|e190974","at":"2026-12-05T11:46:08+00:00","result_check":"ok","espn_goals":0}
 {"type":"update","id":"E0|2627|Tottenham|Fulham|goal|e313230","at":"2026-12-05T11:46:08+00:00","result_check":"ok","espn_goals":0}
+{"type":"update","id":"E0|2627|Chelsea|Liverpool|goal|e296410","at":"2026-12-05T12:16:27+00:00","close_odds":28.0,"close_book":"fanduel","close_best":28.0,"close_same":28.0,"close_fetched_at":"2026-12-05T12:16:07+00:00","close_minutes_before":13.9,"clv_best":0.0,"clv_same":0.0,"beat_close":false}
+{"type":"update","id":"E0|2627|Chelsea|Liverpool|goal|e257206","at":"2026-12-05T12:16:27+00:00","close_odds":5.5,"close_book":"draftkings","close_best":5.5,"close_same":5.5,"close_fetched_at":"2026-12-05T12:16:07+00:00","close_minutes_before":13.9,"clv_best":0.0,"clv_same":0.0,"beat_close":false}
+{"type":"update","id":"E0|2627|Chelsea|Liverpool|goal|e257206|dk","at":"2026-12-05T12:16:27+00:00","close_odds":5.5,"close_book":"draftkings","close_best":5.5,"close_same":5.5,"close_fetched_at":"2026-12-05T12:16:07+00:00","close_minutes_before":13.9,"clv_best":0.0,"clv_same":0.0,"beat_close":false}
