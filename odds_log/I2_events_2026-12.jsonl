@@ -25,3 +25,5 @@
 {"league":"I2","sport":"soccer_italy_serie_b","event_id":"2c51ee6af583cfcb8ce9b8c59b26e7ad","home":"Pisa","away":"Ascoli","kickoff":"2026-12-12T14:00:00+00:00","fetched_at":"2026-12-05T14:36:33+00:00"}
 {"league":"I2","sport":"soccer_italy_serie_b","event_id":"2b70585e94445af37abaa4384e9bdc7f","home":"Mantova","away":"Benevento","kickoff":"2026-12-12T14:00:00+00:00","fetched_at":"2026-12-05T14:36:33+00:00"}
 {"league":"I2","sport":"soccer_italy_serie_b","event_id":"819adcdde5c66327b76b40e85548e737","home":"Juve Stabia","away":"Padova","kickoff":"2026-12-12T14:00:00+00:00","fetched_at":"2026-12-05T14:36:33+00:00"}
+{"league":"I2","sport":"soccer_italy_serie_b","event_id":"33cdf804e04f887328f8e562a4c47da6","home":"Padova","away":"Vicenza","kickoff":"2026-12-05T16:17:00+00:00","fetched_at":"2026-12-05T17:50:41+00:00"}
+{"league":"I2","sport":"soccer_italy_serie_b","event_id":"a8932b700aac596e77bfa31ef97b4b24","home":"Cesena FC","away":"Palermo","kickoff":"2026-12-12T16:15:00+00:00","fetched_at":"2026-12-05T17:50:41+00:00"}
