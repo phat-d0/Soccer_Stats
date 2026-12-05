@@ -131,3 +131,11 @@
 {"league":"I2","kinds":["inplay75"],"kickoffs":["2026-12-05T14:00:00+00:00","2026-12-05T14:01:00+00:00","2026-12-05T14:02:00+00:00"],"fetched_at":"2026-12-05T15:18:29+00:00","status":200,"cost":1,"credits_left":4998893,"events":22,"rows":18}
 {"league":"D1","kinds":["inplay55"],"kickoffs":["2026-12-05T14:30:00+00:00"],"fetched_at":"2026-12-05T15:18:29+00:00","status":200,"cost":1,"credits_left":4998892,"events":17,"rows":40}
 {"league":"I1","kinds":["inplay75"],"kickoffs":["2026-12-05T14:00:00+00:00"],"fetched_at":"2026-12-05T15:18:29+00:00","status":200,"cost":1,"credits_left":4998891,"events":19,"rows":7}
+{"league":"FAC","kinds":["inplay55"],"kickoffs":["2026-12-05T15:00:00+00:00"],"fetched_at":"2026-12-05T15:48:29+00:00","status":200,"cost":1,"credits_left":4998887,"events":18,"rows":55}
+{"league":"NOR","kinds":["inplay55"],"kickoffs":["2026-12-05T15:00:00+00:00"],"fetched_at":"2026-12-05T15:48:29+00:00","status":200,"cost":1,"credits_left":4998886,"events":7,"rows":6}
+{"league":"SC0","kinds":["inplay55"],"kickoffs":["2026-12-05T15:00:00+00:00"],"fetched_at":"2026-12-05T15:48:29+00:00","status":200,"cost":1,"credits_left":4998885,"events":9,"rows":23}
+{"league":"D1","kinds":["inplay75"],"kickoffs":["2026-12-05T14:30:00+00:00"],"fetched_at":"2026-12-05T15:48:29+00:00","status":200,"cost":1,"credits_left":4998884,"events":17,"rows":39}
+{"league":"E0","kinds":["inplay55"],"kickoffs":["2026-12-05T15:00:00+00:00"],"fetched_at":"2026-12-05T15:48:29+00:00","status":200,"cost":1,"credits_left":4998883,"events":19,"rows":24}
+{"league":"E1","kinds":["inplay55"],"kickoffs":["2026-12-05T15:00:00+00:00"],"fetched_at":"2026-12-05T15:48:29+00:00","status":200,"cost":1,"credits_left":4998882,"events":30,"rows":39}
+{"league":"E2","kinds":["inplay55"],"kickoffs":["2026-12-05T15:00:00+00:00"],"fetched_at":"2026-12-05T15:48:29+00:00","status":200,"cost":1,"credits_left":4998881,"events":13,"rows":7}
+{"league":"E3","kinds":["inplay55"],"kickoffs":["2026-12-05T15:00:00+00:00"],"fetched_at":"2026-12-05T15:48:29+00:00","status":200,"cost":1,"credits_left":4998880,"events":14,"rows":12}
