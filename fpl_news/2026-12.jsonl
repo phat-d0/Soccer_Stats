@@ -1269,3 +1269,5 @@
 {"at": "2026-12-05T17:08+00:00", "team": "Hull", "name": "McBurnie", "status": "a", "chance": 100, "news": ""}
 {"at": "2026-12-05T19:00+00:00", "team": "Leeds", "name": "Okafor", "status": "d", "chance": 75, "news": "Knock - 75% chance of playing"}
 {"at": "2026-12-05T19:00+00:00", "team": "Man United", "name": "Maguire", "status": "d", "chance": 75, "news": "Unspecified injury - 75% chance of playing"}
+{"at": "2026-12-05T19:45+00:00", "team": "Brighton", "name": "Andr\u00e9s", "status": "s", "chance": 0, "news": "Suspended until 20 Dec"}
+{"at": "2026-12-05T19:45+00:00", "team": "Nott'm Forest", "name": "Delap", "status": "a", "chance": 100, "news": ""}
