@@ -1294,3 +1294,5 @@
 {"at": "2026-12-06T16:45+00:00", "team": "Everton", "name": "Tarkowski", "status": "a", "chance": 100, "news": ""}
 {"at": "2026-12-06T17:05+00:00", "team": "Fulham", "name": "King", "status": "d", "chance": 75, "news": "Ankle injury - 75% chance of playing"}
 {"at": "2026-12-06T17:05+00:00", "team": "Newcastle", "name": "Livramento", "status": "d", "chance": 75, "news": "Hamstring injury - 75% chance of playing"}
+{"at": "2026-12-06T22:00+00:00", "team": "Man United", "name": "Mainoo", "status": "d", "chance": 75, "news": "Illness - 75% chance of playing"}
+{"at": "2026-12-06T22:00+00:00", "team": "Tottenham", "name": "Tel", "status": "i", "chance": 0, "news": "Ankle injury - Unknown return date"}
