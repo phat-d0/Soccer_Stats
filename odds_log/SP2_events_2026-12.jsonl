@@ -15,3 +15,6 @@
 {"league":"SP2","sport":"soccer_spain_segunda_division","event_id":"e283d167bbd6eee225215b137939ce0d","home":"Oviedo","away":"Real Sociedad B","kickoff":"2026-12-12T17:30:00+00:00","fetched_at":"2026-12-05T17:50:41+00:00"}
 {"league":"SP2","sport":"soccer_spain_segunda_division","event_id":"5afa7d67daab2f3dd9aecd3562a7440c","home":"Tenerife","away":"CD Eldense","kickoff":"2026-12-05T20:01:00+00:00","fetched_at":"2026-12-05T21:04:39+00:00"}
 {"league":"SP2","sport":"soccer_spain_segunda_division","event_id":"4eb275ce2b2addeb43fd66caffb64fba","home":"Las Palmas","away":"Celta Fortuna","kickoff":"2026-12-12T20:00:00+00:00","fetched_at":"2026-12-05T21:04:39+00:00"}
+{"league":"SP2","sport":"soccer_spain_segunda_division","event_id":"6ddce5902e5c5ac846dabd4f66559755","home":"Andorra CF","away":"Mallorca","kickoff":"2026-12-09T20:00:00+00:00","fetched_at":"2026-12-06T00:26:03+00:00"}
+{"league":"SP2","sport":"soccer_spain_segunda_division","event_id":"4b57693f7dc96b6d9400cf9146d085e5","home":"CD Castell\u00f3n","away":"SD Eibar","kickoff":"2026-12-09T20:00:00+00:00","fetched_at":"2026-12-06T00:26:03+00:00"}
+{"league":"SP2","sport":"soccer_spain_segunda_division","event_id":"ee045bffefafab558d9717376f658ba9","home":"Granada CF","away":"Tenerife","kickoff":"2026-12-09T20:00:00+00:00","fetched_at":"2026-12-06T00:26:03+00:00"}
