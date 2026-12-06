@@ -13,3 +13,6 @@
 {"league":"D2","sport":"soccer_germany_bundesliga2","event_id":"4c477ba57f5406ed72eaba52e177f4cc","home":"Holstein Kiel","away":"Hannover 96","kickoff":"2026-12-12T12:00:00+00:00","fetched_at":"2026-12-05T14:36:33+00:00"}
 {"league":"D2","sport":"soccer_germany_bundesliga2","event_id":"f76196ead3878c2e44c74ea56e3e947b","home":"Hertha Berlin","away":"SV Darmstadt 98","kickoff":"2026-12-12T12:00:00+00:00","fetched_at":"2026-12-05T14:36:33+00:00"}
 {"league":"D2","sport":"soccer_germany_bundesliga2","event_id":"eadedc7ad5b028caf4bca89f3ed5f948","home":"Dynamo Dresden","away":"FC Energie Cottbus","kickoff":"2026-12-12T19:30:00+00:00","fetched_at":"2026-12-05T21:04:39+00:00"}
+{"league":"D2","sport":"soccer_germany_bundesliga2","event_id":"2b94f19e44408b4d119ebfc3e7311542","home":"VfL Bochum","away":"1. FC Heidenheim","kickoff":"2026-12-13T12:30:00+00:00","fetched_at":"2026-12-06T14:54:48+00:00"}
+{"league":"D2","sport":"soccer_germany_bundesliga2","event_id":"1c18b31410e660cad245994eaed34463","home":"VfL Osnabr\u00fcck","away":"FC St. Pauli","kickoff":"2026-12-13T12:30:00+00:00","fetched_at":"2026-12-06T14:54:48+00:00"}
+{"league":"D2","sport":"soccer_germany_bundesliga2","event_id":"8905149fcbbe7b0fe6a708ea21e34f91","home":"Greuther F\u00fcrth","away":"VfL Wolfsburg","kickoff":"2026-12-13T12:30:00+00:00","fetched_at":"2026-12-06T14:54:48+00:00"}
