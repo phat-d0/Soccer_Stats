@@ -11,3 +11,6 @@
 {"league":"CDF","sport":"soccer_france_coupe_de_france","event_id":"6017e5d5feed92bce2181b86254d5d53","home":"Ch\u00e2teaubriant","away":"Brest","kickoff":"2026-12-19T17:00:00+00:00","fetched_at":"2026-12-05T17:50:41+00:00"}
 {"league":"CDF","sport":"soccer_france_coupe_de_france","event_id":"095c19f80bd35e205b1282593ac16f21","home":"Racing Club de France","away":"Le Havre","kickoff":"2026-12-19T17:00:00+00:00","fetched_at":"2026-12-05T17:50:41+00:00"}
 {"league":"CDF","sport":"soccer_france_coupe_de_france","event_id":"a90601b768f09fe6c95f4fbf5ff895cb","home":"La Saint-Pierre Milizac","away":"Paris Saint Germain","kickoff":"2026-12-19T20:00:00+00:00","fetched_at":"2026-12-05T21:04:39+00:00"}
+{"league":"CDF","sport":"soccer_france_coupe_de_france","event_id":"981c806c81bee58c0b0f6ee7fa041e1a","home":"Les Ulis","away":"Saint-Ouen-l'Aum\u00f4ne","kickoff":"2026-12-19T12:00:00+00:00","fetched_at":"2026-12-06T08:34:13+00:00"}
+{"league":"CDF","sport":"soccer_france_coupe_de_france","event_id":"3168d596426faade89c20005d3240c22","home":"Stade de Reims","away":"FC Rouen","kickoff":"2026-12-19T14:30:00+00:00","fetched_at":"2026-12-06T08:34:13+00:00"}
+{"league":"CDF","sport":"soccer_france_coupe_de_france","event_id":"0fe3f3a0db484ba132d4aa84557f0064","home":"Cosne UCS","away":"Auxerre","kickoff":"2026-12-19T17:00:00+00:00","fetched_at":"2026-12-06T08:34:13+00:00"}
