@@ -20,3 +20,6 @@
 {"league":"SP2","sport":"soccer_spain_segunda_division","event_id":"ee045bffefafab558d9717376f658ba9","home":"Granada CF","away":"Tenerife","kickoff":"2026-12-09T20:00:00+00:00","fetched_at":"2026-12-06T00:26:03+00:00"}
 {"league":"SP2","sport":"soccer_spain_segunda_division","event_id":"a07d1c516bad77e1089d3950962abd1b","home":"Celta Fortuna","away":"Mallorca","kickoff":"2026-12-06T13:01:00+00:00","fetched_at":"2026-12-06T14:54:48+00:00"}
 {"league":"SP2","sport":"soccer_spain_segunda_division","event_id":"0b4ddf306f33fb8a847d427dd07b68f0","home":"SD Eibar","away":"Sporting Gij\u00f3n","kickoff":"2026-12-13T13:00:00+00:00","fetched_at":"2026-12-06T14:54:48+00:00"}
+{"league":"SP2","sport":"soccer_spain_segunda_division","event_id":"06ba876dba057ab1ae3570bc565b9306","home":"Granada CF","away":"Girona FC","kickoff":"2026-12-13T15:15:00+00:00","fetched_at":"2026-12-06T18:16:13+00:00"}
+{"league":"SP2","sport":"soccer_spain_segunda_division","event_id":"b61f8676b8ef1bb916a6b49e6f6e6c1a","home":"Mallorca","away":"Burgos CF","kickoff":"2026-12-13T17:30:00+00:00","fetched_at":"2026-12-06T18:16:13+00:00"}
+{"league":"SP2","sport":"soccer_spain_segunda_division","event_id":"57010a7edc5451a1d9ec15fc93b19ca4","home":"C\u00f3rdoba","away":"CD Castell\u00f3n","kickoff":"2026-12-13T17:30:00+00:00","fetched_at":"2026-12-06T18:16:13+00:00"}

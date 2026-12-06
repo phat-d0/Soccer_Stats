@@ -10,3 +10,7 @@
 {"league":"G1","sport":"soccer_greece_super_league","event_id":"42e2dee0855db5c63cf2a3dea57982df","home":"Levadiakos","away":"Asteras Tripolis","kickoff":"2026-12-12T16:30:00+00:00","fetched_at":"2026-12-05T11:16:47+00:00"}
 {"league":"G1","sport":"soccer_greece_super_league","event_id":"67eb42cce580173b2aa477135c74b576","home":"Kalamata FC","away":"Panetolikos Agrinio","kickoff":"2026-12-12T15:00:00+00:00","fetched_at":"2026-12-05T17:50:41+00:00"}
 {"league":"G1","sport":"soccer_greece_super_league","event_id":"9f2ed730bc7870201a0c8ca0a00741a9","home":"AEK Athens","away":"Volos FC","kickoff":"2026-12-13T17:00:00+00:00","fetched_at":"2026-12-06T11:49:32+00:00"}
+{"league":"G1","sport":"soccer_greece_super_league","event_id":"d373d60fe72e51ecaa6790c5a0581a61","home":"PAOK Thessaloniki","away":"Volos FC","kickoff":"2026-12-06T17:31:00+00:00","fetched_at":"2026-12-06T18:16:13+00:00"}
+{"league":"G1","sport":"soccer_greece_super_league","event_id":"2208d57fe772783606b588dfa8b956c1","home":"Atromitos Athens","away":"Olympiakos Piraeus","kickoff":"2026-12-13T15:00:00+00:00","fetched_at":"2026-12-06T18:16:13+00:00"}
+{"league":"G1","sport":"soccer_greece_super_league","event_id":"ab0d7e2c486e519b7a35595892a1b05b","home":"PAOK Thessaloniki","away":"Panathinaikos","kickoff":"2026-12-13T17:30:00+00:00","fetched_at":"2026-12-06T18:16:13+00:00"}
+{"league":"G1","sport":"soccer_greece_super_league","event_id":"c6f3d0ef3df7322d2f0ef392a84a9138","home":"AE Kifisia FC","away":"OFI Crete","kickoff":"2026-12-14T17:00:00+00:00","fetched_at":"2026-12-06T18:16:13+00:00"}

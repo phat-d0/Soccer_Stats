@@ -10,3 +10,5 @@
 {"league":"SWZ","sport":"soccer_switzerland_superleague","event_id":"722f404a4b581f63fa247c0392ffb62b","home":"FC Zurich","away":"FC Lugano","kickoff":"2026-12-05T19:32:00+00:00","fetched_at":"2026-12-05T21:04:39+00:00"}
 {"league":"SWZ","sport":"soccer_switzerland_superleague","event_id":"6876137a775fc5e373286f88d7b22271","home":"BSC Young Boys","away":"FC Lausanne-Sport","kickoff":"2026-12-12T19:30:00+00:00","fetched_at":"2026-12-05T21:04:39+00:00"}
 {"league":"SWZ","sport":"soccer_switzerland_superleague","event_id":"b38ec650f4b3424d306bbad474efc702","home":"FC Luzern","away":"Servette","kickoff":"2026-12-13T13:00:00+00:00","fetched_at":"2026-12-06T14:54:48+00:00"}
+{"league":"SWZ","sport":"soccer_switzerland_superleague","event_id":"d195ea4807c7771081cf6dbe11e9ccf0","home":"FC Sion","away":"FC Basel","kickoff":"2026-12-13T15:30:00+00:00","fetched_at":"2026-12-06T18:16:13+00:00"}
+{"league":"SWZ","sport":"soccer_switzerland_superleague","event_id":"9310d6ff9ca1056cadd1b51e82170c48","home":"FC Lugano","away":"FC Thun","kickoff":"2026-12-13T15:30:00+00:00","fetched_at":"2026-12-06T18:16:13+00:00"}
