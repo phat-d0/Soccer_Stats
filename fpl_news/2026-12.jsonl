@@ -1296,3 +1296,6 @@
 {"at": "2026-12-06T17:05+00:00", "team": "Newcastle", "name": "Livramento", "status": "d", "chance": 75, "news": "Hamstring injury - 75% chance of playing"}
 {"at": "2026-12-06T22:00+00:00", "team": "Man United", "name": "Mainoo", "status": "d", "chance": 75, "news": "Illness - 75% chance of playing"}
 {"at": "2026-12-06T22:00+00:00", "team": "Tottenham", "name": "Tel", "status": "i", "chance": 0, "news": "Ankle injury - Unknown return date"}
+{"at": "2026-12-07T15:28+00:00", "team": "Man United", "name": "Martinez", "status": "d", "chance": 75, "news": "Unspecified injury - 75% chance of playing"}
+{"at": "2026-12-07T15:28+00:00", "team": "Man United", "name": "Yoro", "status": "i", "chance": 0, "news": "Hamstring injury - Unknown return date"}
+{"at": "2026-12-07T15:28+00:00", "team": "Man United", "name": "Shaw", "status": "d", "chance": 75, "news": "Unspecified injury - 75% chance of playing"}
