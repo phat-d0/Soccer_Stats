@@ -16,3 +16,4 @@
 {"league":"F2","sport":"soccer_france_ligue_two","event_id":"55ccb51925e82210374d3489c0ff7685","home":"Stade Lavallois","away":"USL Dunkerque","kickoff":"2026-12-11T19:00:00+00:00","fetched_at":"2026-12-03T23:35:53+00:00"}
 {"league":"F2","sport":"soccer_france_ligue_two","event_id":"ef0f6dfa55c5d6ca1154126ceff2cd79","home":"Red Star","away":"Grenoble","kickoff":"2026-12-12T13:00:00+00:00","fetched_at":"2026-12-04T21:34:43+00:00"}
 {"league":"F2","sport":"soccer_france_ligue_two","event_id":"03d0ea6c1b571750b334dda9dcdb2086","home":"Pau FC","away":"Saint Etienne","kickoff":"2026-12-12T13:00:00+00:00","fetched_at":"2026-12-05T14:36:33+00:00"}
+{"league":"F2","sport":"soccer_france_ligue_two","event_id":"af5bdb03790af0c0ac0bb4ea88bedc79","home":"Metz","away":"Stade de Reims","kickoff":"2026-12-12T19:00:00+00:00","fetched_at":"2026-12-07T19:46:37+00:00"}
