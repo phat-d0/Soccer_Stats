@@ -385,3 +385,4 @@
 {"league":"I2","kinds":["inplay75"],"kickoffs":["2026-12-08T14:00:00+00:00"],"fetched_at":"2026-12-08T15:18:32+00:00","status":200,"cost":1,"credits_left":4998160,"events":19,"rows":7}
 {"league":"I2","kinds":["inplay55"],"kickoffs":["2026-12-08T16:15:00+00:00"],"fetched_at":"2026-12-08T17:13:33+00:00","status":200,"cost":1,"credits_left":4998151,"events":17,"rows":7}
 {"league":"I2","kinds":["inplay75"],"kickoffs":["2026-12-08T16:15:00+00:00"],"fetched_at":"2026-12-08T17:33:38+00:00","status":200,"cost":1,"credits_left":4998149,"events":17,"rows":7}
+{"league":"UCL","kinds":["inplay55"],"kickoffs":["2026-12-08T17:45:00+00:00"],"fetched_at":"2026-12-08T18:43:42+00:00","status":200,"cost":1,"credits_left":4998145,"events":18,"rows":18}
