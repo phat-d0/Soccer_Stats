@@ -105,6 +105,17 @@ E1, E2 and E3 are goals-only (no Understat). UCL runs on the cross-league model
   beside the track (`pinnacle_below60`, `draftkings_below60`). No bets of its own. Judged only on
   trades opened from 23 Oct 08:39 UTC (`trades.SHADOW_DEFINED_AT`), on the matched CLV difference
   vs Pinnacle's close, at the 8 Dec review; no live change unless the owner decides then.
+  **Read once on 8 Dec: not a pass on either book.** Pinnacle −0.20 pts (−0.65 to +0.28; 92 of
+  275 trades kept), DraftKings +0.39 pts (−0.52 to +1.34; 43 of 140).
+- 8 Dec live review (lead; `docs/totals.md` "Live review, 8 Dec 2026"; data-log f09dfc5b):
+  - Pinnacle track: 361 trades, −$240.70, ROI −6.8% (−16.8 to +3.8), CLV −5.96% (−6.25 to −5.67).
+  - DraftKings track: 164 trades, +$165.80, ROI +10.1% (−4.7 to +25.3), CLV vs Pinnacle −6.47%
+    (−7.06 to −5.88).
+  - CLV is below 0 in every league on both books, and under 3% of trades beat the close.
+  - E0/I1/F1 are no better than SP1/D1/E1. E2/E3 are the worst: ROI −39.8% (−61.6 to −17.3),
+    CLV −6.85%.
+  - Corner credits: 428 in Oct, 583 in Nov.
+  - No live change; the owner decides.
 - In the app (v60, owner, 25 Oct) the two under-60% lines are the main corner strategies and the
   plain 12% tracks sit in the Archive; every ledger is unchanged. Since v71 (owner, 5 Nov: he bets
   at DraftKings) DraftKings' line leads, in the list and the Archive, and its under-60% line is the
