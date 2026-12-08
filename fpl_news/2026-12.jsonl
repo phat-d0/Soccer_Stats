@@ -1301,3 +1301,6 @@
 {"at": "2026-12-07T15:28+00:00", "team": "Man United", "name": "Shaw", "status": "d", "chance": 75, "news": "Unspecified injury - 75% chance of playing"}
 {"at": "2026-12-07T18:30+00:00", "team": "Man United", "name": "Rashford", "status": "d", "chance": 75, "news": "Hip injury - 75% chance of playing"}
 {"at": "2026-12-08T16:31+00:00", "team": "Liverpool", "name": "Gakpo", "status": "d", "chance": 50, "news": "Calf injury - 50% chance of playing"}
+{"at": "2026-12-08T19:01+00:00", "team": "Aston Villa", "name": "Mings", "status": "a", "chance": 100, "news": ""}
+{"at": "2026-12-08T19:01+00:00", "team": "Man United", "name": "Maguire", "status": "a", "chance": 100, "news": ""}
+{"at": "2026-12-08T19:01+00:00", "team": "Man United", "name": "Shaw", "status": "a", "chance": 100, "news": ""}
