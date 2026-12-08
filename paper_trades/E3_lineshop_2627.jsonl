@@ -470,3 +470,5 @@
 {"type":"update","id":"E3|2627|Tranmere|Salford|lineshop1","at":"2026-12-05T14:36:39+00:00","close_odds":2.61,"close_prices":{"home":2.61,"draw":3.58,"away":2.62},"close_fetched_at":"2026-12-05T14:35:58+00:00","close_minutes_before":24.0,"clv_pinnacle":0.19612857549624318,"beat_close_pinnacle":true,"book_close_odds":2.7,"book_close_prices":{"home":2.7,"draw":3.45,"away":2.43},"book_close_fetched_at":"2026-12-05T14:36:05+00:00","book_close_minutes_before":23.9,"clv_book":0.12519319456914024}
 {"type":"update","id":"E3|2627|Tranmere|Salford|lineshop","at":"2026-12-05T16:53:17+00:00","status":"won","score":"2-1","profit":22.5,"settled_at":"2026-12-05T16:53:17+00:00","result_source":"espn"}
 {"type":"update","id":"E3|2627|Tranmere|Salford|lineshop1","at":"2026-12-05T16:53:17+00:00","status":"won","score":"2-1","profit":22.5,"settled_at":"2026-12-05T16:53:17+00:00","result_source":"espn"}
+{"type":"update","id":"E3|2627|Tranmere|Salford|lineshop","at":"2026-12-08T08:50:38+00:00","result_check":"ok","check_score":"2-1"}
+{"type":"update","id":"E3|2627|Tranmere|Salford|lineshop1","at":"2026-12-08T08:50:38+00:00","result_check":"ok","check_score":"2-1"}
