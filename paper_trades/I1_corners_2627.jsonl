@@ -264,3 +264,14 @@
 {"type":"update","id":"I1|2627|Milan|Parma|corners|away|2.5|dk","at":"2026-12-06T22:01:22+00:00","status":"lost","actual":0,"push":false,"profit":-10.0,"score":"11-0 corners","settled_at":"2026-12-06T22:01:22+00:00","result_source":"espn"}
 {"type":"update","id":"I1|2627|Fiorentina|Cagliari|corners|home|5.5","at":"2026-12-07T21:44:50+00:00","status":"lost","actual":7,"push":false,"profit":-10.0,"score":"7-3 corners","settled_at":"2026-12-07T21:44:50+00:00","result_source":"espn"}
 {"type":"update","id":"I1|2627|Fiorentina|Cagliari|corners|home|5.5|dk","at":"2026-12-07T21:44:50+00:00","status":"lost","actual":7,"push":false,"profit":-10.0,"score":"7-3 corners","settled_at":"2026-12-07T21:44:50+00:00","result_source":"espn"}
+{"type":"update","id":"I1|2627|Monza|Como|corners|away|5.5","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"1-5 corners"}
+{"type":"update","id":"I1|2627|Monza|Como|corners|away|5.5|dk","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"1-5 corners"}
+{"type":"update","id":"I1|2627|Bologna|Roma|corners|away|4.5","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"3-10 corners"}
+{"type":"update","id":"I1|2627|Bologna|Roma|corners|away|5.5|dk","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"3-10 corners"}
+{"type":"update","id":"I1|2627|Lazio|Atalanta|corners|home|5.5","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"8-3 corners"}
+{"type":"update","id":"I1|2627|Lazio|Atalanta|corners|home|5.5|dk","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"8-3 corners"}
+{"type":"update","id":"I1|2627|Milan|Parma|corners|home|6.5","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"11-0 corners"}
+{"type":"update","id":"I1|2627|Fiorentina|Cagliari|corners|home|5.5","at":"2026-12-08T07:30:18+00:00","result_check":"mismatch","check_score":"8-3 corners"}
+{"type":"update","id":"I1|2627|Fiorentina|Cagliari|corners|home|5.5|dk","at":"2026-12-08T07:30:18+00:00","result_check":"mismatch","check_score":"8-3 corners"}
+{"type":"update","id":"I1|2627|Milan|Parma|corners|away|2.5","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"11-0 corners"}
+{"type":"update","id":"I1|2627|Milan|Parma|corners|away|2.5|dk","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"11-0 corners"}

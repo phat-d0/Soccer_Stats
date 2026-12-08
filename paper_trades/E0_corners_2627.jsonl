@@ -284,3 +284,12 @@
 {"type":"update","id":"E0|2627|Leeds|Ipswich|corners|home|6.5|dk","at":"2026-12-05T17:04:41+00:00","status":"won","actual":3,"push":false,"profit":7.1,"score":"3-2 corners","settled_at":"2026-12-05T17:04:41+00:00","result_source":"espn"}
 {"type":"update","id":"E0|2627|Man United|Coventry|corners|home|6.5","at":"2026-12-05T18:46:16+00:00","status":"won","actual":4,"push":false,"profit":7.4,"score":"4-5 corners","settled_at":"2026-12-05T18:46:16+00:00","result_source":"espn"}
 {"type":"update","id":"E0|2627|Man United|Coventry|corners|home|6.5|dk","at":"2026-12-05T18:46:16+00:00","status":"won","actual":4,"push":false,"profit":7.7,"score":"4-5 corners","settled_at":"2026-12-05T18:46:16+00:00","result_source":"espn"}
+{"type":"update","id":"E0|2627|Bournemouth|Hull|corners|away|2.5","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"13-2 corners"}
+{"type":"update","id":"E0|2627|Bournemouth|Hull|corners|home|6.5","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"13-2 corners"}
+{"type":"update","id":"E0|2627|Chelsea|Liverpool|corners|home|4.5","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"7-3 corners"}
+{"type":"update","id":"E0|2627|Man United|Coventry|corners|home|6.5","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"4-5 corners"}
+{"type":"update","id":"E0|2627|Bournemouth|Hull|corners|away|3.5|dk","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"13-2 corners"}
+{"type":"update","id":"E0|2627|Bournemouth|Hull|corners|home|6.5|dk","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"13-2 corners"}
+{"type":"update","id":"E0|2627|Man United|Coventry|corners|home|6.5|dk","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"4-5 corners"}
+{"type":"update","id":"E0|2627|Bournemouth|Hull|corners|away|3.5","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"13-2 corners"}
+{"type":"update","id":"E0|2627|Leeds|Ipswich|corners|home|6.5|dk","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"3-2 corners"}

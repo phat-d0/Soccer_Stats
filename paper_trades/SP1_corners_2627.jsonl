@@ -293,3 +293,21 @@
 {"type":"update","id":"SP1|2627|Sevilla|Malaga|corners|away|3.5|dk","at":"2026-12-07T22:01:15+00:00","status":"won","actual":4,"push":false,"profit":11.5,"score":"5-4 corners","settled_at":"2026-12-07T22:01:15+00:00","result_source":"espn"}
 {"type":"update","id":"SP1|2627|Sevilla|Malaga|corners|home|5.5|dk","at":"2026-12-07T22:01:15+00:00","status":"won","actual":5,"push":false,"profit":10.5,"score":"5-4 corners","settled_at":"2026-12-07T22:01:15+00:00","result_source":"espn"}
 {"type":"update","id":"SP1|2627|Sevilla|Malaga|corners|away|2.5","at":"2026-12-07T22:01:15+00:00","status":"won","actual":4,"push":false,"profit":6.1,"score":"5-4 corners","settled_at":"2026-12-07T22:01:15+00:00","result_source":"espn"}
+{"type":"update","id":"SP1|2627|Barcelona|Celta|corners|away|1.5","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"2-3 corners"}
+{"type":"update","id":"SP1|2627|Santander|La Coruna|corners|away|4.5","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"7-11 corners"}
+{"type":"update","id":"SP1|2627|Villarreal|Sociedad|corners|home|5.5","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"8-6 corners"}
+{"type":"update","id":"SP1|2627|Barcelona|Celta|corners|away|1.5|dk","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"2-3 corners"}
+{"type":"update","id":"SP1|2627|Santander|La Coruna|corners|away|4.5|dk","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"7-11 corners"}
+{"type":"update","id":"SP1|2627|Villarreal|Sociedad|corners|home|5.5|dk","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"8-6 corners"}
+{"type":"update","id":"SP1|2627|Osasuna|Elche|corners|home|4.5|dk","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"1-11 corners"}
+{"type":"update","id":"SP1|2627|Santander|La Coruna|corners|away|5.5|dk","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"7-11 corners"}
+{"type":"update","id":"SP1|2627|Barcelona|Celta|corners|away|2.5","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"2-3 corners"}
+{"type":"update","id":"SP1|2627|Sevilla|Malaga|corners|away|3.5","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"5-4 corners"}
+{"type":"update","id":"SP1|2627|Sevilla|Malaga|corners|home|5.5","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"5-4 corners"}
+{"type":"update","id":"SP1|2627|Sevilla|Malaga|corners|away|3.5|dk","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"5-4 corners"}
+{"type":"update","id":"SP1|2627|Sevilla|Malaga|corners|home|5.5|dk","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"5-4 corners"}
+{"type":"update","id":"SP1|2627|Ath Bilbao|Real Madrid|corners|away|5.5","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"8-4 corners"}
+{"type":"update","id":"SP1|2627|Ath Bilbao|Real Madrid|corners|home|4.5","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"8-4 corners"}
+{"type":"update","id":"SP1|2627|Ath Bilbao|Real Madrid|corners|away|5.5|dk","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"8-4 corners"}
+{"type":"update","id":"SP1|2627|Ath Bilbao|Real Madrid|corners|home|4.5|dk","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"8-4 corners"}
+{"type":"update","id":"SP1|2627|Sevilla|Malaga|corners|away|2.5","at":"2026-12-08T07:30:18+00:00","result_check":"ok","check_score":"5-4 corners"}
