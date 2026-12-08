@@ -1266,6 +1266,76 @@ whatever sample exists then: both tracks, the filtered and full sets' trades, CL
 since `defined_at`, the primary difference and its range. No live change follows from it
 unless the owner decides one after that review. No other cut-off is tried on these trades.
 
+#### Live review, 8 Dec 2026 (lead; read-only, 0 credits; the shadow filter's single judged read)
+
+Data-log as of 8 Dec 14:58 UTC (`f09dfc5b`). Every corner trade opened up to then: 361 on the
+Pinnacle track, 164 on DraftKings'. The ledgers were folded with `paper.load_corner_ledger`.
+Profit and ROI are per $10 stake on won and lost trades. CLV is `clv_pinnacle`, against
+Pinnacle's de-margined close, on won and lost trades with a value. Ranges are 95%, from 2,000
+draws resampling matches (seed 0). "On time" leaves out closes that are the look itself
+(`close_snapshot` "look", from before PR #254) and closes taken more than 20 min before kickoff
+(the 7–16 Nov goalscorer-run closes). Trades with no Pinnacle quote at their line
+(`close_missing`) have no CLV.
+
+| Track, leagues | Trades | W–L (push, void, open) | Profit | ROI (range) | CLV, all closes (range) | CLV, on time (n) | Beat the close |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pinnacle, pooled | 361 | 176–180 (0, 1, 4) | −$240.70 | −6.8% (−16.8 to +3.8) | −5.96% (−6.25 to −5.67) | −5.89% (273) | 2.3% |
+| Pinnacle, E0/I1/F1 (passed development) | 133 | 75–58 | +$87.60 | +6.6% (−12.2 to +23.4) | −5.97% (−6.43 to −5.49) | −5.85% (98) | 2.4% |
+| Pinnacle, SP1/D1/E1 (over-confident) | 166 | 81–80 (0, 1, 4) | −$81.50 | −5.1% (−21.1 to +11.1) | −5.59% (−6.03 to −5.15) | −5.41% (114) | 2.6% |
+| Pinnacle, E2/E3 (never tested) | 62 | 20–42 | −$246.80 | −39.8% (−61.6 to −17.3) | −6.85% (−7.41 to −6.29) | −6.86% (61) | 1.6% |
+| DraftKings, pooled | 164 | 96–68 | +$165.80 | +10.1% (−4.7 to +25.3) | −6.47% (−7.06 to −5.88) | −6.35% (115) | 2.8% |
+| DraftKings, E0/I1/F1 | 98 | 55–43 | +$50.60 | +5.2% (−13.9 to +24.5) | −6.32% (−7.09 to −5.53) | −6.26% (74) | 4.5% |
+| DraftKings, SP1/D1 | 66 | 41–25 | +$115.20 | +17.5% (−7.7 to +42.7) | −6.70% (−7.60 to −5.90) | −6.52% (41) | 0.0% |
+
+Per league, CLV against Pinnacle's close (all closes):
+
+| League | Pinnacle track: trades, CLV, profit | DraftKings track: trades, CLV, profit |
+| --- | --- | --- |
+| E0 | 47, −5.65%, +$99.10 | 35, −5.63%, +$115.60 |
+| SP1 | 52, −5.74%, +$23.00 | 39, −6.10%, +$88.10 |
+| D1 | 37, −6.92%, +$40.80 | 27, −7.54%, +$27.10 |
+| I1 | 47, −6.02%, −$19.30 | 33, −7.03%, −$48.00 |
+| F1 | 39, −6.28%, +$7.80 | 30, −6.46%, −$17.00 |
+| E1 | 77, −4.83%, −$145.30 | – |
+| E2 | 28, −7.07%, −$112.20 | – |
+| E3 | 34, −6.67%, −$134.60 | – |
+
+- **The closes.**
+  - Pinnacle track: 342 of 356 won or lost trades have a CLV. 22 of them are a "close = look",
+    47 were taken over 20 min before kickoff, and 14 have no Pinnacle quote at the line.
+  - DraftKings track: 143 of 164, with 10 close = look, 18 early and 21 missing.
+  - Leaving out the bad closes moves no CLV by more than 0.2 points.
+- **CLV is below 0 in every league on both books**, every range below 0, at roughly the margin
+  (5–7%). Under 3% of trades beat the close. The profit on DraftKings' track (+$165.80) is luck:
+  its CLV is −6.5%, worse than Pinnacle's track.
+- **DraftKings' own close** (`clv_dk`, descriptive): −7.37% on 152 trades.
+
+**The shadow filter "below 60%", judged once** (trades opened from 23 Oct 08:39 UTC,
+`paper.variant_since`, exactly as pre-registered):
+
+| Track | Trades since | Kept (below 60%) | CLV all | CLV kept | Difference (95% range) | Verdict |
+| --- | --- | --- | --- | --- | --- | --- |
+| Pinnacle | 293 (275 with CLV, 14 no value) | 102 (92 with CLV) | −5.98% | −6.18% | **−0.20 pts (−0.65 to +0.28)** | **not a pass** |
+| DraftKings | 161 (140 with CLV, 21 no value) | 54 (43 with CLV) | −6.47% | −6.08% | **+0.39 pts (−0.52 to +1.34)** | **not a pass** |
+
+- **Secondary, descriptive:**
+  - Pinnacle: all trades −$257.40 (ROI −8.9%), below 60% −$260.70 (−25.8%).
+  - DraftKings: all +$140.00 (+8.7%), below 60% +$40.90 (+7.6%).
+- **On on-time closes only:** Pinnacle −0.28 pts (−0.77 to +0.21), DraftKings +0.40 pts (−0.72 to +1.51).
+- No other cut-off is tried. The filter adds nothing, as the 23 Oct split suggested (CLV −5.9%
+  and −6.0% then).
+
+**Credits:** 428 corner credits in October, 583 in November, 171 to 8 Dec. All are far under the
+20,000 cap. About 1 credit a call; empty calls 51, 14 and 7.
+
+**Reading.** With 520 settled trades, ROI is still mostly luck, which its ranges show. CLV is the
+measure, and it says the 12% rule on model (f) buys at about the margin's worth below Pinnacle's
+close everywhere: −5 to −7%, with almost no trade beating the close. That agrees with the 8 Nov
+Task 1 read (−5.8% Pinnacle, −6.6% DraftKings). The leagues where (f) passed development
+(E0/I1/F1) are no better than the rest. E2/E3, never tested, are the worst on CLV (−6.9%) and
+ROI (−40%). The February locked test (3 Feb 2027) is separate and unchanged. No live change was
+made at this review; the owner decides.
+
 ### League One and League Two added at Pinnacle (24 Oct; owner pre-approved 20 Oct)
 
 Pinnacle's discovery listed `alternate_team_totals_corners` in League One and League Two on
