@@ -388,11 +388,17 @@ the owner's baseball app, so the balance can drop without any run here.
 on 4 Nov; trigger ids):
 - 7 Nov 2026 (`trig_01HeboZFRkoZgkXr5Wu7tjCv`, Player props): the first live goalscorer calls
   (§16 step 2), sent to the lead.
-- 9 Dec 2026 (`trig_01BMtXBpqpA2vawBu7rSVvVN`): monthly Lean refit (`backfill.yml`
-  `match_blends`, then `lean_backtest`) and Lean live tracking by driver. The 9 Nov check
-  (backfill run 42640394738) left the fits unchanged from 8 Nov's ridge refit. Live record then:
-  Lean new rule 22 trades, +$129.60, CLV vs DraftKings −5.3%; market-driven 12, +$93.40, −9.0%;
-  model-driven 25, −$29.20, −4.2%; Model 12% 299, −$453.60, −7.3%.
+- 8 Jan 2027 (`trig_012qPjnoHGYC5NAnSoY5Wwgg`): monthly Lean refit (`backfill.yml`
+  `match_blends`, then `lean_backtest`) and Lean live tracking by driver. The 9 Dec check
+  (backfill runs 48328342206, 48329191182; fit a870f7e1) left every league's fit as on 9 Nov: no
+  training rows were added (each `fit_to` is Oct 2025–Jan 2026, since football-data's files lack
+  Pinnacle closes after that). Lean backtest pooled 2,760 bets, ROI 0.0% (−5.3% to +5.0%), CLV
+  −3.05% (−3.37% to −2.73%). Live record then (data-log ledgers, `paper.new_rule_trades` /
+  `old_rule_trades`): Lean new rule 22 trades, 21 settled, −$14.90 (ROI −7.1%), CLV vs DraftKings
+  −3.2%, vs Pinnacle −2.7%, 33% beat DraftKings' close; old rule 67, +$73.20, CLV −4.9%; Lean draw
+  no bet 3 (2 refunded); Model 12% 530, −$344.90, CLV −8.2%; line shop 2% 158, −$301.70, CLV vs
+  Pinnacle −1.8% (44% beat it), 1% 227, −$63.30, −1.1%. By driver (new rule): market 7, +$6.40,
+  CLV −6.5%; model 15, −$21.30, −1.8%. Since 9 Nov Lean opened 10 trades, 1 won of 9 settled.
 - 12 Nov 2026 (`trig_01L39tjFC9YJxpmZabB9QfkR`, done): should Blend Lean extend to team corners
   and team goals? Team goals: the round-13 gate was reached (FanDuel anchor 71, Pinnacle anchor
   203 settled matches), so its single development run went (odds-check run 43243468899): **fail**,
