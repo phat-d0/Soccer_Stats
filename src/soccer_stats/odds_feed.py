@@ -77,6 +77,16 @@ BUDGET_COST = 2
 MATCHDAY_HOURS = 48.0  # "matchday" leagues: fetch only with a kickoff this close
 MATCHDAY_NEAR_WINDOW = 6.0  # ...hourly inside this many hours of it...
 MATCHDAY_FAR_HOURS = 3.0  # ...and every this many hours before that
+# A planner close run (publish kind "close") always refreshes h2h for a league with a kickoff
+# in its own cluster (lead, 9 Dec): the -25 goalscorer run refreshed 10 minutes earlier, so
+# the 15-minute floor made the -15 close run reuse that body and the every-book log's last
+# Pinnacle quote (the line shop's judged close, `clv_pinnacle_live`) sat ~24 min out in E0,
+# D1, I1 and F1. Without PUBLISH_CLOSE_UNTIL (a watchdog re-send) the cluster is the kickoffs
+# within CLOSE_REFRESH_MINUTES (team_totals.PLANNER_CLOSE_MINUTES); never twice within
+# CLOSE_REFRESH_GAP, and never while the budget is paused.
+CLOSE_KIND = "close"
+CLOSE_REFRESH_MINUTES = 28
+CLOSE_REFRESH_GAP = pd.Timedelta(minutes=3)
 
 # The Odds API team name -> football-data team name, where they differ.
 TEAM_NAMES = {
@@ -207,6 +217,7 @@ class OddsStatus:
     last_cost: int | None = None
     refresh_hours: float | None = None  # current budgeted refresh interval
     error: str | None = None
+    close_refresh: bool = False  # refreshed inside the floor for a close run's cluster
 
 
 def _plain(name: str) -> str:
@@ -333,6 +344,44 @@ def policy_floor(league: str, kickoffs, now: pd.Timestamp) -> float | None:
     return MATCHDAY_FAR_HOURS
 
 
+def close_refresh_due(
+    kickoffs, now: pd.Timestamp, last: pd.Timestamp | None, kind: str, until=None
+) -> bool:
+    """True when a close run should refresh h2h whatever the floor says: `kind` is "close",
+    a kickoff lies after `now` and at or before `until` (the cluster's last kickoff; without
+    it, within CLOSE_REFRESH_MINUTES), and the last download is CLOSE_REFRESH_GAP or more old."""
+    if kind != CLOSE_KIND:
+        return False
+    if last is not None and now - last < CLOSE_REFRESH_GAP:
+        return False
+    last_ko = until if until is not None else now + pd.Timedelta(minutes=CLOSE_REFRESH_MINUTES)
+    last_ko = min(last_ko, now + pd.Timedelta(hours=KICKOFF_WINDOW_HOURS))
+    return any(now < k <= last_ko for k in kickoffs)
+
+
+def _utc_list(kickoffs) -> list[pd.Timestamp]:
+    """Kickoffs as UTC timestamps (naive ones read as UTC); unreadable ones dropped."""
+    out = []
+    for k in kickoffs or []:
+        try:
+            t = pd.Timestamp(k)
+        except (TypeError, ValueError):
+            continue
+        if pd.isna(t):
+            continue
+        out.append(t.tz_localize("UTC") if t.tzinfo is None else t.tz_convert("UTC"))
+    return out
+
+
+def _close_run(kind, until):
+    """The publish run's kind and close_until, from the environment unless given."""
+    if kind is None:
+        from soccer_stats import team_totals  # imports this module, so not at the top
+
+        kind, until = team_totals.run_kind(), team_totals.close_until()
+    return kind, until
+
+
 def latest_meta(raw_dir: Path) -> dict:
     """The most recent download's meta across every league's odds cache (empty if none).
 
@@ -355,6 +404,8 @@ def fetch_odds(
     now: pd.Timestamp | None = None,
     kickoffs=None,
     share: int = 1,
+    kind: str | None = None,
+    until: pd.Timestamp | None = None,
 ) -> tuple[list[dict] | None, OddsStatus]:
     """Cached DraftKings odds JSON for a league, plus status. Never raises.
 
@@ -367,6 +418,8 @@ def fetch_odds(
     odds are cached; `share` splits the shared credit budget between the live leagues.
     A "matchday" league budgets from the freshest balance any league has seen and keeps
     MATCHDAY_RESERVE_CREDITS spare, so it pauses first when credits run low.
+    A close run (`kind`/`until`, else PUBLISH_RUN_KIND/PUBLISH_CLOSE_UNTIL) refreshes a league
+    with a kickoff in its cluster even inside the floor (`close_refresh_due`).
     """
     lg = LEAGUES.get(league)
     if lg is not None and not lg.live:
@@ -413,6 +466,10 @@ def fetch_odds(
     # on another day; a matchday league waits for its balance to come back in a fresher meta.
     due = last is None or hours_since >= interval
     due = due or (reserve == RESERVE_CREDITS and interval == float("inf") and hours_since >= 24)
+    if not due and interval != float("inf"):
+        kind, until = _close_run(kind, until)
+        all_kickoffs = _kickoffs(cached) + _utc_list(kickoffs)
+        status.close_refresh = due = close_refresh_due(all_kickoffs, now, last, kind, until)
 
     if due:
         try:

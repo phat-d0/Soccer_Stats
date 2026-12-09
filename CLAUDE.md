@@ -65,7 +65,10 @@ E1, E2 and E3 are goals-only (no Understat). UCL runs on the cross-league model
   backcast from 28 Oct (the every-book log's start, the documented exception to 14 Oct). Own
   ledger `<code>_lineshop_<season>.jsonl`, outside Moneyline's record and totals. On the live
   week's log the code finds Research's counts exactly (138 matches: 19 at 2%, 14 of them
-  BetRivers; 32 at 1%).
+  BetRivers; 32 at 1%). Close timing (lead, 9 Dec): until the close-run h2h refresh, 89 of
+  the 130 live 2% trades to 9 Dec (98 of 158 with the backcast; 1%: 136 of 227) had their
+  Pinnacle close taken over 20 min before kickoff (median 24 min; UCL's 14); the judged read's
+  notes record it.
 - The Matches tab shows Lean only. Portfolio → Moneyline lists Blend Lean and its draw no bet
   track; Model 12%, its track and Lean's old rule sit in the Archive.
 - Kelly sizing tracked as an alternative; flat $10 is the record (owner, 24 Oct; `sizing.py`,
@@ -844,7 +847,15 @@ since 2021/22 have any capture, 25 the JSON the fetcher reads; run 42477795332).
   within 2 h of a kickoff); matchday leagues nothing without a kickoff within 48 h, then 3 h,
   1 h within 6 h, 15 min within 2 h (`KICKOFF_INTERVAL_HOURS` 0.25 since 28 Oct; 30 min
   before). `refresh_interval_hours` can split the budget, but since the ~5M plan (owner, 28 Oct)
-  every league budgets with share 1, so refreshes follow the policy floor. Matchday leagues keep `MATCHDAY_RESERVE_CREDITS` 3,000 (on
+  every league budgets with share 1, so refreshes follow the policy floor. A close run (publish
+  `run_kind` "close") refreshes h2h inside the floor for a league with a kickoff in its own
+  cluster (lead, 9 Dec; `close_refresh_due`: after now and at or before `close_until`, else within
+  `CLOSE_REFRESH_MINUTES` 28; not within `CLOSE_REFRESH_GAP` 3 min of the last download; never
+  while paused; `OddsStatus.close_refresh`), about 1 credit per league per cluster. Before it,
+  the −25 goalscorer run's refresh made the −15 close run reuse its body (15-min floor), so the
+  every-book log's last Pinnacle quote, the line shop's judged close and `clv_pinnacle_live`,
+  sat ~24 min out wherever a goalscorer run preceded the close (E0, SP1, D1, I1, F1 and leagues
+  sharing their clusters). Matchday leagues keep `MATCHDAY_RESERVE_CREDITS` 3,000 (on
   `latest_meta`), E0 `RESERVE_CREDITS` 20. `TEAM_NAMES` maps Odds API spellings to
   football-data's for every league (a missing one shows as a duplicate card;
   `tests/test_leagues.py` lists League One/Two's 48 clubs); `name_check` for free name checks;
