@@ -405,8 +405,8 @@ on 4 Nov; trigger ids):
   Fill-in check (lead, 9 Dec; `docs/leagues.md` "Pinnacle's close: football-data's against our
   own", run 48340284501): our API Pinnacle close vs football-data's PSC on 9,846 matches **does
   not agree** under the frozen rule (pooled a_away −0.0015, −0.0027 to −0.0002; b, c, σ, picks
-  91.7% common and CLV all agree). No mixing, no historical buy (12,920 credits estimated,
-  `close_gap.py`); the options go to the owner.
+  91.7% common and CLV all agree): do not agree (a_away). The Lean fits stay as of 9 Nov; no
+  mixing, no historical buy (12,920 credits estimated, `close_gap.py`); the options go to the owner.
 - 12 Nov 2026 (`trig_01L39tjFC9YJxpmZabB9QfkR`, done): should Blend Lean extend to team corners
   and team goals? Team goals: the round-13 gate was reached (FanDuel anchor 71, Pinnacle anchor
   203 settled matches), so its single development run went (odds-check run 43243468899): **fail**,

@@ -1573,7 +1573,7 @@ text is merged. Results are added below, losses included.
 
 ### Pinnacle's close: result (9 Dec, run 48340284501; read once)
 
-**Do not agree.** One pooled check failed: a_away's B − A range excludes 0. Every other
+**Verdict: do not agree (a_away).** One pooled check failed: a_away's B − A range excludes 0. Every other
 condition holds. Under the rule as written, nothing is mixed and nothing is bought. The options
 go to the owner.
 
