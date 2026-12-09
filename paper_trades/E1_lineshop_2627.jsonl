@@ -671,3 +671,9 @@
 {"type":"update","id":"E1|2627|Preston|Portsmouth|lineshop1","at":"2026-12-09T19:46:45+00:00","close_odds":2.62,"close_prices":{"home":2.91,"draw":3.27,"away":2.62},"close_fetched_at":"2026-12-09T19:44:48+00:00","close_minutes_before":0.2,"clv_pinnacle":-0.1281288820167935,"beat_close_pinnacle":false}
 {"type":"update","id":"E1|2627|Derby|Bristol City|lineshop1","at":"2026-12-09T22:01:12+00:00","status":"won","score":"3-0","profit":18.0,"settled_at":"2026-12-09T22:01:12+00:00","result_source":"espn"}
 {"type":"update","id":"E1|2627|Preston|Portsmouth|lineshop1","at":"2026-12-09T22:01:12+00:00","status":"won","score":"0-1","profit":13.5,"settled_at":"2026-12-09T22:01:12+00:00","result_source":"espn"}
+{"type":"update","id":"E1|2627|Derby|Bristol City|lineshop1","at":"2026-12-09T23:35:35+00:00","result_check":"ok","check_score":"3-0"}
+{"type":"update","id":"E1|2627|West Brom|Cardiff|lineshop","at":"2026-12-09T23:35:35+00:00","result_check":"ok","check_score":"1-1"}
+{"type":"update","id":"E1|2627|West Brom|Cardiff|lineshop1","at":"2026-12-09T23:35:35+00:00","result_check":"ok","check_score":"1-1"}
+{"type":"update","id":"E1|2627|Preston|Portsmouth|lineshop1","at":"2026-12-09T23:35:35+00:00","result_check":"ok","check_score":"0-1"}
+{"type":"update","id":"E1|2627|QPR|Wolves|lineshop","at":"2026-12-09T23:35:35+00:00","result_check":"ok","check_score":"0-1"}
+{"type":"update","id":"E1|2627|QPR|Wolves|lineshop1","at":"2026-12-09T23:35:35+00:00","result_check":"ok","check_score":"0-1"}
