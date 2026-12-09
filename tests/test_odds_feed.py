@@ -397,3 +397,87 @@ def test_parse_still_reads_a_totals_market():
     ev["bookmakers"][0]["markets"].pop()  # h2h only, as requested now
     row = feed.parse_odds([ev]).iloc[0]
     assert row["odds_home"] == 2.0 and pd.isna(row["odds_over25"])
+
+
+# Close-run h2h refresh (lead, 9 Dec): the -25 goalscorer run refreshed h2h, so the 15-minute
+# floor made the -15 close run reuse it and the logged Pinnacle close sat ~24 min out.
+KO = pd.Timestamp("2026-12-05T15:00:00Z")
+
+
+def _cached_body(tmp_path, league, fetched_at, kickoff=KO):
+    body = [event("Arsenal", "Chelsea", kickoff.isoformat(), 2.0, 3.4, 3.8)]
+    (tmp_path / f"odds_api_{league}_draftkings.json").write_text(json.dumps(body))
+    meta = {"fetched_at": fetched_at.isoformat(), "credits_left": 4_000_000, "last_cost": 1}
+    (tmp_path / f"odds_api_{league}_draftkings.meta.json").write_text(json.dumps(meta))
+
+
+def _counting_get(monkeypatch):
+    calls = []
+
+    class Resp:
+        ok, status_code, text = True, 200, "[]"
+        headers = {"x-requests-remaining": "3999999", "x-requests-last": "1"}
+
+    monkeypatch.setattr(requests, "get", lambda url, **k: calls.append(url) or Resp())
+    return calls
+
+
+def test_close_refresh_due_rules():
+    now = KO - pd.Timedelta(minutes=15)
+    last = KO - pd.Timedelta(minutes=25)
+    due = feed.close_refresh_due
+    assert due([KO], now, last, "close", KO)  # its own cluster, refreshed 10 min ago
+    assert due([KO], now, None, "close")  # no until: within 28 minutes
+    for kind in ("scheduled", "goalscorer", "lineup", "settle"):
+        assert not due([KO], now, last, kind, KO)
+    assert not due([KO + pd.Timedelta(minutes=30)], now, last, "close", KO)  # next cluster
+    assert not due([KO + pd.Timedelta(minutes=30)], now, last, "close")  # 45 min out
+    assert not due([KO - pd.Timedelta(minutes=20)], now, last, "close", KO)  # started
+    assert not due([KO], now, now - pd.Timedelta(minutes=2), "close", KO)  # just fetched
+    assert not due([KO + pd.Timedelta(hours=3)], now, last, "close", KO + pd.Timedelta(hours=3))
+
+
+def test_close_run_refreshes_inside_the_floor(tmp_path, monkeypatch):
+    now = KO - pd.Timedelta(minutes=15)
+    calls = _counting_get(monkeypatch)
+    for league in ("E0", "SP1"):  # "always" and "matchday" policies
+        _cached_body(tmp_path, league, KO - pd.Timedelta(minutes=25))
+        ks = [KO] if league == "SP1" else None
+        _, st = fetch_odds(league, raw_dir=tmp_path, api_key="k", now=now, kickoffs=ks)
+        assert st.close_refresh is False and calls == []  # env unset: a scheduled run
+        _, st = fetch_odds(
+            league, raw_dir=tmp_path, api_key="k", now=now, kickoffs=ks, kind="goalscorer"
+        )
+        assert calls == []
+        _, st = fetch_odds(
+            league, raw_dir=tmp_path, api_key="k", now=now, kickoffs=ks, kind="close", until=KO
+        )
+        assert st.close_refresh is True and len(calls) == 1
+        calls.clear()
+
+
+def test_close_run_reads_the_environment_and_leaves_other_clusters(tmp_path, monkeypatch):
+    now = KO - pd.Timedelta(minutes=15)
+    calls = _counting_get(monkeypatch)
+    monkeypatch.setenv("PUBLISH_RUN_KIND", "close")
+    monkeypatch.setenv("PUBLISH_CLOSE_UNTIL", (KO - pd.Timedelta(minutes=30)).isoformat())
+    _cached_body(tmp_path, "E0", KO - pd.Timedelta(minutes=25))
+    fetch_odds("E0", raw_dir=tmp_path, api_key="k", now=now)
+    assert calls == []  # this run closes an earlier cluster, not the 15:00 one
+    monkeypatch.setenv("PUBLISH_CLOSE_UNTIL", KO.isoformat())
+    _, st = fetch_odds("E0", raw_dir=tmp_path, api_key="k", now=now)
+    assert st.close_refresh is True and len(calls) == 1
+
+
+def test_close_run_never_refreshes_a_paused_league(tmp_path, monkeypatch):
+    now = KO - pd.Timedelta(minutes=15)
+    monkeypatch.setattr(requests, "get", lambda *a, **k: pytest.fail("should not call"))
+    _cached_body(tmp_path, "SP1", KO - pd.Timedelta(minutes=25))
+    meta = tmp_path / "odds_api_SP1_draftkings.meta.json"
+    m = json.loads(meta.read_text())
+    m["credits_left"] = 2_000  # under the matchday reserve
+    meta.write_text(json.dumps(m))
+    _, st = fetch_odds(
+        "SP1", raw_dir=tmp_path, api_key="k", now=now, kickoffs=[KO], kind="close", until=KO
+    )
+    assert st.close_refresh is False and "paused" in st.error
