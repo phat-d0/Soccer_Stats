@@ -17,3 +17,5 @@
 {"league":"N1","sport":"soccer_netherlands_eredivisie","event_id":"0fd25d85589a571a7fa15bd76f9f6c2a","home":"Ajax","away":"SC Cambuur","kickoff":"2026-12-13T19:00:00+00:00","fetched_at":"2026-12-03T19:36:22+00:00"}
 {"league":"N1","sport":"soccer_netherlands_eredivisie","event_id":"06cf6d9323a3aaed85d8f1faf0155acb","home":"FC Twente Enschede","away":"Sparta Rotterdam","kickoff":"2026-12-12T15:00:00+00:00","fetched_at":"2026-12-06T14:54:48+00:00"}
 {"league":"N1","sport":"soccer_netherlands_eredivisie","event_id":"986482be02b11ae3818dd624e2463771","home":"SC Telstar","away":"Willem II","kickoff":"2026-12-18T19:00:00+00:00","fetched_at":"2026-12-08T21:34:20+00:00"}
+{"league":"N1","sport":"soccer_netherlands_eredivisie","event_id":"4803af2228ffc2b4511612e2caea5f11","home":"Excelsior","away":"AZ Alkmaar","kickoff":"2026-12-19T15:30:00+00:00","fetched_at":"2026-12-09T18:31:55+00:00"}
+{"league":"N1","sport":"soccer_netherlands_eredivisie","event_id":"f0f30a5f5ac0b01b1d2fdea1c2ab38b7","home":"Fortuna Sittard","away":"Sparta Rotterdam","kickoff":"2026-12-19T17:45:00+00:00","fetched_at":"2026-12-09T18:31:55+00:00"}
