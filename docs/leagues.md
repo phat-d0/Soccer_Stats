@@ -1570,3 +1570,52 @@ only from the close-run fix (#292: a close run refreshes h2h ~14 min out), and i
 
 **Run once** (code to follow, `odds-check.yml`, no key), on the default branch after this
 text is merged. Results are added below, losses included.
+
+### Pinnacle's close: result (9 Dec, run 48340284501; read once)
+
+**Do not agree.** One pooled check failed: a_away's B − A range excludes 0. Every other
+condition holds. Under the rule as written, nothing is mixed and nothing is bought. The options
+go to the owner.
+
+Pooled, 9,846 matches with both closes (of 9,893 predicted), 2,000 draws:
+
+| Measure | B − A (or B / A) | 95% range | Check |
+| --- | --- | --- | --- |
+| a_draw | −0.0000 | −0.0009 to +0.0009 | holds |
+| a_away | −0.0015 | −0.0027 to −0.0002 | **fails** (range excludes 0) |
+| b | −0.0032 | −0.0169 to +0.0107 | holds (under 0.10) |
+| c | +0.0014 | −0.0122 to +0.0148 | holds (under 0.10) |
+| σ ratio | 0.962 | 0.911 to 1.027 | holds (0.90–1.10) |
+| σ_dnb ratio | 0.959 | 0.853 to 1.081 | descriptive |
+| Lean picks common | 1,112 of 1,213 (91.7%) | | holds (≥ 90%) |
+| Lean CLV vs A's close | A −3.26%, B −3.38%: −0.11 pts | −0.23 to +0.00 | holds |
+| 1X2 log loss | +0.00031 | −0.00011 to +0.00073 | descriptive |
+
+Mean |B − A| of the Shin-fair chances: home 0.0056, draw 0.0025, away 0.0050.
+
+Per league (descriptive):
+
+| League | Matches | b B − A | c B − A | σ ratio | Picks common | Lean CLV B − A |
+| --- | --- | --- | --- | --- | --- | --- |
+| E0 | 1,109 | −0.003 | +0.004 | 0.981 | 97.4% | −0.01 pts |
+| SP1 | 1,109 | +0.031 | −0.032 | 0.997 | 92.5% | −0.18 pts |
+| D1 | 894 | +0.024 | −0.023 | 1.022 | 89.2% | −0.39 pts |
+| I1 | 1,079 | +0.016 | −0.017 | 1.003 | 91.6% | +0.01 pts |
+| F1 | 956 | −0.009 | +0.004 | 0.971 | 93.3% | −0.17 pts |
+| E1 | 1,584 | −0.002 | −0.000 | 1.017 | 97.5% | +0.12 pts (+0.00 to +0.29) |
+| E2 | 1,545 | −0.006 | +0.003 | 1.005 | 83.2% | −0.48 pts (−0.93 to −0.07) |
+| E3 | 1,570 | −0.020 | +0.007 | 1.040 | 91.5% | +0.04 pts |
+
+In every league the b and c ranges include 0, and so does the σ ratio's range include 1.
+
+Intercept ranges that exclude 0:
+- D1 a_draw +0.0033;
+- I1 a_away −0.0063;
+- E3 a_draw −0.0068 and a_away −0.0033.
+
+E3's log loss is slightly worse on B: +0.00100 (+0.00006 to +0.00194).
+
+Reading: the two closes give the same price weight, model weight, σ and nearly the same picks.
+The API snapshot 1–5 minutes before kickoff carries a slightly smaller fixed tilt toward the
+away side than football-data's PSC: about 0.04 points of the away chance, which 9,846 matches
+can detect. The timing variants (−25, −15) were not run.
