@@ -1508,3 +1508,65 @@ Machine's copies of the old league page, whose HTML holds the same data the fetc
     E2; every league but I1 and E2 in Lean at DraftKings, and but I1 and E1 in Model 12% at
     DraftKings. Kelly moves by cents where the bets are identical (refit noise in the chance).
   Written to data-log after the lead's go (7 Nov).
+
+## Pinnacle's close: football-data's against our own (method, written 9 Dec before any run; lead; 0 credits)
+
+**Why.** The monthly Lean refit of 9 Dec (backfill run 48328342206) left every league's blend
+unchanged. Its training rows need football-data's Pinnacle close (PSCH/PSCD/PSCA), and the
+2025/26 files carry it only until early or mid January 2026 (E2 late November 2025, E3 late
+October 2025). The 2026/27 files carry none. About 2,250 walk-forward rows since 1 Jul 2025
+have no close (`match_blends.json` → `coverage`). Two possible fills are our own Pinnacle quote
+from The Odds API: the every-book log from 28 Oct 2026, and a historical purchase for the gap.
+This test asks whether such a close can stand in for football-data's in the fit. Nothing is
+mixed until it is read.
+
+**Sample.** The eight domestic leagues, matches kicked off 2022-07-01 to 2025-06-30 (the
+live fit pool's start to the end of the bought history). Only matches that hold both closes
+count:
+- **(A) football-data's close:** PSCH/PSCD/PSCA, Shin-fair.
+- **(B) the API close:** Pinnacle's h2h in the bought ten-book history's close snapshot.
+  That snapshot is 1–5 min before the first kickoff of its 15-min group
+  (`odds_history.plan_snapshots`, `CLOSE_MINUTES` 1). The quote is taken by
+  `dk_price_backtest.quote` (≤ 6 h old) and made Shin-fair.
+
+Team names are joined as in `dk_price_backtest` (its `unmatched_names` are printed). The model
+chances are the live fit's: `fit-match-blends`' walk-forward (`dashboard.match_model`,
+per-league ridge, burn-in 2, xG weight 0.7, 0 for E1–E3).
+
+**Measures** (per league and pooled; one shared match bootstrap, 2,000 draws, seed 0; ranges
+are 95%):
+1. **Prices (descriptive).** The mean absolute difference of B − A for each outcome's chance.
+   Also the 1X2 log loss of A and of B on the results, with the paired difference.
+2. **Coefficients.** `match_calibration.league_fit` on the same rows with A, then with B, fit
+   date 2025-07-01. Compared: a_draw, a_away, b and c, each as B − A with its range.
+3. **σ and σ_dnb.** The ratio B/A with its range.
+4. **Lean picks.** `lean_backtest.walk_forward` and `bets` at Pinnacle's early price
+   (football-data PSH/PSD/PSA, decision day kickoff − 4 days) over 2022/23–2024/25, two ways:
+   once with every 28-day fit on A and once on B. Reported:
+   - the picks (match and side) under each;
+   - the share common to both (common ÷ union);
+   - the pooled CLV of each against A's Shin close (one judged measure for both), with the
+     paired difference.
+
+**Agreement rule (pooled; all must hold).**
+- b and c: the range of B − A includes 0, and the point difference is under 0.10 in size.
+  a_draw and a_away: the range includes 0.
+- σ: the range of B/A includes 1, and the point ratio is within 0.90–1.10.
+- Lean: at least 90% of the union of picks is common, and the range of the CLV difference
+  includes 0.
+
+Per-league results are descriptive. If every condition holds, B is accepted as a stand-in
+for A in the fit, for an API close taken near kickoff. If any fails, nothing is mixed, and the
+report says which condition failed.
+
+**Timing variants (−25 and −15 min).** The bought history holds only the 48 h look and the
+close snapshot, so a Pinnacle quote 25 or 15 min before kickoff cannot be read from it free.
+Variants B25 and B15 (the API quote at kickoff − 25 and − 15 min, same rule and measures)
+would need those snapshots bought for a subsample. That is one snapshot per kickoff group
+and time, 10 credits each. The cost is estimated first (dry run, net of the cache), and they
+run only if the lead approves the purchase. Without them, the live log's close is accepted
+only from the close-run fix (#292: a close run refreshes h2h ~14 min out), and is read as the
+−15 variant's stand-in.
+
+**Run once** (code to follow, `odds-check.yml`, no key), on the default branch after this
+text is merged. Results are added below, losses included.
