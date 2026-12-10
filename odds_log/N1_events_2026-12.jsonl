@@ -21,3 +21,6 @@
 {"league":"N1","sport":"soccer_netherlands_eredivisie","event_id":"f0f30a5f5ac0b01b1d2fdea1c2ab38b7","home":"Fortuna Sittard","away":"Sparta Rotterdam","kickoff":"2026-12-19T17:45:00+00:00","fetched_at":"2026-12-09T18:31:55+00:00"}
 {"league":"N1","sport":"soccer_netherlands_eredivisie","event_id":"17eac1300540c6ee370a04dc0f45d6e0","home":"FC Utrecht","away":"Heerenveen","kickoff":"2026-12-19T20:00:00+00:00","fetched_at":"2026-12-09T22:01:09+00:00"}
 {"league":"N1","sport":"soccer_netherlands_eredivisie","event_id":"cfd920b2d2ab74a4aca0d260556fd330","home":"NEC Nijmegen","away":"ADO Den Haag","kickoff":"2026-12-20T11:15:00+00:00","fetched_at":"2026-12-10T13:18:38+00:00"}
+{"league":"N1","sport":"soccer_netherlands_eredivisie","event_id":"9900b61fc793825ddc8148f9efeb34ea","home":"Feyenoord","away":"FC Twente Enschede","kickoff":"2026-12-20T13:30:00+00:00","fetched_at":"2026-12-10T17:14:44+00:00"}
+{"league":"N1","sport":"soccer_netherlands_eredivisie","event_id":"f899fb2ee707e3a74b06585d50c49aab","home":"SC Cambuur","away":"Groningen","kickoff":"2026-12-20T13:30:00+00:00","fetched_at":"2026-12-10T17:14:44+00:00"}
+{"league":"N1","sport":"soccer_netherlands_eredivisie","event_id":"bfcd460f28a448ec83a6fc205ec7164d","home":"Go Ahead Eagles","away":"Ajax","kickoff":"2026-12-20T15:45:00+00:00","fetched_at":"2026-12-10T17:14:44+00:00"}
