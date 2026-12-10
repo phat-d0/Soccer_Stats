@@ -16,3 +16,5 @@
 {"league":"UEL","sport":"soccer_uefa_europa_league","event_id":"41c7087b2fc732932a7f4fb1fbe9c949","home":"Lyon","away":"Union Saint-Gilloise","kickoff":"2026-12-10T20:00:00+00:00","fetched_at":"2026-11-27T06:46:47+00:00"}
 {"league":"UEL","sport":"soccer_uefa_europa_league","event_id":"e0e928315b7daa85f25d40219a120598","home":"Real Sociedad","away":"Torreense","kickoff":"2026-12-10T20:00:00+00:00","fetched_at":"2026-11-27T06:46:47+00:00"}
 {"league":"UEL","sport":"soccer_uefa_europa_league","event_id":"ab3c975c1f43f7ba6b479dc06b2d2394","home":"Salzburg","away":"Sparta Prague","kickoff":"2026-12-10T20:00:00+00:00","fetched_at":"2026-11-27T06:46:47+00:00"}
+{"league":"UEL","sport":"soccer_uefa_europa_league","event_id":"53e8fe5cddc0274fa5b093aa1c31b239","home":"AC Milan","away":"Sunderland","kickoff":"2026-12-10T20:02:00+00:00","fetched_at":"2026-12-10T21:04:21+00:00"}
+{"league":"UEL","sport":"soccer_uefa_europa_league","event_id":"125a811d4892638eccd0ef01051664c9","home":"Bayer Leverkusen","away":"Besiktas JK","kickoff":"2026-12-10T20:15:00+00:00","fetched_at":"2026-12-10T21:04:21+00:00"}
