@@ -1311,3 +1311,6 @@
 {"at": "2026-12-10T17:14+00:00", "team": "Hull", "name": "Stroud", "status": "i", "chance": 0, "news": "Calf injury - Unknown return date"}
 {"at": "2026-12-10T17:14+00:00", "team": "Newcastle", "name": "Livramento", "status": "i", "chance": 0, "news": "Hamstring injury - Unknown return date"}
 {"at": "2026-12-10T17:14+00:00", "team": "Tottenham", "name": "Tel", "status": "a", "chance": 100, "news": ""}
+{"at": "2026-12-10T18:33+00:00", "team": "Crystal Palace", "name": "Mitchell", "status": "d", "chance": 75, "news": "Knee injury - 75% chance of playing"}
+{"at": "2026-12-10T18:33+00:00", "team": "Crystal Palace", "name": "Chilwell", "status": "d", "chance": 75, "news": "Illness - 75% chance of playing"}
+{"at": "2026-12-10T18:33+00:00", "team": "Crystal Palace", "name": "Tomiyasu", "status": "a", "chance": 100, "news": ""}
