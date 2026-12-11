@@ -1551,3 +1551,6 @@
 {"type":"update","id":"SP1|2627|Ath Madrid|Betis|goal|e227714|dk","at":"2026-12-11T19:16:22+00:00","result_check":"ok","espn_goals":0}
 {"type":"update","id":"SP1|2627|Ath Madrid|Betis|goal|e322908","at":"2026-12-11T19:16:22+00:00","result_check":"ok","espn_goals":1}
 {"type":"update","id":"SP1|2627|Ath Madrid|Betis|goal|e322908|dk","at":"2026-12-11T19:16:22+00:00","result_check":"ok","espn_goals":1}
+{"type":"update","id":"SP1|2627|Elche|Sevilla|goal|e371608","at":"2026-12-11T19:49:01+00:00","close_odds":46.0,"close_book":"fanduel","close_best":46.0,"close_same":46.0,"close_fetched_at":"2026-12-11T19:46:02+00:00","close_minutes_before":14.0,"clv_best":0.0,"clv_same":0.0,"beat_close":false}
+{"type":"update","id":"SP1|2627|Elche|Sevilla|goal|e371608|dk","at":"2026-12-11T19:49:01+00:00","close_odds":41.0,"close_book":"draftkings","close_best":41.0,"close_same":41.0,"close_fetched_at":"2026-12-11T19:46:02+00:00","close_minutes_before":14.0,"clv_best":0.0,"clv_same":0.0,"beat_close":false}
+{"type":"update","id":"SP1|2627|Elche|Sevilla|goal|e167297","at":"2026-12-11T19:49:01+00:00","close_odds":23.0,"close_book":"draftkings","close_best":23.0,"close_same":23.0,"close_fetched_at":"2026-12-11T19:46:02+00:00","close_minutes_before":14.0,"clv_best":0.2174,"clv_same":0.2174,"beat_close":true}
