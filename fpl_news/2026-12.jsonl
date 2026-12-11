@@ -1326,3 +1326,8 @@
 {"at": "2026-12-11T12:30+00:00", "team": "Liverpool", "name": "Virgil", "status": "d", "chance": 50, "news": "Knee injury - 50% chance of playing"}
 {"at": "2026-12-11T12:30+00:00", "team": "Liverpool", "name": "Bradley", "status": "i", "chance": 0, "news": "Knee injury - Unknown return date"}
 {"at": "2026-12-11T12:30+00:00", "team": "Liverpool", "name": "Leoni", "status": "i", "chance": 0, "news": "Knee injury - Unknown return date"}
+{"at": "2026-12-11T13:46+00:00", "team": "Leeds", "name": "Stach", "status": "d", "chance": 75, "news": "Hip injury - 75% chance of playing"}
+{"at": "2026-12-11T13:46+00:00", "team": "Leeds", "name": "Okafor", "status": "i", "chance": 0, "news": "Thigh injury - Expected back 1 Jan"}
+{"at": "2026-12-11T13:46+00:00", "team": "Leeds", "name": "Aaronson", "status": "i", "chance": 0, "news": "Foot injury - Unknown return date"}
+{"at": "2026-12-11T13:46+00:00", "team": "Leeds", "name": "James", "status": "d", "chance": 50, "news": "Hamstring injury - 50% chance of playing"}
+{"at": "2026-12-11T13:46+00:00", "team": "Leeds", "name": "Nmecha", "status": "d", "chance": 75, "news": "Illness - 75% chance of playing"}
