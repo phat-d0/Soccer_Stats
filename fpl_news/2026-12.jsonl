@@ -1331,3 +1331,14 @@
 {"at": "2026-12-11T13:46+00:00", "team": "Leeds", "name": "Aaronson", "status": "i", "chance": 0, "news": "Foot injury - Unknown return date"}
 {"at": "2026-12-11T13:46+00:00", "team": "Leeds", "name": "James", "status": "d", "chance": 50, "news": "Hamstring injury - 50% chance of playing"}
 {"at": "2026-12-11T13:46+00:00", "team": "Leeds", "name": "Nmecha", "status": "d", "chance": 75, "news": "Illness - 75% chance of playing"}
+{"at": "2026-12-11T15:01+00:00", "team": "Arsenal", "name": "Saka", "status": "i", "chance": 0, "news": "Thigh injury - Expected back 27 Dec"}
+{"at": "2026-12-11T15:01+00:00", "team": "Arsenal", "name": "Zubimendi", "status": "d", "chance": 75, "news": "Hamstring injury - 75% chance of playing"}
+{"at": "2026-12-11T15:01+00:00", "team": "Brentford", "name": "Schuster", "status": "i", "chance": 0, "news": "Knock - Unknown return date"}
+{"at": "2026-12-11T15:01+00:00", "team": "Brentford", "name": "Furo", "status": "d", "chance": 25, "news": "Unspecified injury - 25% chance of playing"}
+{"at": "2026-12-11T15:01+00:00", "team": "Ipswich", "name": "Furlong", "status": "i", "chance": 0, "news": "Knee injury - Unknown return date"}
+{"at": "2026-12-11T15:01+00:00", "team": "Man United", "name": "Martinez", "status": "d", "chance": 25, "news": "Unspecified injury - 25% chance of playing"}
+{"at": "2026-12-11T15:01+00:00", "team": "Nott'm Forest", "name": "Igor Jesus", "status": "d", "chance": 75, "news": "Illness - 75% chance of playing"}
+{"at": "2026-12-11T15:01+00:00", "team": "Sunderland", "name": "Diarra", "status": "d", "chance": 75, "news": "Muscular injury - 75% chance of playing"}
+{"at": "2026-12-11T15:01+00:00", "team": "Sunderland", "name": "Brobbey", "status": "d", "chance": 75, "news": "Muscular injury - 75% chance of playing"}
+{"at": "2026-12-11T15:01+00:00", "team": "Aston Villa", "name": "Ruggeri", "status": "a", "chance": 100, "news": ""}
+{"at": "2026-12-11T15:01+00:00", "team": "Chelsea", "name": "Lacroix", "status": "a", "chance": 100, "news": ""}
