@@ -415,3 +415,4 @@
 {"league":"UEL","kinds":["inplay55"],"kickoffs":["2026-12-10T20:00:00+00:00"],"fetched_at":"2026-12-10T20:58:37+00:00","status":200,"cost":1,"credits_left":4997975,"events":9,"rows":50}
 {"league":"UECL","kinds":["inplay75"],"kickoffs":["2026-12-10T20:00:00+00:00"],"fetched_at":"2026-12-10T21:18:34+00:00","status":200,"cost":1,"credits_left":4997972,"events":8,"rows":40}
 {"league":"UEL","kinds":["inplay55","inplay75"],"kickoffs":["2026-12-10T20:00:00+00:00","2026-12-10T20:02:00+00:00","2026-12-10T20:15:00+00:00"],"fetched_at":"2026-12-10T21:18:34+00:00","status":200,"cost":1,"credits_left":4997971,"events":9,"rows":55}
+{"league":"MEX","kinds":["inplay55"],"kickoffs":["2026-12-11T02:00:00+00:00"],"fetched_at":"2026-12-11T02:58:28+00:00","status":200,"cost":1,"credits_left":4997954,"events":2,"rows":4}
