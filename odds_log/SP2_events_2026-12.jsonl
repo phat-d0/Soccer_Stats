@@ -26,3 +26,5 @@
 {"league":"SP2","sport":"soccer_spain_segunda_division","event_id":"c915859ca33b0fcdeab9aaf80d57dff6","home":"Real Valladolid CF","away":"Tenerife","kickoff":"2026-12-13T20:00:00+00:00","fetched_at":"2026-12-06T22:01:18+00:00"}
 {"league":"SP2","sport":"soccer_spain_segunda_division","event_id":"102c3c9356ec9be6892ac45b6bf1dd84","home":"Burgos CF","away":"C\u00e1diz CF","kickoff":"2026-12-07T15:14:00+00:00","fetched_at":"2026-12-07T16:16:25+00:00"}
 {"league":"SP2","sport":"soccer_spain_segunda_division","event_id":"eff2ab2479ee721c1adb512cfe297f9a","home":"CD Eldense","away":"Andorra CF","kickoff":"2026-12-14T19:30:00+00:00","fetched_at":"2026-12-07T19:46:37+00:00"}
+{"league":"SP2","sport":"soccer_spain_segunda_division","event_id":"166db6ba8941c633428ab08252bd9803","home":"C\u00e1diz CF","away":"Sabadell FC","kickoff":"2026-12-12T15:16:00+00:00","fetched_at":"2026-12-12T15:19:36+00:00"}
+{"league":"SP2","sport":"soccer_spain_segunda_division","event_id":"29121be04f9999a9537f38b5d0c45da4","home":"Sabadell FC","away":"Las Palmas","kickoff":"2026-12-19T13:00:00+00:00","fetched_at":"2026-12-12T15:19:36+00:00"}
