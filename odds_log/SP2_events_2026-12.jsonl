@@ -33,3 +33,6 @@
 {"league":"SP2","sport":"soccer_spain_segunda_division","event_id":"f3b6e395fb327ab70a2c83978303586a","home":"Real Sociedad B","away":"C\u00f3rdoba","kickoff":"2026-12-19T17:30:00+00:00","fetched_at":"2026-12-12T18:35:38+00:00"}
 {"league":"SP2","sport":"soccer_spain_segunda_division","event_id":"4eb275ce2b2addeb43fd66caffb64fba","home":"Las Palmas","away":"Celta Fortuna","kickoff":"2026-12-12T20:01:00+00:00","fetched_at":"2026-12-12T22:01:33+00:00"}
 {"league":"SP2","sport":"soccer_spain_segunda_division","event_id":"03d1f4b1fddf44d9feb5ef15bd00c6bb","home":"Almer\u00eda","away":"Real Valladolid CF","kickoff":"2026-12-19T20:00:00+00:00","fetched_at":"2026-12-12T22:01:33+00:00"}
+{"league":"SP2","sport":"soccer_spain_segunda_division","event_id":"06ba876dba057ab1ae3570bc565b9306","home":"Granada CF","away":"Girona FC","kickoff":"2026-12-13T15:16:00+00:00","fetched_at":"2026-12-13T15:36:09+00:00"}
+{"league":"SP2","sport":"soccer_spain_segunda_division","event_id":"455472b1d711804840b3095aa09f297c","home":"Albacete","away":"Mallorca","kickoff":"2026-12-20T13:00:00+00:00","fetched_at":"2026-12-13T15:36:09+00:00"}
+{"league":"SP2","sport":"soccer_spain_segunda_division","event_id":"7bcc2e2904ac67074348683ae376805b","home":"Tenerife","away":"Oviedo","kickoff":"2026-12-20T15:15:00+00:00","fetched_at":"2026-12-13T15:36:09+00:00"}

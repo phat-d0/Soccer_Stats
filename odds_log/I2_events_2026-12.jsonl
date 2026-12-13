@@ -47,3 +47,7 @@
 {"league":"I2","sport":"soccer_italy_serie_b","event_id":"76397f03d5ea94a6aec06a4f2979d6af","home":"Sampdoria","away":"Vicenza","kickoff":"2026-12-12T18:31:00+00:00","fetched_at":"2026-12-12T18:35:38+00:00"}
 {"league":"I2","sport":"soccer_italy_serie_b","event_id":"bee0de3c1751a82a55302f952660018d","home":"Empoli","away":"Sampdoria","kickoff":"2026-12-19T16:15:00+00:00","fetched_at":"2026-12-12T18:35:38+00:00"}
 {"league":"I2","sport":"soccer_italy_serie_b","event_id":"b3b477c9804e50af5e98af16a603b3e0","home":"Ascoli","away":"Modena","kickoff":"2026-12-19T18:30:00+00:00","fetched_at":"2026-12-12T22:01:33+00:00"}
+{"league":"I2","sport":"soccer_italy_serie_b","event_id":"ee045a900218b74f470152d48bc78122","home":"Virtus Entella","away":"Arezzo","kickoff":"2026-12-13T14:01:00+00:00","fetched_at":"2026-12-13T15:36:09+00:00"}
+{"league":"I2","sport":"soccer_italy_serie_b","event_id":"03808e0888a186aa4ca65f7b4e05192c","home":"Cremonese","away":"Carrarese","kickoff":"2026-12-13T14:01:00+00:00","fetched_at":"2026-12-13T15:36:09+00:00"}
+{"league":"I2","sport":"soccer_italy_serie_b","event_id":"2a492671a3f8cf5b03f1d34eab388e40","home":"S\u00fcdtirol","away":"Hellas Verona","kickoff":"2026-12-13T14:01:00+00:00","fetched_at":"2026-12-13T15:36:09+00:00"}
+{"league":"I2","sport":"soccer_italy_serie_b","event_id":"895db0c9cbd7d637d1f638734de9a2de","home":"US Catanzaro 1929","away":"Arezzo","kickoff":"2026-12-20T14:00:00+00:00","fetched_at":"2026-12-13T15:36:09+00:00"}
