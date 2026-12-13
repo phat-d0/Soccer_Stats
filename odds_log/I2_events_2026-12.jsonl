@@ -51,3 +51,5 @@
 {"league":"I2","sport":"soccer_italy_serie_b","event_id":"03808e0888a186aa4ca65f7b4e05192c","home":"Cremonese","away":"Carrarese","kickoff":"2026-12-13T14:01:00+00:00","fetched_at":"2026-12-13T15:36:09+00:00"}
 {"league":"I2","sport":"soccer_italy_serie_b","event_id":"2a492671a3f8cf5b03f1d34eab388e40","home":"S\u00fcdtirol","away":"Hellas Verona","kickoff":"2026-12-13T14:01:00+00:00","fetched_at":"2026-12-13T15:36:09+00:00"}
 {"league":"I2","sport":"soccer_italy_serie_b","event_id":"895db0c9cbd7d637d1f638734de9a2de","home":"US Catanzaro 1929","away":"Arezzo","kickoff":"2026-12-20T14:00:00+00:00","fetched_at":"2026-12-13T15:36:09+00:00"}
+{"league":"I2","sport":"soccer_italy_serie_b","event_id":"59ec84f60bc5104d3681205807c58b13","home":"Modena","away":"US Catanzaro 1929","kickoff":"2026-12-13T18:32:00+00:00","fetched_at":"2026-12-13T18:50:00+00:00"}
+{"league":"I2","sport":"soccer_italy_serie_b","event_id":"a4ffd16f2876f9a4652014db1ab35f54","home":"Palermo","away":"Virtus Entella","kickoff":"2026-12-20T16:15:00+00:00","fetched_at":"2026-12-13T18:50:00+00:00"}

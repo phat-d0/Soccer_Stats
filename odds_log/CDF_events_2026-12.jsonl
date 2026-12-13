@@ -23,3 +23,5 @@
 {"league":"CDF","sport":"soccer_france_coupe_de_france","event_id":"cf8deff15fa1c82529ac3ea26c0a79cc","home":"N\u00eemes Olympique","away":"Cannes","kickoff":"2026-12-18T17:00:00+00:00","fetched_at":"2026-12-10T21:04:21+00:00"}
 {"league":"CDF","sport":"soccer_france_coupe_de_france","event_id":"4a3565537d396a29ebffa3bfa59b1b41","home":"Nice","away":"Toulouse","kickoff":"2026-12-18T17:00:00+00:00","fetched_at":"2026-12-11T08:41:12+00:00"}
 {"league":"CDF","sport":"soccer_france_coupe_de_france","event_id":"5bafa1b758a20126ef088dbf3846ab74","home":"Thaon","away":"US Quevilly-Rouen","kickoff":"2026-12-19T14:30:00+00:00","fetched_at":"2026-12-13T12:36:07+00:00"}
+{"league":"CDF","sport":"soccer_france_coupe_de_france","event_id":"81124b51924f3c37645c39f801e4c687","home":"Stade de Reims","away":"FC Rouen","kickoff":"2026-12-18T17:00:00+00:00","fetched_at":"2026-12-13T18:50:00+00:00"}
+{"league":"CDF","sport":"soccer_france_coupe_de_france","event_id":"e17018bceaf23f5c80d9515a562acbb4","home":"Chamb\u00e9ry","away":"SAS \u00c9pinal","kickoff":"2026-12-19T14:30:00+00:00","fetched_at":"2026-12-13T18:50:00+00:00"}
