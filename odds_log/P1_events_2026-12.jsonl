@@ -25,3 +25,5 @@
 {"league":"P1","sport":"soccer_portugal_primeira_liga","event_id":"c66e1762c11433729f3ab6339595e945","home":"Vit\u00f3ria SC","away":"Alverca","kickoff":"2026-12-13T18:01:00+00:00","fetched_at":"2026-12-13T18:50:00+00:00"}
 {"league":"P1","sport":"soccer_portugal_primeira_liga","event_id":"ce674cd40905622e485f4f077a734c84","home":"Nacional","away":"Moreirense FC","kickoff":"2026-12-20T15:30:00+00:00","fetched_at":"2026-12-13T18:50:00+00:00"}
 {"league":"P1","sport":"soccer_portugal_primeira_liga","event_id":"c19707b1c9aa31f54b1c19e3f646a8fe","home":"CF Estrela","away":"CS Maritimo","kickoff":"2026-12-20T18:00:00+00:00","fetched_at":"2026-12-13T18:50:00+00:00"}
+{"league":"P1","sport":"soccer_portugal_primeira_liga","event_id":"42c4e357e6ddcbfa0323f47bdd473cc4","home":"FC Porto","away":"CF Estrela","kickoff":"2026-12-13T20:31:00+00:00","fetched_at":"2026-12-13T22:01:31+00:00"}
+{"league":"P1","sport":"soccer_portugal_primeira_liga","event_id":"dd2aa42799b26ee608f10caf910b2c74","home":"Santa Clara","away":"Vit\u00f3ria SC","kickoff":"2026-12-20T20:30:00+00:00","fetched_at":"2026-12-13T22:01:31+00:00"}
