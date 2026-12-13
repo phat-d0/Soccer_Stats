@@ -26,3 +26,7 @@
 {"league":"JPN","sport":"soccer_japan_j_league","event_id":"c3c8b5c72e53fb3d2c14c80f663a40d7","home":"JEF United Chiba","away":"Cerezo Osaka","kickoff":"2026-12-19T04:00:00+00:00","fetched_at":"2026-12-13T05:24:32+00:00"}
 {"league":"JPN","sport":"soccer_japan_j_league","event_id":"24548ca7d521e06caecf84c7e3068d34","home":"Kyoto Purple Sanga","away":"Fagiano Okayama","kickoff":"2026-12-19T04:00:00+00:00","fetched_at":"2026-12-13T05:24:32+00:00"}
 {"league":"JPN","sport":"soccer_japan_j_league","event_id":"355d1ad6db6267612a0c0d5e4c55351d","home":"Vissel Kobe","away":"Yokohama F Marinos","kickoff":"2026-12-19T06:00:00+00:00","fetched_at":"2026-12-13T05:24:32+00:00"}
+{"league":"JPN","sport":"soccer_japan_j_league","event_id":"439982f89ee76381e6b9beec6f53e9a4","home":"Mito HollyHock","away":"FC Tokyo","kickoff":"2026-12-19T05:00:00+00:00","fetched_at":"2026-12-13T09:35:50+00:00"}
+{"league":"JPN","sport":"soccer_japan_j_league","event_id":"9696060751ecff71c8beecc3a80db1ce","home":"Nagoya Grampus","away":"Hiroshima Sanfrecce FC","kickoff":"2026-12-19T05:00:00+00:00","fetched_at":"2026-12-13T09:35:50+00:00"}
+{"league":"JPN","sport":"soccer_japan_j_league","event_id":"7e9ef9603a56d38ee98fedd00d036124","home":"Avispa Fukuoka","away":"Shimizu S Pulse","kickoff":"2026-12-19T05:30:00+00:00","fetched_at":"2026-12-13T09:35:50+00:00"}
+{"league":"JPN","sport":"soccer_japan_j_league","event_id":"5e68e61503ebe9d5f2e6705ca72f02e3","home":"V-Varen Nagasaki","away":"Urawa Red Diamonds","kickoff":"2026-12-19T05:30:00+00:00","fetched_at":"2026-12-13T09:35:50+00:00"}
