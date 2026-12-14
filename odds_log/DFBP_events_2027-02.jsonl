@@ -2,3 +2,7 @@
 {"league":"DFBP","sport":"soccer_germany_dfb_pokal","event_id":"3ace47a63f8dbf57204494d41ae3bbf7","home":"Eintracht Frankfurt","away":"SC Freiburg","kickoff":"2027-02-10T19:00:00+00:00","fetched_at":"2026-12-13T18:50:00+00:00"}
 {"league":"DFBP","sport":"soccer_germany_dfb_pokal","event_id":"043809799a1c5c0f20eb9a69a4fb2b81","home":"Holstein Kiel","away":"VfB Stuttgart","kickoff":"2027-02-10T19:00:00+00:00","fetched_at":"2026-12-13T18:50:00+00:00"}
 {"league":"DFBP","sport":"soccer_germany_dfb_pokal","event_id":"7bbd02cf07e40cea955f6ef71dd4c21d","home":"SV Darmstadt 98","away":"RB Leipzig","kickoff":"2027-02-10T19:00:00+00:00","fetched_at":"2026-12-13T18:50:00+00:00"}
+{"league":"DFBP","sport":"soccer_germany_dfb_pokal","event_id":"a0d3caa7f3e1d6e7aa86c72adbf653d2","home":"Augsburg","away":"Bayern Munich","kickoff":"2027-02-02T19:45:00+00:00","fetched_at":"2026-12-14T08:58:48+00:00"}
+{"league":"DFBP","sport":"soccer_germany_dfb_pokal","event_id":"6b9a052b49aa9aec94b6fe63015c3552","home":"SV Darmstadt 98","away":"RB Leipzig","kickoff":"2027-02-03T19:45:00+00:00","fetched_at":"2026-12-14T08:58:48+00:00"}
+{"league":"DFBP","sport":"soccer_germany_dfb_pokal","event_id":"043809799a1c5c0f20eb9a69a4fb2b81","home":"Holstein Kiel","away":"VfB Stuttgart","kickoff":"2027-02-09T19:45:00+00:00","fetched_at":"2026-12-14T08:58:48+00:00"}
+{"league":"DFBP","sport":"soccer_germany_dfb_pokal","event_id":"3ace47a63f8dbf57204494d41ae3bbf7","home":"Eintracht Frankfurt","away":"SC Freiburg","kickoff":"2027-02-10T19:45:00+00:00","fetched_at":"2026-12-14T08:58:48+00:00"}
