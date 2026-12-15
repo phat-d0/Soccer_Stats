@@ -251,3 +251,15 @@
 {"type":"update","id":"D1|2627|Werder Bremen|Leverkusen|corners|away|5.5|dk","at":"2026-12-13T18:19:06+00:00","close_odds":1.95,"close_prices":{"over":1.77,"under":1.95},"close_fetched_at":"2026-12-13T18:15:58+00:00","close_minutes_before":14.0,"close_snapshot":"close","clv_dk":-0.052151238591902516,"beat_close_dk":false,"pinnacle_close_prices":{"over":1.83,"under":1.95},"pinnacle_close_fetched_at":"2026-12-13T18:15:58+00:00","clv_pinnacle":-0.03362757461117871,"beat_close_pinnacle":false,"close_missing":null}
 {"type":"update","id":"D1|2627|Werder Bremen|Leverkusen|corners|away|5.5","at":"2026-12-13T20:46:11+00:00","status":"lost","actual":6,"push":false,"profit":-10.0,"score":"3-6 corners","settled_at":"2026-12-13T20:46:11+00:00","result_source":"espn"}
 {"type":"update","id":"D1|2627|Werder Bremen|Leverkusen|corners|away|5.5|dk","at":"2026-12-13T20:46:11+00:00","status":"lost","actual":6,"push":false,"profit":-10.0,"score":"3-6 corners","settled_at":"2026-12-13T20:46:11+00:00","result_source":"espn"}
+{"type":"update","id":"D1|2627|FC Koln|RB Leipzig|corners|home|4.5","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"4-13 corners"}
+{"type":"update","id":"D1|2627|Paderborn|Elversberg|corners|home|5.5","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"2-8 corners"}
+{"type":"update","id":"D1|2627|FC Koln|RB Leipzig|corners|home|4.5|dk","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"4-13 corners"}
+{"type":"update","id":"D1|2627|Paderborn|Elversberg|corners|home|5.5|dk","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"2-8 corners"}
+{"type":"update","id":"D1|2627|Mainz|Freiburg|corners|away|3.5","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"6-3 corners"}
+{"type":"update","id":"D1|2627|Mainz|Freiburg|corners|away|3.5|dk","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"6-3 corners"}
+{"type":"update","id":"D1|2627|Werder Bremen|Leverkusen|corners|away|5.5","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"3-6 corners"}
+{"type":"update","id":"D1|2627|Werder Bremen|Leverkusen|corners|away|5.5|dk","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"3-6 corners"}
+{"type":"update","id":"D1|2627|FC Koln|RB Leipzig|corners|away|5.5","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"4-13 corners"}
+{"type":"update","id":"D1|2627|Stuttgart|Union Berlin|corners|home|6.5","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"9-3 corners"}
+{"type":"update","id":"D1|2627|FC Koln|RB Leipzig|corners|away|5.5|dk","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"4-13 corners"}
+{"type":"update","id":"D1|2627|Stuttgart|Union Berlin|corners|home|6.5|dk","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"9-3 corners"}

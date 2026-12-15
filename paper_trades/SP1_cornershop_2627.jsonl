@@ -164,3 +164,17 @@
 {"type":"update","id":"SP1|2627|Espanol|Celta|cornershop|home","at":"2026-12-14T22:01:23+00:00","status":"won","actual":11,"push":false,"profit":10.6,"score":"11-7 corners","settled_at":"2026-12-14T22:01:23+00:00","result_source":"espn"}
 {"type":"update","id":"SP1|2627|Espanol|Celta|cornershop1|away","at":"2026-12-14T22:01:23+00:00","status":"won","actual":7,"push":false,"profit":13.5,"score":"11-7 corners","settled_at":"2026-12-14T22:01:23+00:00","result_source":"espn"}
 {"type":"update","id":"SP1|2627|Espanol|Celta|cornershop1|home","at":"2026-12-14T22:01:23+00:00","status":"won","actual":11,"push":false,"profit":10.6,"score":"11-7 corners","settled_at":"2026-12-14T22:01:23+00:00","result_source":"espn"}
+{"type":"update","id":"SP1|2627|Betis|Santander|cornershop|home","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"7-2 corners"}
+{"type":"update","id":"SP1|2627|Levante|Alaves|cornershop|home","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"2-2 corners"}
+{"type":"update","id":"SP1|2627|Villarreal|Vallecano|cornershop|away","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"9-5 corners"}
+{"type":"update","id":"SP1|2627|Betis|Santander|cornershop1|home","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"7-2 corners"}
+{"type":"update","id":"SP1|2627|Levante|Alaves|cornershop1|home","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"2-2 corners"}
+{"type":"update","id":"SP1|2627|Villarreal|Vallecano|cornershop1|away","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"9-5 corners"}
+{"type":"update","id":"SP1|2627|La Coruna|Ath Bilbao|cornershop|away","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"2-8 corners"}
+{"type":"update","id":"SP1|2627|La Coruna|Ath Bilbao|cornershop1|away","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"2-8 corners"}
+{"type":"update","id":"SP1|2627|Sociedad|Getafe|cornershop|home","at":"2026-12-15T01:09:21+00:00","status":"won","actual":10,"push":false,"profit":13.4,"score":"10-3 corners","settled_at":"2026-12-15T01:09:21+00:00","result_source":"football-data"}
+{"type":"update","id":"SP1|2627|Sociedad|Getafe|cornershop1|home","at":"2026-12-15T01:09:21+00:00","status":"won","actual":10,"push":false,"profit":13.4,"score":"10-3 corners","settled_at":"2026-12-15T01:09:21+00:00","result_source":"football-data"}
+{"type":"update","id":"SP1|2627|Real Madrid|Osasuna|cornershop1|away","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"10-0 corners"}
+{"type":"update","id":"SP1|2627|Espanol|Celta|cornershop|home","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"11-7 corners"}
+{"type":"update","id":"SP1|2627|Espanol|Celta|cornershop1|away","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"11-7 corners"}
+{"type":"update","id":"SP1|2627|Espanol|Celta|cornershop1|home","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"11-7 corners"}

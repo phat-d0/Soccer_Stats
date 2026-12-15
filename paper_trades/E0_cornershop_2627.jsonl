@@ -182,3 +182,19 @@
 {"type":"update","id":"E0|2627|Arsenal|Bournemouth|cornershop1|home","at":"2026-12-13T16:01:07+00:00","status":"lost","actual":5,"push":false,"profit":-10.0,"score":"5-6 corners","settled_at":"2026-12-13T16:01:07+00:00","result_source":"espn"}
 {"type":"update","id":"E0|2627|Brighton|Everton|cornershop1|away","at":"2026-12-13T16:01:07+00:00","status":"lost","actual":6,"push":false,"profit":-10.0,"score":"1-6 corners","settled_at":"2026-12-13T16:01:07+00:00","result_source":"espn"}
 {"type":"update","id":"E0|2627|Brighton|Everton|cornershop1|home","at":"2026-12-13T16:01:07+00:00","status":"lost","actual":1,"push":false,"profit":-10.0,"score":"1-6 corners","settled_at":"2026-12-13T16:01:07+00:00","result_source":"espn"}
+{"type":"update","id":"E0|2627|Fulham|Brentford|cornershop|away","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"8-2 corners"}
+{"type":"update","id":"E0|2627|Fulham|Brentford|cornershop|home","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"8-2 corners"}
+{"type":"update","id":"E0|2627|Ipswich|Newcastle|cornershop|home","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"5-4 corners"}
+{"type":"update","id":"E0|2627|Liverpool|Leeds|cornershop|home","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"9-3 corners"}
+{"type":"update","id":"E0|2627|Man City|Chelsea|cornershop|home","at":"2026-12-15T01:09:21+00:00","status":"won","actual":13,"push":false,"profit":12.0,"score":"13-5 corners","settled_at":"2026-12-15T01:09:21+00:00","result_source":"football-data"}
+{"type":"update","id":"E0|2627|Fulham|Brentford|cornershop1|away","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"8-2 corners"}
+{"type":"update","id":"E0|2627|Fulham|Brentford|cornershop1|home","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"8-2 corners"}
+{"type":"update","id":"E0|2627|Ipswich|Newcastle|cornershop1|home","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"5-4 corners"}
+{"type":"update","id":"E0|2627|Liverpool|Leeds|cornershop1|home","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"9-3 corners"}
+{"type":"update","id":"E0|2627|Man City|Chelsea|cornershop1|home","at":"2026-12-15T01:09:21+00:00","status":"won","actual":13,"push":false,"profit":12.0,"score":"13-5 corners","settled_at":"2026-12-15T01:09:21+00:00","result_source":"football-data"}
+{"type":"update","id":"E0|2627|Arsenal|Bournemouth|cornershop|away","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"5-6 corners"}
+{"type":"update","id":"E0|2627|Brighton|Everton|cornershop|away","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"1-6 corners"}
+{"type":"update","id":"E0|2627|Arsenal|Bournemouth|cornershop1|away","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"5-6 corners"}
+{"type":"update","id":"E0|2627|Arsenal|Bournemouth|cornershop1|home","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"5-6 corners"}
+{"type":"update","id":"E0|2627|Brighton|Everton|cornershop1|away","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"1-6 corners"}
+{"type":"update","id":"E0|2627|Brighton|Everton|cornershop1|home","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"1-6 corners"}

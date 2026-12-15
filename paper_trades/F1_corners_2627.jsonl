@@ -274,3 +274,17 @@
 {"type":"update","id":"F1|2627|Lyon|Marseille|corners|home|4.5|dk","at":"2026-12-13T19:31:34+00:00","close_odds":2.15,"close_prices":{"over":1.62,"under":2.15},"close_fetched_at":"2026-12-13T19:31:13+00:00","close_minutes_before":13.8,"close_snapshot":"close","clv_dk":-0.13097186333620436,"beat_close_dk":false,"pinnacle_close_prices":{"over":1.65,"under":2.17},"pinnacle_close_fetched_at":"2026-12-13T19:31:13+00:00","clv_pinnacle":-0.12386189079737486,"beat_close_pinnacle":false,"close_missing":null}
 {"type":"update","id":"F1|2627|Lyon|Marseille|corners|home|4.5","at":"2026-12-13T22:01:36+00:00","status":"lost","actual":11,"push":false,"profit":-10.0,"score":"11-2 corners","settled_at":"2026-12-13T22:01:36+00:00","result_source":"espn"}
 {"type":"update","id":"F1|2627|Lyon|Marseille|corners|home|4.5|dk","at":"2026-12-13T22:01:36+00:00","status":"lost","actual":11,"push":false,"profit":-10.0,"score":"11-2 corners","settled_at":"2026-12-13T22:01:36+00:00","result_source":"espn"}
+{"type":"update","id":"F1|2627|Angers|Strasbourg|corners|away|4.5","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"5-9 corners"}
+{"type":"update","id":"F1|2627|Brest|Troyes|corners|away|4.5","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"2-5 corners"}
+{"type":"update","id":"F1|2627|Brest|Troyes|corners|home|4.5","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"2-5 corners"}
+{"type":"update","id":"F1|2627|Angers|Strasbourg|corners|away|4.5|dk","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"5-9 corners"}
+{"type":"update","id":"F1|2627|Brest|Troyes|corners|away|4.5|dk","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"2-5 corners"}
+{"type":"update","id":"F1|2627|Brest|Troyes|corners|home|4.5|dk","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"2-5 corners"}
+{"type":"update","id":"F1|2627|Le Havre|Le Mans|corners|away|3.5|dk","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"3-11 corners"}
+{"type":"update","id":"F1|2627|Lorient|Lille|corners|home|3.5","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"8-1 corners"}
+{"type":"update","id":"F1|2627|Lyon|Marseille|corners|home|4.5","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"11-2 corners"}
+{"type":"update","id":"F1|2627|Lyon|Marseille|corners|home|4.5|dk","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"11-2 corners"}
+{"type":"update","id":"F1|2627|Le Havre|Le Mans|corners|away|4.5","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"3-11 corners"}
+{"type":"update","id":"F1|2627|Nice|Lens|corners|away|4.5","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"3-7 corners"}
+{"type":"update","id":"F1|2627|Le Havre|Le Mans|corners|away|4.5|dk","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"3-11 corners"}
+{"type":"update","id":"F1|2627|Lorient|Lille|corners|away|4.5","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"8-1 corners"}

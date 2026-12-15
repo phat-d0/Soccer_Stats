@@ -337,3 +337,14 @@
 {"type":"update","id":"SP1|2627|Real Madrid|Osasuna|corners|home|7.5|dk","at":"2026-12-13T19:46:32+00:00","close_odds":2.05,"close_prices":{"over":1.69,"under":2.05},"close_fetched_at":"2026-12-13T19:46:14+00:00","close_minutes_before":13.8,"close_snapshot":"close","clv_dk":-0.10391109828257783,"beat_close_dk":false,"pinnacle_close_prices":{"over":1.72,"under":2.07},"pinnacle_close_fetched_at":"2026-12-13T19:46:14+00:00","clv_pinnacle":-0.09830356139759544,"beat_close_pinnacle":false,"close_missing":null}
 {"type":"update","id":"SP1|2627|Real Madrid|Osasuna|corners|home|7.5","at":"2026-12-13T22:01:36+00:00","status":"lost","actual":10,"push":false,"profit":-10.0,"score":"10-0 corners","settled_at":"2026-12-13T22:01:36+00:00","result_source":"espn"}
 {"type":"update","id":"SP1|2627|Real Madrid|Osasuna|corners|home|7.5|dk","at":"2026-12-13T22:01:36+00:00","status":"lost","actual":10,"push":false,"profit":-10.0,"score":"10-0 corners","settled_at":"2026-12-13T22:01:36+00:00","result_source":"espn"}
+{"type":"update","id":"SP1|2627|Betis|Santander|corners|away|3.5","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"7-2 corners"}
+{"type":"update","id":"SP1|2627|Malaga|Barcelona|corners|home|3.5","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"2-5 corners"}
+{"type":"update","id":"SP1|2627|Malaga|Barcelona|corners|home|3.5|dk","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"2-5 corners"}
+{"type":"update","id":"SP1|2627|Elche|Sevilla|corners|away|4.5","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"6-1 corners"}
+{"type":"update","id":"SP1|2627|Elche|Sevilla|corners|away|4.5|dk","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"6-1 corners"}
+{"type":"update","id":"SP1|2627|Real Madrid|Osasuna|corners|home|7.5","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"10-0 corners"}
+{"type":"update","id":"SP1|2627|Real Madrid|Osasuna|corners|home|7.5|dk","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"10-0 corners"}
+{"type":"update","id":"SP1|2627|Villarreal|Vallecano|corners|home|6.5","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"9-5 corners"}
+{"type":"update","id":"SP1|2627|Malaga|Barcelona|corners|away|6.5","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"2-5 corners"}
+{"type":"update","id":"SP1|2627|Malaga|Barcelona|corners|home|2.5","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"2-5 corners"}
+{"type":"update","id":"SP1|2627|Malaga|Barcelona|corners|away|7.5|dk","at":"2026-12-15T01:09:21+00:00","result_check":"ok","check_score":"2-5 corners"}
