@@ -2168,3 +2168,9 @@
 {"type":"update","id":"E3|2627|Swindon|Tranmere","at":"2026-12-15T01:09:21+00:00","pinnacle_live_close_prices":{"home":2.76,"draw":3.71,"away":2.33},"pinnacle_live_fetched_at":"2026-12-15T01:08:44+00:00","pinnacle_live_minutes_before":6591.3,"clv_pinnacle_live":-0.11124803947869844}
 {"type":"update","id":"E3|2627|Walsall|Shrewsbury","at":"2026-12-15T01:09:21+00:00","pinnacle_live_close_prices":{"home":1.94,"draw":3.69,"away":3.64},"pinnacle_live_fetched_at":"2026-12-15T01:08:44+00:00","pinnacle_live_minutes_before":6591.3,"clv_pinnacle_live":-0.039322648479780065}
 {"type":"update","id":"E3|2627|Crewe|Salford","at":"2026-12-15T01:09:21+00:00","pinnacle_live_close_prices":{"home":2.91,"draw":3.68,"away":2.25},"pinnacle_live_fetched_at":"2026-12-15T01:08:44+00:00","pinnacle_live_minutes_before":4011.3,"clv_pinnacle_live":-0.04470562736685035}
+{"type":"update","id":"E3|2627|Chesterfield|Grimsby","at":"2026-12-15T03:41:14+00:00","result_check":"ok","check_score":"1-0","clv_pinnacle":-0.047830339493141194}
+{"type":"update","id":"E3|2627|Bristol Rvs|Accrington","at":"2026-12-15T03:41:14+00:00","result_check":"ok","check_score":"0-2","clv_pinnacle":-0.0848493722748761}
+{"type":"update","id":"E3|2627|Salford|Colchester","at":"2026-12-15T03:41:14+00:00","result_check":"ok","check_score":"1-0","clv_pinnacle":-0.06311750100350388}
+{"type":"update","id":"E3|2627|Crawley Town|Newport County","at":"2026-12-15T03:41:14+00:00","result_check":"ok","check_score":"2-2","clv_pinnacle":-0.13298090402781793}
+{"type":"update","id":"E3|2627|Fleetwood Town|Swindon","at":"2026-12-15T03:41:14+00:00","result_check":"ok","check_score":"2-0","clv_pinnacle":-0.12680348165332955}
+{"type":"update","id":"E3|2627|Shrewsbury|Port Vale|lean","at":"2026-12-15T03:41:14+00:00","result_check":"ok","check_score":"2-3","clv_pinnacle":-0.11997145329013426}

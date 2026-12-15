@@ -132,3 +132,7 @@
 {"type":"update","id":"E3|2627|Salford|Colchester|corners|home|6.5","at":"2026-12-12T17:06:41+00:00","status":"won","actual":4,"push":false,"profit":6.5,"score":"4-11 corners","settled_at":"2026-12-12T17:06:41+00:00","result_source":"espn"}
 {"type":"update","id":"E3|2627|Shrewsbury|Port Vale|corners|away|4.5","at":"2026-12-12T17:06:41+00:00","status":"won","actual":3,"push":false,"profit":7.5,"score":"3-3 corners","settled_at":"2026-12-12T17:06:41+00:00","result_source":"espn"}
 {"type":"update","id":"E3|2627|Fleetwood Town|Swindon|corners|away|3.5","at":"2026-12-12T17:06:41+00:00","status":"won","actual":8,"push":false,"profit":8.4,"score":"4-8 corners","settled_at":"2026-12-12T17:06:41+00:00","result_source":"espn"}
+{"type":"update","id":"E3|2627|Crawley Town|Newport County|corners|home|4.5","at":"2026-12-15T03:41:14+00:00","result_check":"ok","check_score":"1-5 corners"}
+{"type":"update","id":"E3|2627|Salford|Colchester|corners|home|6.5","at":"2026-12-15T03:41:14+00:00","result_check":"ok","check_score":"4-11 corners"}
+{"type":"update","id":"E3|2627|Shrewsbury|Port Vale|corners|away|4.5","at":"2026-12-15T03:41:14+00:00","result_check":"ok","check_score":"3-3 corners"}
+{"type":"update","id":"E3|2627|Fleetwood Town|Swindon|corners|away|3.5","at":"2026-12-15T03:41:14+00:00","result_check":"ok","check_score":"4-8 corners"}

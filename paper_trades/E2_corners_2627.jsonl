@@ -108,3 +108,9 @@
 {"type":"update","id":"E2|2627|Mansfield|Wycombe|corners|home|5.5","at":"2026-12-12T17:06:41+00:00","status":"won","actual":4,"push":false,"profit":8.7,"score":"4-3 corners","settled_at":"2026-12-12T17:06:41+00:00","result_source":"espn"}
 {"type":"update","id":"E2|2627|Bradford|AFC Wimbledon|corners|away|3.5","at":"2026-12-12T17:06:41+00:00","status":"won","actual":5,"push":false,"profit":9.6,"score":"4-5 corners","settled_at":"2026-12-12T17:06:41+00:00","result_source":"espn"}
 {"type":"update","id":"E2|2627|Bradford|AFC Wimbledon|corners|home|6.5","at":"2026-12-12T17:06:41+00:00","status":"won","actual":4,"push":false,"profit":11.4,"score":"4-5 corners","settled_at":"2026-12-12T17:06:41+00:00","result_source":"espn"}
+{"type":"update","id":"E2|2627|Mansfield|Wycombe|corners|home|5.5","at":"2026-12-15T03:41:14+00:00","result_check":"ok","check_score":"4-3 corners"}
+{"type":"update","id":"E2|2627|Burton|Reading|corners|away|5.5","at":"2026-12-15T03:41:14+00:00","result_check":"ok","check_score":"4-6 corners"}
+{"type":"update","id":"E2|2627|Burton|Reading|corners|home|4.5","at":"2026-12-15T03:41:14+00:00","result_check":"ok","check_score":"4-6 corners"}
+{"type":"update","id":"E2|2627|Stevenage|Stockport|corners|away|5.5","at":"2026-12-15T03:41:14+00:00","result_check":"ok","check_score":"6-5 corners"}
+{"type":"update","id":"E2|2627|Bradford|AFC Wimbledon|corners|away|3.5","at":"2026-12-15T03:41:14+00:00","result_check":"ok","check_score":"4-5 corners"}
+{"type":"update","id":"E2|2627|Bradford|AFC Wimbledon|corners|home|6.5","at":"2026-12-15T03:41:14+00:00","result_check":"ok","check_score":"4-5 corners"}
