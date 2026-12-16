@@ -21,3 +21,5 @@
 {"league":"SC0","sport":"soccer_spl","event_id":"16216bdac1a1c190a7df9ec14209abf1","home":"Aberdeen","away":"Celtic","kickoff":"2026-12-20T12:00:00+00:00","fetched_at":"2026-12-12T18:35:38+00:00"}
 {"league":"SC0","sport":"soccer_spl","event_id":"9604b30a7468b62e2c80075be598f377","home":"Hearts","away":"Motherwell","kickoff":"2026-12-13T15:01:00+00:00","fetched_at":"2026-12-13T15:36:09+00:00"}
 {"league":"SC0","sport":"soccer_spl","event_id":"73ed939a2476928463f2dbd7c2d133b1","home":"Rangers","away":"Hearts","kickoff":"2026-12-20T14:30:00+00:00","fetched_at":"2026-12-13T15:36:09+00:00"}
+{"league":"SC0","sport":"soccer_spl","event_id":"dab619d702ceb4abce79a14fee590e95","home":"St Johnstone","away":"Aberdeen","kickoff":"2026-12-26T15:00:00+00:00","fetched_at":"2026-12-16T19:59:34+00:00"}
+{"league":"SC0","sport":"soccer_spl","event_id":"d78fc0486775a75ce53dc6facd551c6c","home":"Dundee FC","away":"St Mirren","kickoff":"2026-12-26T15:00:00+00:00","fetched_at":"2026-12-16T19:59:34+00:00"}
