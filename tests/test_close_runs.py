@@ -664,3 +664,71 @@ def test_heartbeat_and_watchdog_cli(tmp_path, capsys):
     wd.runs_again = str(tmp_path / "missing.json")  # unreadable second read: still re-send
     cli.cmd_close_watchdog(wd)
     assert capsys.readouterr().out.strip() == "redispatch"
+
+
+def test_newest_created_ignores_list_order():
+    # 16-17 Dec: GitHub's list put the 13 Dec 18:05 run first while newer runs existed.
+    runs = [
+        {"created_at": "2026-12-13T18:05:02Z", "conclusion": "success"},
+        {"created_at": "2026-12-17T07:21:26Z", "conclusion": "success"},
+        {"created_at": "2026-12-17T06:06:06Z", "conclusion": "success"},
+    ]
+    assert cr.newest_created(runs) == "2026-12-17T07:21:26Z"
+
+
+def test_stale_first_entry_with_a_newer_run_is_not_due():
+    runs = [
+        {"created_at": "2026-12-13T18:05:02Z", "conclusion": "success"},
+        {"created_at": "2026-12-17T07:21:26Z", "conclusion": None},  # queued or running
+    ]
+    now = pd.Timestamp("2026-12-17T08:06:39Z")
+    assert cr.heartbeat_due(runs[0]["created_at"], now)  # the old reading said due...
+    last = cr.newest_created(runs)
+    assert not cr.heartbeat_due(last, now)  # ...the newest run says not
+    assert cr.heartbeat_check(last, None, now) == "ok"  # even with no own dispatch on record
+
+
+def test_newest_created_skips_cancelled_runs_for_caches():
+    runs = [
+        {"created_at": "2026-12-10T04:23:00Z", "conclusion": "success"},
+        {"created_at": "2026-12-11T04:23:00Z", "conclusion": "cancelled"},
+        {"created_at": "2026-12-07T04:23:00Z", "conclusion": "success"},
+    ]
+    assert cr.newest_created(runs) == "2026-12-11T04:23:00Z"
+    assert cr.newest_created(runs, skip_cancelled=True) == "2026-12-10T04:23:00Z"
+    now = pd.Timestamp("2026-12-13T12:00:00Z")  # 80 h after the newest run not cancelled
+    assert not cr.caches_due(cr.newest_created(runs, skip_cancelled=True), now)
+    assert cr.caches_due(cr.newest_created(runs, skip_cancelled=True), now + pd.Timedelta(hours=5))
+
+
+def test_newest_created_with_none_or_bad_rows():
+    assert cr.newest_created([]) == ""
+    assert cr.newest_created(None) == ""
+    rows = [{"created_at": ""}, {"created_at": "not a time"}, "x", {"conclusion": "success"}]
+    assert cr.newest_created(rows) == ""
+    assert cr.newest_created([{"created_at": "2026-12-17 07:21"}, *rows]) == "2026-12-17 07:21"
+    only_cancelled = [{"created_at": "2026-12-17T07:21:26Z", "conclusion": "cancelled"}]
+    assert cr.newest_created(only_cancelled, skip_cancelled=True) == ""
+
+
+def test_newest_run_cli(tmp_path, capsys):
+    from soccer_stats import cli
+
+    f = tmp_path / "runs.json"
+    f.write_text(
+        json.dumps(
+            [
+                {"created_at": "2026-12-13T18:05:02Z", "conclusion": "success"},
+                {"created_at": "2026-12-17T07:21:26Z", "conclusion": "cancelled"},
+            ]
+        )
+    )
+    cli.main(["newest-run", "--runs", str(f)])
+    assert capsys.readouterr().out.strip() == "2026-12-17T07:21:26Z"
+    cli.main(["newest-run", "--runs", str(f), "--skip-cancelled"])
+    assert capsys.readouterr().out.strip() == "2026-12-13T18:05:02Z"
+    cli.main(["newest-run", "--runs", str(tmp_path / "missing.json")])
+    assert capsys.readouterr().out.strip() == "?"
+    f.write_text("{}")
+    cli.main(["newest-run", "--runs", str(f)])
+    assert capsys.readouterr().out.strip() == "?"

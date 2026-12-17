@@ -580,6 +580,25 @@ def cmd_publish_heartbeat(args: argparse.Namespace) -> None:
     print(close_runs.heartbeat_check(args.last, args.own or None, now))
 
 
+def cmd_newest_run(args: argparse.Namespace) -> None:
+    """Print the newest created_at in --runs (close_runs.newest_created; lead, 17 Dec: GitHub's
+    runs list sometimes puts an old run first), or "?" when the file is missing or unreadable
+    (closes.yml then logs that it could not read the runs). Prints "" for an empty list."""
+    import json
+
+    from soccer_stats import close_runs
+
+    try:
+        runs = json.loads(Path(args.runs).read_text())
+    except (OSError, ValueError):
+        print("?")
+        return
+    if not isinstance(runs, list):
+        print("?")
+        return
+    print(close_runs.newest_created(runs, skip_cancelled=args.skip_cancelled))
+
+
 def cmd_close_watchdog(args: argparse.Namespace) -> None:
     """Print "redispatch" when a close or settle dispatch has no publish run to show for it
     (close_runs.watchdog_due; lead, 16 Nov), else "ok"; with --runs-again (the list read
@@ -3991,6 +4010,13 @@ def main(argv: list[str] | None = None) -> None:
     hb.add_argument("--own", default="", help="when this planner last dispatched publish.yml (UTC)")
     hb.add_argument("--now", help="check at this time (default: now)")
     hb.set_defaults(func=cmd_publish_heartbeat)
+
+    nr = sub.add_parser(
+        "newest-run", help="the newest created_at in a JSON list of runs (closes.yml heartbeats)"
+    )
+    nr.add_argument("--runs", required=True, help="JSON list of runs {created_at, conclusion}")
+    nr.add_argument("--skip-cancelled", action="store_true", help="leave cancelled runs out")
+    nr.set_defaults(func=cmd_newest_run)
 
     wd = sub.add_parser(
         "close-watchdog", help="did a close or settle dispatch start a publish run? (closes.yml)"
