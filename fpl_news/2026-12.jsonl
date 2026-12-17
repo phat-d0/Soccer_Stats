@@ -1408,3 +1408,13 @@
 {"at": "2026-12-17T06:06+00:00", "team": "Sunderland", "name": "Talbi", "status": "i", "chance": 0, "news": "Hamstring injury - Expected back 16 Jan"}
 {"at": "2026-12-17T06:06+00:00", "team": "Sunderland", "name": "Isidor", "status": "d", "chance": 50, "news": "Hamstring injury - 50% chance of playing"}
 {"at": "2026-12-17T10:57+00:00", "team": "Fulham", "name": "Smith Rowe", "status": "i", "chance": 0, "news": "Hip injury - Expected back 26 Dec"}
+{"at": "2026-12-17T15:48+00:00", "team": "Chelsea", "name": "Jo\u00e3o Pedro", "status": "d", "chance": 75, "news": "Thigh injury - 75% chance of playing"}
+{"at": "2026-12-17T15:48+00:00", "team": "Chelsea", "name": "Emegha", "status": "i", "chance": 0, "news": "Hamstring injury - Unknown return date"}
+{"at": "2026-12-17T15:48+00:00", "team": "Fulham", "name": "Smith Rowe", "status": "d", "chance": 75, "news": "Hip injury - 75% chance of playing"}
+{"at": "2026-12-17T15:48+00:00", "team": "Fulham", "name": "Larsson", "status": "d", "chance": 75, "news": "Muscular injury - 75% chance of playing"}
+{"at": "2026-12-17T15:48+00:00", "team": "Hull", "name": "McBurnie", "status": "i", "chance": 0, "news": "Thigh injury - Unknown return date"}
+{"at": "2026-12-17T15:48+00:00", "team": "Leeds", "name": "Gudmundsson", "status": "d", "chance": 75, "news": "Knock - 75% chance of playing"}
+{"at": "2026-12-17T15:48+00:00", "team": "Leeds", "name": "Justin", "status": "d", "chance": 75, "news": "Knock - 75% chance of playing"}
+{"at": "2026-12-17T15:48+00:00", "team": "Leeds", "name": "Calvert-Lewin", "status": "d", "chance": 75, "news": "Knock - 75% chance of playing"}
+{"at": "2026-12-17T15:48+00:00", "team": "Sunderland", "name": "Isidor", "status": "d", "chance": 75, "news": "Hamstring injury - 75% chance of playing"}
+{"at": "2026-12-17T15:48+00:00", "team": "Chelsea", "name": "Caicedo", "status": "a", "chance": 100, "news": ""}
