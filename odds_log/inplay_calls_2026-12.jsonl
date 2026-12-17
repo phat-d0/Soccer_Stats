@@ -733,3 +733,4 @@
 {"league":"EFLC","kinds":["inplay75"],"kickoffs":["2026-12-16T20:05:00+00:00"],"fetched_at":"2026-12-16T21:18:34+00:00","status":200,"cost":1,"credits_left":4996493,"events":3,"rows":8}
 {"league":"NOR","kinds":["inplay55"],"kickoffs":["2026-12-17T17:00:00+00:00"],"fetched_at":"2026-12-17T17:58:34+00:00","status":200,"cost":1,"credits_left":4996445,"events":1,"rows":3}
 {"league":"NOR","kinds":["inplay75"],"kickoffs":["2026-12-17T17:00:00+00:00"],"fetched_at":"2026-12-17T18:18:39+00:00","status":200,"cost":1,"credits_left":4996444,"events":1,"rows":3}
+{"league":"CDR","kinds":["inplay55"],"kickoffs":["2026-12-17T18:00:00+00:00"],"fetched_at":"2026-12-17T18:58:45+00:00","status":200,"cost":1,"credits_left":4996441,"events":4,"rows":4}
