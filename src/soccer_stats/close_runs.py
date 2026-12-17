@@ -113,6 +113,38 @@ def heartbeat_due(last_created, now, every: pd.Timedelta = HEARTBEAT) -> bool:
     return pd.Timestamp(now) - last >= every
 
 
+# A stale first entry (lead, 17 Dec): on 16-17 Dec GitHub's publish runs list, read with
+# per_page=1, three times put an old run first (49144513483, created 13 Dec 18:05) while
+# newer runs existed. The own-dispatch guard below caught each one, but a planner that had
+# just taken over, with no dispatch of its own yet, would have sent an extra publish. So both
+# heartbeats read RUNS_READ runs and take the newest created_at (`newest_created`); the caches
+# heartbeat still leaves cancelled runs out.
+RUNS_READ = 10
+
+
+def newest_created(runs, skip_cancelled: bool = False) -> str:
+    """The latest created_at among `runs` (dicts with created_at and, optionally,
+    conclusion) as given, or "" when there is none. With `skip_cancelled`, cancelled runs
+    don't count. Unreadable times are ignored; the list's order is not trusted."""
+    best, best_t = "", None
+    for r in runs or []:
+        if not isinstance(r, dict):
+            continue
+        if skip_cancelled and r.get("conclusion") == "cancelled":
+            continue
+        raw = r.get("created_at")
+        if raw is None or not str(raw).strip():
+            continue
+        try:
+            t = pd.Timestamp(raw)
+        except (TypeError, ValueError):
+            continue
+        t = t.tz_localize("UTC") if t.tzinfo is None else t.tz_convert("UTC")
+        if best_t is None or t > best_t:
+            best, best_t = str(raw), t
+    return best
+
+
 # A lagging runs list (lead, 3 Dec): on 2 Dec 17:45-18:18 GitHub's list of publish runs was
 # about 80 minutes behind ("last run 16:25" while runs went every few minutes), so the
 # heartbeat dispatched publish.yml eight times and the close watchdog re-sent two closes whose

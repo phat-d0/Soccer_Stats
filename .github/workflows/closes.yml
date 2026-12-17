@@ -80,8 +80,15 @@ jobs:
           own_publish=""
           mark_publish() { own_publish=$(date -u +%Y-%m-%dT%H:%M:%SZ); }
           heartbeat() {
-            last=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/publish.yml/runs?branch=$REF&per_page=1" \
-              --jq '.workflow_runs[0].created_at // ""' 2>/dev/null || echo "?")
+            # Ten runs and the newest created_at, not the first entry: GitHub's list put an
+            # old run first three times on 16-17 Dec (close_runs.newest_created).
+            hb_runs="$RUNNER_TEMP/hb_publish_runs.json"
+            if gh api "repos/$GITHUB_REPOSITORY/actions/workflows/publish.yml/runs?branch=$REF&per_page=10" \
+              --jq '[.workflow_runs[] | {created_at, conclusion}]' < /dev/null > "$hb_runs" 2>/dev/null; then
+              last=$(uv run --frozen soccer-stats newest-run --runs "$hb_runs" < /dev/null)
+            else
+              last="?"
+            fi
             if [ "$last" = "?" ]; then echo "Heartbeat: could not read publish runs"; return 0; fi
             hb=$(uv run --frozen soccer-stats publish-heartbeat --last "$last" --own "$own_publish" < /dev/null)
             if [ "$hb" = "own" ]; then
@@ -100,8 +107,15 @@ jobs:
             now=$(date +%s)
             if [ $(( now - caches_checked )) -lt 3600 ]; then return 0; fi
             caches_checked=$now
-            last=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/caches.yml/runs?branch=$REF&per_page=30" \
-              --jq '[.workflow_runs[] | select(.conclusion != "cancelled")][0].created_at // ""' 2>/dev/null || echo "?")
+            # Thirty runs, cancelled ones left out, and the newest created_at (not the first
+            # entry; close_runs.newest_created).
+            hb_caches="$RUNNER_TEMP/hb_caches_runs.json"
+            if gh api "repos/$GITHUB_REPOSITORY/actions/workflows/caches.yml/runs?branch=$REF&per_page=30" \
+              --jq '[.workflow_runs[] | {created_at, conclusion}]' < /dev/null > "$hb_caches" 2>/dev/null; then
+              last=$(uv run --frozen soccer-stats newest-run --runs "$hb_caches" --skip-cancelled < /dev/null)
+            else
+              last="?"
+            fi
             if [ "$last" = "?" ]; then echo "Heartbeat: could not read caches runs"; return 0; fi
             if [ "$(uv run --frozen soccer-stats publish-heartbeat --workflow caches --last "$last")" = "due" ]; then
               ago="none"
