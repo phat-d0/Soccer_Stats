@@ -732,3 +732,42 @@ def test_newest_run_cli(tmp_path, capsys):
     f.write_text("{}")
     cli.main(["newest-run", "--runs", str(f)])
     assert capsys.readouterr().out.strip() == "?"
+
+
+def test_stale_read_after_a_newer_one_is_not_due():
+    # 17 Dec 17:38: GitHub's whole list was stale (newest 13:12) though a 16:39 run existed.
+    seen = cr.newest_created([{"created_at": "2026-12-17T16:39:38Z", "conclusion": None}])
+    stale = [
+        {"created_at": "2026-12-17T13:12:15Z", "conclusion": "success"},
+        {"created_at": "2026-12-17T11:53:31Z", "conclusion": "success"},
+    ]
+    now = pd.Timestamp("2026-12-17T17:38:09Z")
+    assert cr.heartbeat_due(cr.newest_created(stale), now)  # the stale read alone is due
+    last = cr.newest_created(stale, also=[seen, ""])
+    assert last == "2026-12-17T16:39:38Z"
+    assert cr.heartbeat_check(last, None, now) == "ok"
+
+
+def test_own_dispatch_counts_as_seen_and_blanks_are_ignored():
+    stale = [{"created_at": "2026-12-17T13:12:15Z"}]
+    assert cr.newest_created(stale, also=["", None, "2026-12-17T15:47:13Z"]) == (
+        "2026-12-17T15:47:13Z"
+    )
+    assert cr.newest_created([], also=[""]) == ""  # a new planner with no memory
+    assert cr.newest_created([], also=["2026-12-17T15:47:13Z"]) == "2026-12-17T15:47:13Z"
+    # Cancelled runs stay out for caches, but a time it dispatched itself always counts.
+    runs = [{"created_at": "2026-12-14T04:23:00Z", "conclusion": "cancelled"}]
+    assert cr.newest_created(runs, skip_cancelled=True, also=["2026-12-11T04:23:00Z"]) == (
+        "2026-12-11T04:23:00Z"
+    )
+
+
+def test_newest_run_cli_also(tmp_path, capsys):
+    from soccer_stats import cli
+
+    f = tmp_path / "runs.json"
+    f.write_text(json.dumps([{"created_at": "2026-12-17T13:12:15Z", "conclusion": "success"}]))
+    cli.main(["newest-run", "--runs", str(f), "--also", "", "--also", "2026-12-17T16:39:38Z"])
+    assert capsys.readouterr().out.strip() == "2026-12-17T16:39:38Z"
+    cli.main(["newest-run", "--runs", str(f), "--also", ""])
+    assert capsys.readouterr().out.strip() == "2026-12-17T13:12:15Z"

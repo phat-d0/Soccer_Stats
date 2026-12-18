@@ -581,8 +581,10 @@ def cmd_publish_heartbeat(args: argparse.Namespace) -> None:
 
 
 def cmd_newest_run(args: argparse.Namespace) -> None:
-    """Print the newest created_at in --runs (close_runs.newest_created; lead, 17 Dec: GitHub's
-    runs list sometimes puts an old run first), or "?" when the file is missing or unreadable
+    """Print the newest created_at in --runs and --also (close_runs.newest_created; lead, 17 Dec:
+    GitHub's runs list sometimes puts an old run first; 18 Dec: or returns a whole stale list,
+    so the planner passes the newest it has seen and its own dispatches), or "?" when the file
+    is missing or unreadable
     (closes.yml then logs that it could not read the runs). Prints "" for an empty list."""
     import json
 
@@ -596,7 +598,7 @@ def cmd_newest_run(args: argparse.Namespace) -> None:
     if not isinstance(runs, list):
         print("?")
         return
-    print(close_runs.newest_created(runs, skip_cancelled=args.skip_cancelled))
+    print(close_runs.newest_created(runs, skip_cancelled=args.skip_cancelled, also=args.also))
 
 
 def cmd_close_watchdog(args: argparse.Namespace) -> None:
@@ -4016,6 +4018,12 @@ def main(argv: list[str] | None = None) -> None:
     )
     nr.add_argument("--runs", required=True, help="JSON list of runs {created_at, conclusion}")
     nr.add_argument("--skip-cancelled", action="store_true", help="leave cancelled runs out")
+    nr.add_argument(
+        "--also",
+        action="append",
+        default=[],
+        help="a time that always counts (the newest seen, own dispatches); repeatable",
+    )
     nr.set_defaults(func=cmd_newest_run)
 
     wd = sub.add_parser(
