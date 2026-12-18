@@ -122,12 +122,19 @@ def heartbeat_due(last_created, now, every: pd.Timedelta = HEARTBEAT) -> bool:
 RUNS_READ = 10
 
 
-def newest_created(runs, skip_cancelled: bool = False) -> str:
+# A stale list (lead, 18 Dec): at 17:38 on 17 Dec even the newest of the ten runs GitHub
+# returned was 4.5 h old (13:12; the true newest was a 16:39 cron run), so the heartbeat
+# dispatched an extra publish. So the planner's "last run" never goes backwards: each read is
+# taken with the newest time it has already seen and its own dispatches (`also`). A freshly
+# started planner has no memory yet, so its first read is the only exposure (accepted).
+def newest_created(runs, skip_cancelled: bool = False, also=()) -> str:
     """The latest created_at among `runs` (dicts with created_at and, optionally,
-    conclusion) as given, or "" when there is none. With `skip_cancelled`, cancelled runs
+    conclusion) and the times in `also` (the newest already seen, own dispatches; blanks
+    ignored), as given, or "" when there is none. With `skip_cancelled`, cancelled runs
     don't count. Unreadable times are ignored; the list's order is not trusted."""
     best, best_t = "", None
-    for r in runs or []:
+    extra = [{"created_at": a} for a in also or () if a is not None and str(a).strip()]
+    for r in list(runs or []) + extra:
         if not isinstance(r, dict):
             continue
         if skip_cancelled and r.get("conclusion") == "cancelled":

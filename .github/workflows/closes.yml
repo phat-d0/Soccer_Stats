@@ -79,17 +79,22 @@ jobs:
           # planner dispatched publish itself under 75 min ago (close_runs.heartbeat_check).
           own_publish=""
           mark_publish() { own_publish=$(date -u +%Y-%m-%dT%H:%M:%SZ); }
+          # The newest publish run this planner has seen (lead, 18 Dec): a stale runs list can't
+          # move "last run" backwards. A new planner starts empty (its first read is trusted).
+          seen_publish=""
           heartbeat() {
             # Ten runs and the newest created_at, not the first entry: GitHub's list put an
             # old run first three times on 16-17 Dec (close_runs.newest_created).
             hb_runs="$RUNNER_TEMP/hb_publish_runs.json"
             if gh api "repos/$GITHUB_REPOSITORY/actions/workflows/publish.yml/runs?branch=$REF&per_page=10" \
               --jq '[.workflow_runs[] | {created_at, conclusion}]' < /dev/null > "$hb_runs" 2>/dev/null; then
-              last=$(uv run --frozen soccer-stats newest-run --runs "$hb_runs" < /dev/null)
+              last=$(uv run --frozen soccer-stats newest-run --runs "$hb_runs" \
+                --also "$seen_publish" --also "$own_publish" < /dev/null)
             else
               last="?"
             fi
             if [ "$last" = "?" ]; then echo "Heartbeat: could not read publish runs"; return 0; fi
+            seen_publish="$last"
             hb=$(uv run --frozen soccer-stats publish-heartbeat --last "$last" --own "$own_publish" < /dev/null)
             if [ "$hb" = "own" ]; then
               echo "Heartbeat: skipped at $(date -u +%Y-%m-%dT%H:%M:%SZ): the runs list says last run ${last:-none}, but this planner dispatched publish.yml at $own_publish"
@@ -103,6 +108,7 @@ jobs:
             fi
           }
           caches_checked=0
+          seen_caches=""  # the newest caches run seen or dispatched (never goes backwards)
           caches_heartbeat() {
             now=$(date +%s)
             if [ $(( now - caches_checked )) -lt 3600 ]; then return 0; fi
@@ -112,15 +118,18 @@ jobs:
             hb_caches="$RUNNER_TEMP/hb_caches_runs.json"
             if gh api "repos/$GITHUB_REPOSITORY/actions/workflows/caches.yml/runs?branch=$REF&per_page=30" \
               --jq '[.workflow_runs[] | {created_at, conclusion}]' < /dev/null > "$hb_caches" 2>/dev/null; then
-              last=$(uv run --frozen soccer-stats newest-run --runs "$hb_caches" --skip-cancelled < /dev/null)
+              last=$(uv run --frozen soccer-stats newest-run --runs "$hb_caches" --skip-cancelled \
+                --also "$seen_caches" < /dev/null)
             else
               last="?"
             fi
             if [ "$last" = "?" ]; then echo "Heartbeat: could not read caches runs"; return 0; fi
+            seen_caches="$last"
             if [ "$(uv run --frozen soccer-stats publish-heartbeat --workflow caches --last "$last")" = "due" ]; then
               ago="none"
               if [ -n "$last" ]; then ago="$(( (now - $(date -d "$last" +%s)) / 3600 ))h ago"; fi
               if gh workflow run caches.yml --ref "$REF" < /dev/null; then
+                seen_caches=$(date -u +%Y-%m-%dT%H:%M:%SZ)
                 echo "Heartbeat: dispatched caches.yml (last run $ago)"
               else
                 echo "Heartbeat: dispatch of caches.yml failed at $(date -u +%Y-%m-%dT%H:%M:%SZ)"
