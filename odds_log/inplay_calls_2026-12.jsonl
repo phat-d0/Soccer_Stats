@@ -815,3 +815,12 @@
 {"league":"E1","kinds":["inplay55"],"kickoffs":["2026-12-19T15:00:00+00:00"],"fetched_at":"2026-12-19T15:48:33+00:00","status":200,"cost":1,"credits_left":4995805,"events":18,"rows":42}
 {"league":"E2","kinds":["inplay55"],"kickoffs":["2026-12-19T15:00:00+00:00"],"fetched_at":"2026-12-19T15:48:33+00:00","status":200,"cost":1,"credits_left":4995804,"events":22,"rows":63}
 {"league":"E3","kinds":["inplay55"],"kickoffs":["2026-12-19T15:00:00+00:00"],"fetched_at":"2026-12-19T15:48:33+00:00","status":200,"cost":1,"credits_left":4995803,"events":20,"rows":58}
+{"league":"B1","kinds":["inplay75"],"kickoffs":["2026-12-19T15:00:00+00:00"],"fetched_at":"2026-12-19T16:13:34+00:00","status":200,"cost":1,"credits_left":4995802,"events":10,"rows":5}
+{"league":"G1","kinds":["inplay75"],"kickoffs":["2026-12-19T15:00:00+00:00"],"fetched_at":"2026-12-19T16:13:34+00:00","status":200,"cost":1,"credits_left":4995801,"events":8,"rows":5}
+{"league":"SC0","kinds":["inplay75"],"kickoffs":["2026-12-19T15:00:00+00:00"],"fetched_at":"2026-12-19T16:13:34+00:00","status":200,"cost":1,"credits_left":4995800,"events":11,"rows":21}
+{"league":"SP2","kinds":["inplay55"],"kickoffs":["2026-12-19T15:15:00+00:00"],"fetched_at":"2026-12-19T16:13:34+00:00","status":200,"cost":1,"credits_left":4995799,"events":10,"rows":7}
+{"league":"E0","kinds":["inplay75"],"kickoffs":["2026-12-19T15:00:00+00:00"],"fetched_at":"2026-12-19T16:13:34+00:00","status":200,"cost":1,"credits_left":4995798,"events":19,"rows":24}
+{"league":"E1","kinds":["inplay75"],"kickoffs":["2026-12-19T15:00:00+00:00"],"fetched_at":"2026-12-19T16:13:34+00:00","status":200,"cost":1,"credits_left":4995797,"events":18,"rows":41}
+{"league":"E2","kinds":["inplay75"],"kickoffs":["2026-12-19T15:00:00+00:00"],"fetched_at":"2026-12-19T16:13:34+00:00","status":200,"cost":1,"credits_left":4995796,"events":22,"rows":63}
+{"league":"E3","kinds":["inplay75"],"kickoffs":["2026-12-19T15:00:00+00:00"],"fetched_at":"2026-12-19T16:13:34+00:00","status":200,"cost":1,"credits_left":4995795,"events":20,"rows":54}
+{"league":"SP1","kinds":["inplay55"],"kickoffs":["2026-12-19T15:15:00+00:00"],"fetched_at":"2026-12-19T16:13:34+00:00","status":200,"cost":1,"credits_left":4995794,"events":19,"rows":7}
