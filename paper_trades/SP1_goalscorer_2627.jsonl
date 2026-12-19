@@ -1667,3 +1667,6 @@
 {"type":"update","id":"SP1|2627|Espanol|Celta|goal|e346210|dk","at":"2026-12-19T12:06:27+00:00","result_check":"ok","espn_goals":0}
 {"type":"update","id":"SP1|2627|Espanol|Celta|goal|e323737","at":"2026-12-19T12:06:27+00:00","result_check":"ok","espn_goals":0}
 {"type":"update","id":"SP1|2627|Espanol|Celta|goal|e323737|dk","at":"2026-12-19T12:06:27+00:00","result_check":"ok","espn_goals":0}
+{"type":"update","id":"SP1|2627|Sevilla|Santander|goal|e333927","at":"2026-12-19T12:46:34+00:00","close_odds":23.0,"close_book":"fanduel","close_best":23.0,"close_same":23.0,"close_fetched_at":"2026-12-19T12:46:16+00:00","close_minutes_before":13.7,"clv_best":0.0,"clv_same":0.0,"beat_close":false}
+{"type":"update","id":"SP1|2627|Sevilla|Santander|goal|e390389","at":"2026-12-19T12:46:34+00:00","close_odds":3.0,"close_book":"onexbet","close_best":3.0,"close_same":2.65,"close_fetched_at":"2026-12-19T12:46:16+00:00","close_minutes_before":13.7,"clv_best":0.0333,"clv_same":0.1698,"beat_close":true}
+{"type":"update","id":"SP1|2627|Sevilla|Santander|goal|e390389|dk","at":"2026-12-19T12:46:34+00:00","close_odds":2.65,"close_book":"draftkings","close_best":2.65,"close_same":2.65,"close_fetched_at":"2026-12-19T12:46:16+00:00","close_minutes_before":13.7,"clv_best":0.1698,"clv_same":0.1698,"beat_close":true}
