@@ -866,3 +866,5 @@
 {"league":"N1","kinds":["inplay55"],"kickoffs":["2026-12-19T20:00:00+00:00"],"fetched_at":"2026-12-19T20:48:34+00:00","status":200,"cost":1,"credits_left":4995687,"events":6,"rows":5}
 {"league":"SP2","kinds":["inplay55"],"kickoffs":["2026-12-19T20:00:00+00:00"],"fetched_at":"2026-12-19T20:48:34+00:00","status":200,"cost":1,"credits_left":4995686,"events":7,"rows":7}
 {"league":"SP1","kinds":["inplay55"],"kickoffs":["2026-12-19T20:00:00+00:00"],"fetched_at":"2026-12-19T20:48:34+00:00","status":200,"cost":1,"credits_left":4995685,"events":17,"rows":6}
+{"league":"B1","kinds":["inplay75"],"kickoffs":["2026-12-19T19:45:00+00:00"],"fetched_at":"2026-12-19T20:58:35+00:00","status":200,"cost":1,"credits_left":4995684,"events":11,"rows":10}
+{"league":"I1","kinds":["inplay75"],"kickoffs":["2026-12-19T19:45:00+00:00"],"fetched_at":"2026-12-19T20:58:35+00:00","status":200,"cost":1,"credits_left":4995683,"events":16,"rows":8}
