@@ -25,3 +25,5 @@
 {"league":"SC0","sport":"soccer_spl","event_id":"d78fc0486775a75ce53dc6facd551c6c","home":"Dundee FC","away":"St Mirren","kickoff":"2026-12-26T15:00:00+00:00","fetched_at":"2026-12-16T19:59:34+00:00"}
 {"league":"SC0","sport":"soccer_spl","event_id":"b5fe91f371cc1453077461d9f654e248","home":"Falkirk F.C.","away":"Dundee United","kickoff":"2026-12-26T15:00:00+00:00","fetched_at":"2026-12-17T00:11:26+00:00"}
 {"league":"SC0","sport":"soccer_spl","event_id":"f5d0874606c7b1c0bcdac98381ad518c","home":"Kilmarnock","away":"Rangers","kickoff":"2026-12-26T17:45:00+00:00","fetched_at":"2026-12-19T13:36:48+00:00"}
+{"league":"SC0","sport":"soccer_spl","event_id":"91ca811407fc5b82208b43efda901a3d","home":"Dundee United","away":"Kilmarnock","kickoff":"2026-12-19T15:01:00+00:00","fetched_at":"2026-12-19T16:51:52+00:00"}
+{"league":"SC0","sport":"soccer_spl","event_id":"349745043b05effe34569290eedc0ba8","home":"Celtic","away":"Motherwell","kickoff":"2026-12-26T15:00:00+00:00","fetched_at":"2026-12-19T16:51:52+00:00"}
