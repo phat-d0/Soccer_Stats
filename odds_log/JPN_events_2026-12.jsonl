@@ -33,3 +33,6 @@
 {"league":"JPN","sport":"soccer_japan_j_league","event_id":"48d2b1af534ebfc20c250fda88abd2dd","home":"Kashima Antlers","away":"Tokyo Verdy","kickoff":"2026-12-19T06:00:00+00:00","fetched_at":"2026-12-14T08:58:48+00:00"}
 {"league":"JPN","sport":"soccer_japan_j_league","event_id":"8b8731f2f7ce028afae22379fb009ac9","home":"Gamba Osaka","away":"FC Machida Zelvia","kickoff":"2026-12-19T07:00:00+00:00","fetched_at":"2026-12-14T08:58:48+00:00"}
 {"league":"JPN","sport":"soccer_japan_j_league","event_id":"d701da46e13624730b687db6c46451ec","home":"Kawasaki Frontale","away":"Kashiwa Reysol","kickoff":"2026-12-19T07:00:00+00:00","fetched_at":"2026-12-14T08:58:48+00:00"}
+{"league":"JPN","sport":"soccer_japan_j_league","event_id":"48d2b1af534ebfc20c250fda88abd2dd","home":"Kashima Antlers","away":"Tokyo Verdy","kickoff":"2026-12-19T06:03:00+00:00","fetched_at":"2026-12-19T07:16:17+00:00"}
+{"league":"JPN","sport":"soccer_japan_j_league","event_id":"355d1ad6db6267612a0c0d5e4c55351d","home":"Vissel Kobe","away":"Yokohama F Marinos","kickoff":"2026-12-19T06:03:00+00:00","fetched_at":"2026-12-19T07:16:17+00:00"}
+{"league":"JPN","sport":"soccer_japan_j_league","event_id":"d701da46e13624730b687db6c46451ec","home":"Kawasaki Frontale","away":"Kashiwa Reysol","kickoff":"2026-12-19T07:03:00+00:00","fetched_at":"2026-12-19T07:16:17+00:00"}
