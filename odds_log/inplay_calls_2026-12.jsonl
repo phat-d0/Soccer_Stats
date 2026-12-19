@@ -775,3 +775,4 @@
 {"league":"JPN","kinds":["inplay55"],"kickoffs":["2026-12-19T04:00:00+00:00"],"fetched_at":"2026-12-19T04:58:39+00:00","status":200,"cost":1,"credits_left":4996140,"events":10,"rows":12}
 {"league":"JPN","kinds":["inplay75"],"kickoffs":["2026-12-19T04:00:00+00:00"],"fetched_at":"2026-12-19T05:18:42+00:00","status":200,"cost":1,"credits_left":4996139,"events":10,"rows":23}
 {"league":"JPN","kinds":["inplay55"],"kickoffs":["2026-12-19T05:00:00+00:00"],"fetched_at":"2026-12-19T05:58:37+00:00","status":200,"cost":1,"credits_left":4996125,"events":10,"rows":24}
+{"league":"JPN","kinds":["inplay55","inplay75"],"kickoffs":["2026-12-19T05:00:00+00:00","2026-12-19T05:30:00+00:00"],"fetched_at":"2026-12-19T06:18:40+00:00","status":200,"cost":1,"credits_left":4996124,"events":8,"rows":26}
