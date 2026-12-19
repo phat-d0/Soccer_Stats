@@ -1455,3 +1455,6 @@
 {"at": "2026-12-19T15:00+00:00", "team": "Newcastle", "name": "Botman", "status": "d", "chance": 75, "news": "Back injury - 75% chance of playing"}
 {"at": "2026-12-19T15:46+00:00", "team": "Newcastle", "name": "Wissa", "status": "s", "chance": 0, "news": "Suspended until 30 Dec"}
 {"at": "2026-12-19T16:15+00:00", "team": "Fulham", "name": "Robinson", "status": "s", "chance": 0, "news": "Suspended until 30 Dec"}
+{"at": "2026-12-19T17:00+00:00", "team": "Bournemouth", "name": "Scott", "status": "d", "chance": 75, "news": "Head injury - 75% chance of playing"}
+{"at": "2026-12-19T17:00+00:00", "team": "Fulham", "name": "Charles", "status": "s", "chance": 0, "news": "Suspended until 30 Dec"}
+{"at": "2026-12-19T17:00+00:00", "team": "Leeds", "name": "Ampadu", "status": "s", "chance": 0, "news": "Suspended until 29 Dec"}
