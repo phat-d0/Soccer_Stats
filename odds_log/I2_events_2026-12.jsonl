@@ -65,3 +65,4 @@
 {"league":"I2","sport":"soccer_italy_serie_b","event_id":"f33d44439415cb0af0e83757a222d3fe","home":"US Catanzaro 1929","away":"Empoli","kickoff":"2026-12-27T14:00:00+00:00","fetched_at":"2026-12-20T16:46:11+00:00"}
 {"league":"I2","sport":"soccer_italy_serie_b","event_id":"ef2a18ca2b80e773c4191b515527af5e","home":"Mantova","away":"Padova","kickoff":"2026-12-27T14:00:00+00:00","fetched_at":"2026-12-20T16:46:11+00:00"}
 {"league":"I2","sport":"soccer_italy_serie_b","event_id":"72759da6fb4e8aabb71b26a68f4a6dfb","home":"Cesena FC","away":"Pisa","kickoff":"2026-12-27T16:15:00+00:00","fetched_at":"2026-12-20T16:46:11+00:00"}
+{"league":"I2","sport":"soccer_italy_serie_b","event_id":"d82b64ce7620886067e5225b534eaf21","home":"Sampdoria","away":"Hellas Verona","kickoff":"2026-12-27T18:30:00+00:00","fetched_at":"2026-12-20T19:50:23+00:00"}

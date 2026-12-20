@@ -26,3 +26,6 @@
 {"league":"B1","sport":"soccer_belgium_first_div","event_id":"569dbddc1d73b986d8446260d3da387e","home":"Standard Liege","away":"Union Saint-Gilloise","kickoff":"2026-12-26T19:45:00+00:00","fetched_at":"2026-12-19T21:04:43+00:00"}
 {"league":"B1","sport":"soccer_belgium_first_div","event_id":"006f403d9c9e9fa3b26adeff75ad3051","home":"Anderlecht","away":"Sint Truiden","kickoff":"2026-12-27T12:30:00+00:00","fetched_at":"2026-12-20T13:36:32+00:00"}
 {"league":"B1","sport":"soccer_belgium_first_div","event_id":"ef33d9bf7ff5f3c06cca2b6781dd096d","home":"Genk","away":"Lommel SK","kickoff":"2026-12-27T15:00:00+00:00","fetched_at":"2026-12-20T16:46:11+00:00"}
+{"league":"B1","sport":"soccer_belgium_first_div","event_id":"ee7b5dfe96f21f199ef99fdf31d4ebf8","home":"Westerlo","away":"Gent","kickoff":"2026-12-20T18:16:00+00:00","fetched_at":"2026-12-20T19:50:23+00:00"}
+{"league":"B1","sport":"soccer_belgium_first_div","event_id":"8e03f0fcdadeb3b84faedaf069b4bad5","home":"Gent","away":"Royal Antwerp","kickoff":"2026-12-27T17:30:00+00:00","fetched_at":"2026-12-20T19:50:23+00:00"}
+{"league":"B1","sport":"soccer_belgium_first_div","event_id":"2ee851b5ebd78b657ea5a33c4b05dfdc","home":"KV Mechelen","away":"SV Zulte-Waregem","kickoff":"2026-12-27T18:15:00+00:00","fetched_at":"2026-12-20T19:50:23+00:00"}
