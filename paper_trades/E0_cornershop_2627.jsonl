@@ -242,3 +242,14 @@
 {"type":"update","id":"E0|2627|Chelsea|Aston Villa|cornershop1|home","at":"2026-12-21T19:46:24+00:00","close_odds":1.76,"close_prices":{"over":1.76,"under":2.02},"close_fetched_at":"2026-12-21T19:46:03+00:00","close_minutes_before":13.9,"close_snapshot":"close","clv_pinnacle":0.008744374437445135,"beat_close_pinnacle":true,"close_missing":null}
 {"type":"update","id":"E0|2627|Chelsea|Aston Villa|cornershop1|home","at":"2026-12-21T19:46:24+00:00","book_close_odds":1.89,"book_close_prices":{"over":1.89,"under":1.85},"book_close_fetched_at":"2026-12-21T19:46:03+00:00","book_close_minutes_before":13.9,"clv_book":-0.0707536107536022}
 {"type":"update","id":"E0|2627|Chelsea|Aston Villa|cornershop1|home","at":"2026-12-21T22:16:26+00:00","status":"won","actual":8,"push":false,"profit":8.8,"score":"8-0 corners","settled_at":"2026-12-21T22:16:26+00:00","result_source":"espn"}
+{"type":"update","id":"E0|2627|Brentford|Newcastle|cornershop|home","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"3-8 corners"}
+{"type":"update","id":"E0|2627|Brentford|Newcastle|cornershop1|home","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"3-8 corners"}
+{"type":"update","id":"E0|2627|Brighton|Ipswich|cornershop|away","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"12-1 corners"}
+{"type":"update","id":"E0|2627|Nott'm Forest|Everton|cornershop|away","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"4-3 corners"}
+{"type":"update","id":"E0|2627|Brighton|Ipswich|cornershop1|away","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"12-1 corners"}
+{"type":"update","id":"E0|2627|Brighton|Ipswich|cornershop1|home","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"12-1 corners"}
+{"type":"update","id":"E0|2627|Nott'm Forest|Everton|cornershop1|away","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"4-3 corners"}
+{"type":"update","id":"E0|2627|Nott'm Forest|Everton|cornershop1|home","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"4-3 corners"}
+{"type":"update","id":"E0|2627|Arsenal|Man United|cornershop|home","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"4-6 corners"}
+{"type":"update","id":"E0|2627|Arsenal|Man United|cornershop1|home","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"4-6 corners"}
+{"type":"update","id":"E0|2627|Chelsea|Aston Villa|cornershop1|home","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"8-0 corners"}

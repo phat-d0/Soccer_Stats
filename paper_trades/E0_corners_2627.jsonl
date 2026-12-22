@@ -364,3 +364,20 @@
 {"type":"update","id":"E0|2627|Arsenal|Man United|corners|home|6.5|dk","at":"2026-12-20T16:20:32+00:00","close_odds":1.69,"close_prices":{"over":2.05,"under":1.69},"close_fetched_at":"2026-12-20T16:16:14+00:00","close_minutes_before":13.8,"close_snapshot":"close","clv_dk":0.010078654928563413,"beat_close_dk":true,"pinnacle_close_prices":{"over":1.99,"under":1.79},"pinnacle_close_fetched_at":"2026-12-20T16:16:14+00:00","clv_pinnacle":-0.03362581061733094,"beat_close_pinnacle":false,"close_missing":null}
 {"type":"update","id":"E0|2627|Arsenal|Man United|corners|home|6.5","at":"2026-12-20T18:40:13+00:00","status":"won","actual":4,"push":false,"profit":8.9,"score":"4-6 corners","settled_at":"2026-12-20T18:40:13+00:00","result_source":"espn"}
 {"type":"update","id":"E0|2627|Arsenal|Man United|corners|home|6.5|dk","at":"2026-12-20T18:40:13+00:00","status":"won","actual":4,"push":false,"profit":8.3,"score":"4-6 corners","settled_at":"2026-12-20T18:40:13+00:00","result_source":"espn"}
+{"type":"update","id":"E0|2627|Bournemouth|Coventry|corners|home|6.5","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"14-3 corners"}
+{"type":"update","id":"E0|2627|Brentford|Newcastle|corners|away|4.5","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"3-8 corners"}
+{"type":"update","id":"E0|2627|Brentford|Newcastle|corners|home|5.5","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"3-8 corners"}
+{"type":"update","id":"E0|2627|Leeds|Fulham|corners|home|5.5","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"5-1 corners"}
+{"type":"update","id":"E0|2627|Man City|Hull|corners|home|7.5","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"5-4 corners"}
+{"type":"update","id":"E0|2627|Bournemouth|Coventry|corners|home|6.5|dk","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"14-3 corners"}
+{"type":"update","id":"E0|2627|Brentford|Newcastle|corners|away|4.5|dk","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"3-8 corners"}
+{"type":"update","id":"E0|2627|Brentford|Newcastle|corners|home|5.5|dk","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"3-8 corners"}
+{"type":"update","id":"E0|2627|Leeds|Fulham|corners|home|5.5|dk","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"5-1 corners"}
+{"type":"update","id":"E0|2627|Man City|Hull|corners|away|2.5|dk","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"5-4 corners"}
+{"type":"update","id":"E0|2627|Man City|Hull|corners|home|7.5|dk","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"5-4 corners"}
+{"type":"update","id":"E0|2627|Brighton|Ipswich|corners|home|6.5","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"12-1 corners"}
+{"type":"update","id":"E0|2627|Sunderland|Crystal Palace|corners|home|5.5","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"7-2 corners"}
+{"type":"update","id":"E0|2627|Brighton|Ipswich|corners|home|6.5|dk","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"12-1 corners"}
+{"type":"update","id":"E0|2627|Sunderland|Crystal Palace|corners|home|5.5|dk","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"7-2 corners"}
+{"type":"update","id":"E0|2627|Arsenal|Man United|corners|home|6.5","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"4-6 corners"}
+{"type":"update","id":"E0|2627|Arsenal|Man United|corners|home|6.5|dk","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"4-6 corners"}

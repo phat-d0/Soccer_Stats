@@ -11,3 +11,5 @@
 {"type":"update","id":"D1|2627|Elversberg|Hamburg|cornerlean|away|dk","at":"2026-12-19T16:36:30+00:00","status":"won","actual":5,"push":false,"profit":12.0,"score":"7-5 corners","settled_at":"2026-12-19T16:36:30+00:00","result_source":"espn"}
 {"type":"update","id":"D1|2627|Freiburg|Stuttgart|cornerlean|home","at":"2026-12-20T14:20:36+00:00","close_odds":2.18,"close_prices":{"over":2.18,"under":1.65},"close_fetched_at":"2026-12-20T14:16:12+00:00","close_minutes_before":13.8,"close_snapshot":"close","clv_pinnacle":-0.057816235752015666,"beat_close_pinnacle":false,"close_missing":null}
 {"type":"update","id":"D1|2627|Freiburg|Stuttgart|cornerlean|home","at":"2026-12-20T16:29:15+00:00","status":"lost","actual":5,"push":false,"profit":-10.0,"score":"5-9 corners","settled_at":"2026-12-20T16:29:15+00:00","result_source":"espn"}
+{"type":"update","id":"D1|2627|Elversberg|Hamburg|cornerlean|away|dk","at":"2026-12-22T07:02:55+00:00","result_check":"mismatch","check_score":"6-5 corners"}
+{"type":"update","id":"D1|2627|Freiburg|Stuttgart|cornerlean|home","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"5-9 corners"}

@@ -293,3 +293,15 @@
 {"type":"update","id":"D1|2627|Union Berlin|Hoffenheim|corners|home|4.5","at":"2026-12-20T18:40:13+00:00","status":"won","actual":5,"push":false,"profit":10.7,"score":"5-4 corners","settled_at":"2026-12-20T18:40:13+00:00","result_source":"espn"}
 {"type":"update","id":"D1|2627|Union Berlin|Hoffenheim|corners|away|5.5|dk","at":"2026-12-20T18:40:13+00:00","status":"won","actual":4,"push":false,"profit":9.1,"score":"5-4 corners","settled_at":"2026-12-20T18:40:13+00:00","result_source":"espn"}
 {"type":"update","id":"D1|2627|Union Berlin|Hoffenheim|corners|home|4.5|dk","at":"2026-12-20T18:40:13+00:00","status":"won","actual":5,"push":false,"profit":11.5,"score":"5-4 corners","settled_at":"2026-12-20T18:40:13+00:00","result_source":"espn"}
+{"type":"update","id":"D1|2627|Leverkusen|Ein Frankfurt|corners|home|6.5","at":"2026-12-22T07:02:55+00:00","result_check":"mismatch","check_score":"6-5 corners"}
+{"type":"update","id":"D1|2627|Leverkusen|Ein Frankfurt|corners|home|6.5|dk","at":"2026-12-22T07:02:55+00:00","result_check":"mismatch","check_score":"6-5 corners"}
+{"type":"update","id":"D1|2627|Bayern Munich|Werder Bremen|corners|home|7.5","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"8-1 corners"}
+{"type":"update","id":"D1|2627|Bayern Munich|Werder Bremen|corners|home|7.5|dk","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"8-1 corners"}
+{"type":"update","id":"D1|2627|Freiburg|Stuttgart|corners|home|5.5","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"5-9 corners"}
+{"type":"update","id":"D1|2627|Freiburg|Stuttgart|corners|home|4.5|dk","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"5-9 corners"}
+{"type":"update","id":"D1|2627|Union Berlin|Hoffenheim|corners|away|5.5","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"5-4 corners"}
+{"type":"update","id":"D1|2627|Union Berlin|Hoffenheim|corners|home|4.5","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"5-4 corners"}
+{"type":"update","id":"D1|2627|Union Berlin|Hoffenheim|corners|away|5.5|dk","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"5-4 corners"}
+{"type":"update","id":"D1|2627|Union Berlin|Hoffenheim|corners|home|4.5|dk","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"5-4 corners"}
+{"type":"update","id":"D1|2627|RB Leipzig|Dortmund|corners|home|5.5","at":"2026-12-22T07:02:55+00:00","status":"lost","actual":7,"push":false,"profit":-10.0,"score":"7-3 corners","settled_at":"2026-12-22T07:02:55+00:00","result_source":"football-data"}
+{"type":"update","id":"D1|2627|Freiburg|Stuttgart|corners|home|5.5|dk","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"5-9 corners"}

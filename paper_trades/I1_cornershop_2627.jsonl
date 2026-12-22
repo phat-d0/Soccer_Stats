@@ -123,3 +123,11 @@
 {"type":"update","id":"I1|2627|Atalanta|Napoli|cornershop1|home","at":"2026-12-20T19:31:36+00:00","book_close_odds":1.77,"book_close_prices":{"over":1.77,"under":1.96},"book_close_fetched_at":"2026-12-20T19:31:15+00:00","book_close_minutes_before":13.8,"clv_book":-0.040161420500395284}
 {"type":"update","id":"I1|2627|Atalanta|Napoli|cornershop|home","at":"2026-12-20T22:01:19+00:00","status":"lost","actual":1,"push":false,"profit":-10.0,"score":"1-7 corners","settled_at":"2026-12-20T22:01:19+00:00","result_source":"espn"}
 {"type":"update","id":"I1|2627|Atalanta|Napoli|cornershop1|home","at":"2026-12-20T22:01:19+00:00","status":"lost","actual":1,"push":false,"profit":-10.0,"score":"1-7 corners","settled_at":"2026-12-20T22:01:19+00:00","result_source":"espn"}
+{"type":"update","id":"I1|2627|Roma|Juventus|cornershop|away","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"8-3 corners"}
+{"type":"update","id":"I1|2627|Roma|Juventus|cornershop1|away","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"8-3 corners"}
+{"type":"update","id":"I1|2627|Fiorentina|Bologna|cornershop1|away","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"5-5 corners"}
+{"type":"update","id":"I1|2627|Fiorentina|Bologna|cornershop1|home","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"5-5 corners"}
+{"type":"update","id":"I1|2627|Venezia|Monza|cornershop|home","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"2-3 corners"}
+{"type":"update","id":"I1|2627|Venezia|Monza|cornershop1|home","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"2-3 corners"}
+{"type":"update","id":"I1|2627|Atalanta|Napoli|cornershop|home","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"1-7 corners"}
+{"type":"update","id":"I1|2627|Atalanta|Napoli|cornershop1|home","at":"2026-12-22T07:02:55+00:00","result_check":"ok","check_score":"1-7 corners"}
