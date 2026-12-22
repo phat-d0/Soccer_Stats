@@ -954,3 +954,14 @@
 {"type":"update","id":"E3|2627|Colchester|Fleetwood Town|lineshop1","at":"2026-12-20T12:49:08+00:00","close_odds":3.04,"close_prices":{"home":3.04,"draw":3.38,"away":2.38},"close_fetched_at":"2026-12-20T12:45:51+00:00","close_minutes_before":14.2,"clv_pinnacle":0.036754441272500715,"beat_close_pinnacle":true,"book_close_odds":3.1,"book_close_prices":{"home":3.1,"draw":3.2,"away":2.3},"book_close_fetched_at":"2026-12-20T12:45:11+00:00","book_close_minutes_before":14.8,"clv_book":-0.01042549653629199}
 {"type":"update","id":"E3|2627|Colchester|Fleetwood Town|lineshop","at":"2026-12-20T14:51:22+00:00","status":"lost","score":"0-1","profit":-10.0,"settled_at":"2026-12-20T14:51:22+00:00","result_source":"espn"}
 {"type":"update","id":"E3|2627|Colchester|Fleetwood Town|lineshop1","at":"2026-12-20T14:51:22+00:00","status":"lost","score":"0-1","profit":-10.0,"settled_at":"2026-12-20T14:51:22+00:00","result_source":"espn"}
+{"type":"update","id":"E3|2627|Newport County|Oldham|lineshop","at":"2026-12-22T11:22:55+00:00","result_check":"ok","check_score":"0-0"}
+{"type":"update","id":"E3|2627|Newport County|Oldham|lineshop1","at":"2026-12-22T11:22:55+00:00","result_check":"ok","check_score":"0-0"}
+{"type":"update","id":"E3|2627|Swindon|Tranmere|lineshop1","at":"2026-12-22T11:22:55+00:00","result_check":"ok","check_score":"1-1"}
+{"type":"update","id":"E3|2627|Northampton|Exeter|lineshop","at":"2026-12-22T11:22:55+00:00","result_check":"ok","check_score":"2-2"}
+{"type":"update","id":"E3|2627|Northampton|Exeter|lineshop1","at":"2026-12-22T11:22:55+00:00","result_check":"ok","check_score":"2-2"}
+{"type":"update","id":"E3|2627|Crewe|Salford|lineshop","at":"2026-12-22T11:22:55+00:00","result_check":"ok","check_score":"1-1"}
+{"type":"update","id":"E3|2627|Crewe|Salford|lineshop1","at":"2026-12-22T11:22:55+00:00","result_check":"ok","check_score":"1-1"}
+{"type":"update","id":"E3|2627|Grimsby|Barnet|lineshop1","at":"2026-12-22T11:22:55+00:00","result_check":"ok","check_score":"1-1"}
+{"type":"update","id":"E3|2627|Port Vale|Rotherham|lineshop1","at":"2026-12-22T11:22:55+00:00","result_check":"ok","check_score":"3-1"}
+{"type":"update","id":"E3|2627|Colchester|Fleetwood Town|lineshop","at":"2026-12-22T11:22:55+00:00","result_check":"ok","check_score":"0-1"}
+{"type":"update","id":"E3|2627|Colchester|Fleetwood Town|lineshop1","at":"2026-12-22T11:22:55+00:00","result_check":"ok","check_score":"0-1"}

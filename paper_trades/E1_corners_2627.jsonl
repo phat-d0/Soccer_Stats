@@ -294,3 +294,8 @@
 {"type":"update","id":"E1|2627|Derby|Lincoln|corners|away|4.5","at":"2026-12-19T17:01:07+00:00","status":"lost","actual":7,"push":false,"profit":-10.0,"score":"6-7 corners","settled_at":"2026-12-19T17:01:07+00:00","result_source":"espn"}
 {"type":"update","id":"E1|2627|Derby|Lincoln|corners|home|5.5","at":"2026-12-19T17:01:07+00:00","status":"won","actual":6,"push":false,"profit":10.2,"score":"6-7 corners","settled_at":"2026-12-19T17:01:07+00:00","result_source":"espn"}
 {"type":"update","id":"E1|2627|Middlesbrough|Portsmouth|corners|away|3.5","at":"2026-12-19T17:01:07+00:00","status":"won","actual":4,"push":false,"profit":9.4,"score":"6-4 corners","settled_at":"2026-12-19T17:01:07+00:00","result_source":"espn"}
+{"type":"update","id":"E1|2627|Bristol City|Cardiff|corners|away|5.5","at":"2026-12-22T11:22:55+00:00","result_check":"ok","check_score":"3-6 corners"}
+{"type":"update","id":"E1|2627|Burnley|Stoke|corners|away|4.5","at":"2026-12-22T11:22:55+00:00","result_check":"ok","check_score":"5-3 corners"}
+{"type":"update","id":"E1|2627|Derby|Lincoln|corners|away|4.5","at":"2026-12-22T11:22:55+00:00","result_check":"ok","check_score":"6-7 corners"}
+{"type":"update","id":"E1|2627|Derby|Lincoln|corners|home|5.5","at":"2026-12-22T11:22:55+00:00","result_check":"ok","check_score":"6-7 corners"}
+{"type":"update","id":"E1|2627|Middlesbrough|Portsmouth|corners|away|3.5","at":"2026-12-22T11:22:55+00:00","result_check":"ok","check_score":"6-4 corners"}

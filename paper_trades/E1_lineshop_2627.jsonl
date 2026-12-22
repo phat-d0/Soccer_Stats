@@ -764,3 +764,7 @@
 {"type":"update","id":"E1|2627|Southampton|Blackburn|lineshop","at":"2026-12-19T17:01:07+00:00","status":"lost","score":"3-2","profit":-10.0,"settled_at":"2026-12-19T17:01:07+00:00","result_source":"espn"}
 {"type":"update","id":"E1|2627|Southampton|Blackburn|lineshop1","at":"2026-12-19T17:01:07+00:00","status":"lost","score":"3-2","profit":-10.0,"settled_at":"2026-12-19T17:01:07+00:00","result_source":"espn"}
 {"type":"update","id":"E1|2627|Middlesbrough|Portsmouth|lineshop1","at":"2026-12-19T17:01:07+00:00","status":"won","score":"1-0","profit":4.8,"settled_at":"2026-12-19T17:01:07+00:00","result_source":"espn"}
+{"type":"update","id":"E1|2627|Southampton|Blackburn|lineshop","at":"2026-12-22T11:22:55+00:00","result_check":"ok","check_score":"3-2"}
+{"type":"update","id":"E1|2627|Southampton|Blackburn|lineshop1","at":"2026-12-22T11:22:55+00:00","result_check":"ok","check_score":"3-2"}
+{"type":"update","id":"E1|2627|Birmingham|West Ham|lineshop1","at":"2026-12-22T11:22:55+00:00","result_check":"ok","check_score":"0-2"}
+{"type":"update","id":"E1|2627|Middlesbrough|Portsmouth|lineshop1","at":"2026-12-22T11:22:55+00:00","result_check":"ok","check_score":"1-0"}

@@ -569,3 +569,7 @@
 {"type":"update","id":"E2|2627|AFC Wimbledon|Oxford|lineshop1","at":"2026-12-19T17:01:07+00:00","status":"lost","score":"0-1","profit":-10.0,"settled_at":"2026-12-19T17:01:07+00:00","result_source":"espn"}
 {"type":"update","id":"E2|2627|Bromley|Bradford|lineshop1","at":"2026-12-19T17:01:07+00:00","status":"lost","score":"0-1","profit":-10.0,"settled_at":"2026-12-19T17:01:07+00:00","result_source":"espn"}
 {"type":"update","id":"E2|2627|Wycombe|Doncaster|lineshop1","at":"2026-12-19T17:01:07+00:00","status":"won","score":"0-1","profit":29.0,"settled_at":"2026-12-19T17:01:07+00:00","result_source":"espn"}
+{"type":"update","id":"E2|2627|AFC Wimbledon|Oxford|lineshop1","at":"2026-12-22T11:22:55+00:00","result_check":"ok","check_score":"0-1"}
+{"type":"update","id":"E2|2627|Barnsley|Huddersfield|lineshop1","at":"2026-12-22T11:22:55+00:00","result_check":"ok","check_score":"3-4"}
+{"type":"update","id":"E2|2627|Bromley|Bradford|lineshop1","at":"2026-12-22T11:22:55+00:00","result_check":"ok","check_score":"0-1"}
+{"type":"update","id":"E2|2627|Wycombe|Doncaster|lineshop1","at":"2026-12-22T11:22:55+00:00","result_check":"ok","check_score":"0-1"}
