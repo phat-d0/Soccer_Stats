@@ -1216,7 +1216,10 @@ descriptive only.
 **What runs it.** The rule is applied by `player_goal_backfill` design `gaps`
 (`odds-check.yml` `task=goalscorer-backfill`, `design=gaps`), with data-log's live call
 record. It is bought from the default branch inside §16's step-1 approval, with a cap of
-500 credits (lead, 7 Nov). From the same date the live log retries a call that isn't
+500 credits (lead, 7 Nov; raised to 750 in all on 22 Dec, about 487 spent by then, so the
+weekly buys can continue until the 1 Feb read: a dry run first, then at most 40 credits a run,
+the archive after each buy, and the lead asked before any week whose cost after the cache is
+over 60). From the same date the live log retries a call that isn't
 answered 2xx, at most 3 attempts per (event, snapshot), each one recorded with its cost.
 closes.yml is to add a publish run at kickoff − 25 min (Moneyline), so later gaps should be
 rare. The rule covers any that remain.
