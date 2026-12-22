@@ -1,7 +1,7 @@
 {
  "tag": "paid-odds-archive",
- "updated": "2026-12-08T09:57:15Z",
- "checked": "2026-12-21T12:04:48Z",
+ "updated": "2026-12-22T09:57:50Z",
+ "checked": "2026-12-22T09:57:50Z",
  "caches": {
   "archive-probe": {
    "name": "archive-probe",
@@ -27,7 +27,7 @@
     ]
    },
    "created": "2026-10-28T14:05:13Z",
-   "checked": "2026-12-21T12:04:48Z"
+   "checked": "2026-12-22T09:57:50Z"
   },
   "comeback-odds": {
    "name": "comeback-odds",
@@ -53,7 +53,7 @@
     ]
    },
    "created": "2026-10-28T20:35:19Z",
-   "checked": "2026-12-21T12:04:48Z"
+   "checked": "2026-12-22T09:57:50Z"
   },
   "odds-history": {
    "name": "odds-history",
@@ -79,33 +79,33 @@
     ]
    },
    "created": "2026-10-28T18:35:04Z",
-   "checked": "2026-12-21T12:04:48Z"
+   "checked": "2026-12-22T09:57:50Z"
   },
   "player-odds-history": {
    "name": "player-odds-history",
-   "key": "player-odds-history-48034290277",
+   "key": "player-odds-history-51027565219",
    "paths": [
     "data/raw/player_odds_history"
    ],
-   "files": 8859,
-   "bytes": 94051502,
+   "files": 8863,
+   "bytes": 94102212,
    "by_path": {
-    "data/raw/player_odds_history": 8859
+    "data/raw/player_odds_history": 8863
    },
-   "content_sha256": "d8b0816acd15da7f7837fa3cd1e96c1a647581fb9486c2c96f889321acc29797",
+   "content_sha256": "a1070a3cbe7d16ec8f8b400a2b2f789ec29a1f864ca99ca34d24b12943689afb",
    "archive": {
-    "bytes": 4474186,
-    "sha256": "d4835baabdca505627073b2b5e8cd873e16650873b81cedb0d0696ab85d5a459",
+    "bytes": 4475016,
+    "sha256": "6a5d62cd02e3212b3a3055edee92bebbbb18001e5c3f28fae94d8960ea5365ed",
     "parts": [
      {
       "asset": "player-odds-history.tar.zst",
-      "bytes": 4474186,
-      "sha256": "d4835baabdca505627073b2b5e8cd873e16650873b81cedb0d0696ab85d5a459"
+      "bytes": 4475016,
+      "sha256": "6a5d62cd02e3212b3a3055edee92bebbbb18001e5c3f28fae94d8960ea5365ed"
      }
     ]
    },
-   "created": "2026-12-08T09:56:33Z",
-   "checked": "2026-12-21T12:04:48Z"
+   "created": "2026-12-22T09:57:10Z",
+   "checked": "2026-12-22T09:57:50Z"
   },
   "understat-E0": {
    "name": "understat-E0",
@@ -131,7 +131,7 @@
     ]
    },
    "created": "2026-11-09T16:25:10Z",
-   "checked": "2026-12-21T12:04:48Z"
+   "checked": "2026-12-22T09:57:50Z"
   },
   "xg-good": {
    "name": "xg-good",
@@ -157,7 +157,7 @@
     ]
    },
    "created": "2026-11-07T23:00:04Z",
-   "checked": "2026-12-21T12:04:48Z"
+   "checked": "2026-12-22T09:57:50Z"
   }
  },
  "note": "Paid odds caches packed as tar + zstd release assets on the `paid-odds-archive` tag; content_sha256 covers every file's path, size and sha256, archive.sha256 the whole archive, parts[].sha256 each asset."
