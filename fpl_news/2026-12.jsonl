@@ -1488,3 +1488,8 @@
 {"at": "2026-12-23T14:56+00:00", "team": "Leeds", "name": "Okafor", "status": "d", "chance": 50, "news": "Thigh injury - 50% chance of playing"}
 {"at": "2026-12-23T14:56+00:00", "team": "Leeds", "name": "Bahoya", "status": "d", "chance": 75, "news": "Groin injury - 75% chance of playing"}
 {"at": "2026-12-23T14:56+00:00", "team": "Sunderland", "name": "Brobbey", "status": "i", "chance": 0, "news": "Unspecified injury - Unknown return date"}
+{"at": "2026-12-23T16:12+00:00", "team": "Arsenal", "name": "Saka", "status": "i", "chance": 0, "news": "Thigh injury - Expected back 30 Dec"}
+{"at": "2026-12-23T16:12+00:00", "team": "Brentford", "name": "Collins", "status": "i", "chance": 0, "news": "Knee injury - Unknown return date"}
+{"at": "2026-12-23T16:12+00:00", "team": "Coventry", "name": "Rudoni", "status": "d", "chance": 75, "news": "Shoulder injury - 75% chance of playing"}
+{"at": "2026-12-23T16:12+00:00", "team": "Newcastle", "name": "Burn", "status": "d", "chance": 50, "news": "Ankle injury - 50% chance of playing"}
+{"at": "2026-12-23T16:12+00:00", "team": "Bournemouth", "name": "Scott", "status": "a", "chance": 100, "news": ""}
