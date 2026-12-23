@@ -1479,3 +1479,7 @@
 {"at": "2026-12-21T21:09+00:00", "team": "Chelsea", "name": "Colwill", "status": "s", "chance": 0, "news": "Suspended until 30 Dec"}
 {"at": "2026-12-21T22:15+00:00", "team": "Aston Villa", "name": "Gomes", "status": "s", "chance": 0, "news": "Suspended until 2 Jan"}
 {"at": "2026-12-21T22:15+00:00", "team": "Aston Villa", "name": "Garnacho", "status": "a", "chance": 100, "news": ""}
+{"at": "2026-12-23T12:21+00:00", "team": "Hull", "name": "Coyle", "status": "i", "chance": 0, "news": "Concussion - Expected back 29 Dec"}
+{"at": "2026-12-23T12:21+00:00", "team": "Hull", "name": "Giles", "status": "d", "chance": 50, "news": "Calf injury - 50% chance of playing"}
+{"at": "2026-12-23T12:21+00:00", "team": "Tottenham", "name": "Tosin", "status": "i", "chance": 0, "news": "Calf injury - Expected back 6 Jan"}
+{"at": "2026-12-23T12:21+00:00", "team": "Tottenham", "name": "Williams-Barnett", "status": "a", "chance": 100, "news": ""}
