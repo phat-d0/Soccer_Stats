@@ -1536,3 +1536,5 @@
 {"at": "2026-12-26T23:35+00:00", "team": "Everton", "name": "Grealish", "status": "n", "chance": 0, "news": "Ineligible to face parent club - Expected back 1 Jan"}
 {"at": "2026-12-27T08:40+00:00", "team": "Man United", "name": "De Ligt", "status": "d", "chance": 25, "news": "Unspecified injury - 25% chance of playing"}
 {"at": "2026-12-27T08:40+00:00", "team": "Newcastle", "name": "Thiaw", "status": "d", "chance": 75, "news": "Head injury - 75% chance of playing"}
+{"at": "2026-12-27T13:01+00:00", "team": "Chelsea", "name": "Gittens", "status": "a", "chance": 100, "news": ""}
+{"at": "2026-12-27T13:01+00:00", "team": "Coventry", "name": "Rudoni", "status": "a", "chance": 100, "news": ""}
