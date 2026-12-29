@@ -1065,3 +1065,5 @@
 {"league":"E1","kinds":["inplay55"],"kickoffs":["2026-12-29T19:45:00+00:00"],"fetched_at":"2026-12-29T20:43:47+00:00","status":200,"cost":1,"credits_left":4994238,"events":23,"rows":74}
 {"league":"E2","kinds":["inplay55"],"kickoffs":["2026-12-29T19:45:00+00:00"],"fetched_at":"2026-12-29T20:43:47+00:00","status":200,"cost":1,"credits_left":4994237,"events":24,"rows":76}
 {"league":"E3","kinds":["inplay55"],"kickoffs":["2026-12-29T19:45:00+00:00"],"fetched_at":"2026-12-29T20:43:47+00:00","status":200,"cost":1,"credits_left":4994236,"events":24,"rows":76}
+{"league":"E1","kinds":["inplay55"],"kickoffs":["2026-12-29T20:00:00+00:00"],"fetched_at":"2026-12-29T20:48:53+00:00","status":200,"cost":1,"credits_left":4994235,"events":23,"rows":73}
+{"league":"E2","kinds":["inplay55"],"kickoffs":["2026-12-29T20:00:00+00:00"],"fetched_at":"2026-12-29T20:48:53+00:00","status":200,"cost":1,"credits_left":4994234,"events":24,"rows":73}
