@@ -269,3 +269,7 @@
 {"type":"update","id":"E0|2627|Tottenham|Bournemouth|cornershop|away","at":"2026-12-26T17:06:33+00:00","status":"won","actual":4,"push":false,"profit":9.1,"score":"5-4 corners","settled_at":"2026-12-26T17:06:33+00:00","result_source":"espn"}
 {"type":"update","id":"E0|2627|Ipswich|Brentford|cornershop1|home","at":"2026-12-26T17:06:33+00:00","status":"lost","actual":2,"push":false,"profit":-10.0,"score":"2-3 corners","settled_at":"2026-12-26T17:06:33+00:00","result_source":"espn"}
 {"type":"update","id":"E0|2627|Tottenham|Bournemouth|cornershop1|away","at":"2026-12-26T17:06:33+00:00","status":"won","actual":4,"push":false,"profit":9.1,"score":"5-4 corners","settled_at":"2026-12-26T17:06:33+00:00","result_source":"espn"}
+{"type":"update","id":"E0|2627|Ipswich|Brentford|cornershop|home","at":"2026-12-29T01:56:57+00:00","result_check":"ok","check_score":"2-3 corners"}
+{"type":"update","id":"E0|2627|Tottenham|Bournemouth|cornershop|away","at":"2026-12-29T01:56:57+00:00","result_check":"ok","check_score":"5-4 corners"}
+{"type":"update","id":"E0|2627|Ipswich|Brentford|cornershop1|home","at":"2026-12-29T01:56:57+00:00","result_check":"ok","check_score":"2-3 corners"}
+{"type":"update","id":"E0|2627|Tottenham|Bournemouth|cornershop1|away","at":"2026-12-29T01:56:57+00:00","result_check":"ok","check_score":"5-4 corners"}

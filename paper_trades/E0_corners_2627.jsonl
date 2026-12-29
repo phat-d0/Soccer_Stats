@@ -400,3 +400,11 @@
 {"type":"update","id":"E0|2627|Fulham|Brighton|corners|home|4.5","at":"2026-12-26T17:06:33+00:00","status":"lost","actual":4,"push":false,"profit":-10.0,"score":"4-11 corners","settled_at":"2026-12-26T17:06:33+00:00","result_source":"espn"}
 {"type":"update","id":"E0|2627|Ipswich|Brentford|corners|away|5.5","at":"2026-12-26T17:06:33+00:00","status":"won","actual":3,"push":false,"profit":7.9,"score":"2-3 corners","settled_at":"2026-12-26T17:06:33+00:00","result_source":"espn"}
 {"type":"update","id":"E0|2627|Ipswich|Brentford|corners|away|5.5|dk","at":"2026-12-26T17:06:33+00:00","status":"won","actual":3,"push":false,"profit":8.0,"score":"2-3 corners","settled_at":"2026-12-26T17:06:33+00:00","result_source":"espn"}
+{"type":"update","id":"E0|2627|Everton|Sunderland|corners|home|5.5","at":"2026-12-29T01:56:57+00:00","result_check":"ok","check_score":"11-4 corners"}
+{"type":"update","id":"E0|2627|Fulham|Brighton|corners|away|4.5","at":"2026-12-29T01:56:57+00:00","result_check":"ok","check_score":"4-11 corners"}
+{"type":"update","id":"E0|2627|Everton|Sunderland|corners|home|5.5|dk","at":"2026-12-29T01:56:57+00:00","result_check":"ok","check_score":"11-4 corners"}
+{"type":"update","id":"E0|2627|Fulham|Brighton|corners|away|5.5|dk","at":"2026-12-29T01:56:57+00:00","result_check":"ok","check_score":"4-11 corners"}
+{"type":"update","id":"E0|2627|Fulham|Brighton|corners|away|5.5","at":"2026-12-29T01:56:57+00:00","result_check":"ok","check_score":"4-11 corners"}
+{"type":"update","id":"E0|2627|Fulham|Brighton|corners|home|4.5","at":"2026-12-29T01:56:57+00:00","result_check":"ok","check_score":"4-11 corners"}
+{"type":"update","id":"E0|2627|Ipswich|Brentford|corners|away|5.5","at":"2026-12-29T01:56:57+00:00","result_check":"ok","check_score":"2-3 corners"}
+{"type":"update","id":"E0|2627|Ipswich|Brentford|corners|away|5.5|dk","at":"2026-12-29T01:56:57+00:00","result_check":"ok","check_score":"2-3 corners"}
