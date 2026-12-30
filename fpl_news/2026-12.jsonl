@@ -1595,3 +1595,8 @@
 {"at": "2026-12-30T19:36+00:00", "team": "Liverpool", "name": "Barcola", "status": "a", "chance": 100, "news": ""}
 {"at": "2026-12-30T20:01+00:00", "team": "Crystal Palace", "name": "Kamada", "status": "s", "chance": 0, "news": "Suspended until 6 Jan"}
 {"at": "2026-12-30T20:01+00:00", "team": "Nott'm Forest", "name": "Ndoye", "status": "d", "chance": 75, "news": "Thigh injury - 75% chance of playing"}
+{"at": "2026-12-30T21:19+00:00", "team": "Aston Villa", "name": "Mings", "status": "s", "chance": 0, "news": "Suspended until 16 Jan"}
+{"at": "2026-12-30T21:19+00:00", "team": "Bournemouth", "name": "Hill", "status": "d", "chance": 75, "news": "Head injury - 75% chance of playing"}
+{"at": "2026-12-30T21:19+00:00", "team": "Bournemouth", "name": "Christie", "status": "s", "chance": 0, "news": "Suspended until 5 Jan"}
+{"at": "2026-12-30T21:19+00:00", "team": "Man United", "name": "Andrey Santos", "status": "s", "chance": 0, "news": "Suspended until 7 Jan"}
+{"at": "2026-12-30T21:19+00:00", "team": "Nott'm Forest", "name": "Diomande", "status": "d", "chance": 75, "news": "Illness - 75% chance of playing"}
