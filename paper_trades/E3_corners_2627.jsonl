@@ -195,3 +195,6 @@
 {"type":"update","id":"E3|2627|Accrington|Rotherham|corners|home|5.5","at":"2026-12-29T21:46:25+00:00","status":"won","actual":4,"push":false,"profit":8.3,"score":"4-5 corners","settled_at":"2026-12-29T21:46:25+00:00","result_source":"espn"}
 {"type":"update","id":"E3|2627|Crewe|Tranmere|corners|away|4.5","at":"2026-12-29T21:46:25+00:00","status":"lost","actual":7,"push":false,"profit":-10.0,"score":"4-7 corners","settled_at":"2026-12-29T21:46:25+00:00","result_source":"espn"}
 {"type":"update","id":"E3|2627|Newport County|Shrewsbury|corners|home|4.5","at":"2026-12-29T21:46:25+00:00","status":"won","actual":3,"push":false,"profit":10.7,"score":"3-9 corners","settled_at":"2026-12-29T21:46:25+00:00","result_source":"espn"}
+{"type":"update","id":"E3|2627|Accrington|Rotherham|corners|home|5.5","at":"2026-12-31T21:12:46+00:00","result_check":"ok","check_score":"4-5 corners"}
+{"type":"update","id":"E3|2627|Crewe|Tranmere|corners|away|4.5","at":"2026-12-31T21:12:46+00:00","result_check":"ok","check_score":"4-7 corners"}
+{"type":"update","id":"E3|2627|Newport County|Shrewsbury|corners|home|4.5","at":"2026-12-31T21:12:46+00:00","result_check":"ok","check_score":"3-9 corners"}

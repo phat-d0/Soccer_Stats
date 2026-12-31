@@ -164,3 +164,7 @@
 {"type":"update","id":"E2|2627|Wycombe|Stevenage|corners|home|5.5","at":"2026-12-29T21:46:25+00:00","status":"lost","actual":7,"push":false,"profit":-10.0,"score":"7-3 corners","settled_at":"2026-12-29T21:46:25+00:00","result_source":"espn"}
 {"type":"update","id":"E2|2627|Reading|Peterboro|corners|home|6.5","at":"2026-12-29T22:06:04+00:00","status":"won","actual":5,"push":false,"profit":6.3,"score":"5-5 corners","settled_at":"2026-12-29T22:06:04+00:00","result_source":"espn"}
 {"type":"update","id":"E2|2627|Reading|Peterboro|corners|home|5.5","at":"2026-12-29T22:06:04+00:00","status":"won","actual":5,"push":false,"profit":11.5,"score":"5-5 corners","settled_at":"2026-12-29T22:06:04+00:00","result_source":"espn"}
+{"type":"update","id":"E2|2627|Bromley|Oxford|corners|home|4.5","at":"2026-12-31T21:12:46+00:00","result_check":"ok","check_score":"5-7 corners"}
+{"type":"update","id":"E2|2627|Reading|Peterboro|corners|home|6.5","at":"2026-12-31T21:12:46+00:00","result_check":"ok","check_score":"5-5 corners"}
+{"type":"update","id":"E2|2627|Wycombe|Stevenage|corners|home|5.5","at":"2026-12-31T21:12:46+00:00","result_check":"ok","check_score":"7-3 corners"}
+{"type":"update","id":"E2|2627|Reading|Peterboro|corners|home|5.5","at":"2026-12-31T21:12:46+00:00","result_check":"ok","check_score":"5-5 corners"}

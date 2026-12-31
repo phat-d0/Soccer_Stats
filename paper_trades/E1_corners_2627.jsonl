@@ -329,3 +329,11 @@
 {"type":"update","id":"E1|2627|Burnley|Lincoln|corners|away|3.5","at":"2026-12-29T21:46:25+00:00","status":"won","actual":3,"push":false,"profit":11.8,"score":"4-3 corners","settled_at":"2026-12-29T21:46:25+00:00","result_source":"espn"}
 {"type":"update","id":"E1|2627|Millwall|Portsmouth|corners|away|4.5","at":"2026-12-29T21:46:25+00:00","status":"won","actual":9,"push":false,"profit":10.1,"score":"4-9 corners","settled_at":"2026-12-29T21:46:25+00:00","result_source":"espn"}
 {"type":"update","id":"E1|2627|Birmingham|Cardiff|corners|away|4.5","at":"2026-12-29T22:06:04+00:00","status":"won","actual":2,"push":false,"profit":8.3,"score":"6-2 corners","settled_at":"2026-12-29T22:06:04+00:00","result_source":"espn"}
+{"type":"update","id":"E1|2627|Birmingham|Cardiff|corners|away|4.5","at":"2026-12-31T21:12:46+00:00","result_check":"ok","check_score":"6-2 corners"}
+{"type":"update","id":"E1|2627|Bristol City|Stoke|corners|away|4.5","at":"2026-12-31T21:12:46+00:00","result_check":"ok","check_score":"6-4 corners"}
+{"type":"update","id":"E1|2627|Burnley|Lincoln|corners|away|4.5","at":"2026-12-31T21:12:46+00:00","result_check":"ok","check_score":"4-3 corners"}
+{"type":"update","id":"E1|2627|Burnley|Lincoln|corners|home|5.5","at":"2026-12-31T21:12:46+00:00","result_check":"ok","check_score":"4-3 corners"}
+{"type":"update","id":"E1|2627|Watford|Wolves|corners|away|6.5","at":"2026-12-31T21:12:46+00:00","result_check":"ok","check_score":"4-8 corners"}
+{"type":"update","id":"E1|2627|Wrexham|Blackburn|corners|home|5.5","at":"2026-12-31T21:12:46+00:00","result_check":"ok","check_score":"7-2 corners"}
+{"type":"update","id":"E1|2627|Burnley|Lincoln|corners|away|3.5","at":"2026-12-31T21:12:46+00:00","result_check":"ok","check_score":"4-3 corners"}
+{"type":"update","id":"E1|2627|Millwall|Portsmouth|corners|away|4.5","at":"2026-12-31T21:12:46+00:00","result_check":"ok","check_score":"4-9 corners"}
