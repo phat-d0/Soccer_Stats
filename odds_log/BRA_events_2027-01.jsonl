@@ -7,3 +7,5 @@
 {"league":"BRA","sport":"soccer_brazil_campeonato","event_id":"2537b3abd9ebd4b999c65eff7004788c","home":"Vila Nova","away":"Flamengo","kickoff":"2027-01-27T18:00:00+00:00","fetched_at":"2026-12-31T13:10:17+00:00"}
 {"league":"BRA","sport":"soccer_brazil_campeonato","event_id":"8b6c1159cfca692b292dec03b6ed6abd","home":"Fluminense","away":"Mirassol","kickoff":"2027-01-27T18:00:00+00:00","fetched_at":"2026-12-31T13:10:17+00:00"}
 {"league":"BRA","sport":"soccer_brazil_campeonato","event_id":"d0cbfef9bfa1440835032f02d62987e1","home":"Palmeiras","away":"Fortaleza","kickoff":"2027-01-27T18:00:00+00:00","fetched_at":"2026-12-31T13:10:17+00:00"}
+{"league":"BRA","sport":"soccer_brazil_campeonato","event_id":"e8bc9a4e18462302ebf73d8aac6b1633","home":"Gr\u00eamio Novorizontino","away":"Coritiba","kickoff":"2027-01-27T18:00:00+00:00","fetched_at":"2027-01-01T04:10:58+00:00"}
+{"league":"BRA","sport":"soccer_brazil_campeonato","event_id":"d0cbfef9bfa1440835032f02d62987e1","home":"Palmeiras","away":"Fortaleza","kickoff":"2027-01-27T21:00:00+00:00","fetched_at":"2027-01-01T04:10:58+00:00"}
